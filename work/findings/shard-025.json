@@ -1,0 +1,122 @@
+{
+  "shard": "shard-025",
+  "shard_hash": "8d5277c30aa45c0f",
+  "messages_read": 79,
+  "observations": [
+    {
+      "process": "CAISO congestion relief revenue reporting to settlements/accounting",
+      "description": "The real-time desk lead emails the CAISO settlements/accounting group each time congestion is relieved, giving MW, price and expected revenue so it can be matched against the daily flash. Triggered by each congestion event; it stalls when the flash omits revenue or shows a variance that must be chased and explained.",
+      "actors": ["bill.williams@enron.com", "jim.reyes@enron.com", "darren.cavanaugh@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/322.", "signal": "occurrence", "quote": "It looks like 28 mws at $198 and 75 mws at $223.00."},
+        {"msg": "williams-w3/sent_items/321.", "signal": "occurrence", "quote": "As indicated, we got that exact amount in the flash today."},
+        {"msg": "williams-w3/sent_items/318.", "signal": "occurrence", "quote": "We moved 272 mws at $194."},
+        {"msg": "williams-w3/sent_items/311.", "signal": "occurrence", "quote": "We recieved congestion relief revenue from the CAISO for Sunday and Monday, August 12th and 13th."},
+        {"msg": "williams-w3/sent_items/302.", "signal": "stall", "quote": "We are missing the congestion revenue from HE 7 on Saturday morning (10 mws at $99.00) in the flash we received yesterday."},
+        {"msg": "williams-w3/sent_items/300.", "signal": "occurrence", "quote": "We relieved congestion this morning (08/16/01). The hours and volumes are in the inc sheet."},
+        {"msg": "williams-w3/sent_items/317.", "signal": "occurrence", "quote": "We tally up our exposure each day based on the California flash."}
+      ]
+    },
+    {
+      "process": "Enpower deal entry fixes and book-to-book variance corrections",
+      "description": "Real-time schedulers enter or correct Enpower deals so books and the SAR/CAPS report tie out. Variances from interdesk purchases, after-the-fact schedules or congestion wheels lead to added or changed deals and repeated instructions on correct booking.",
+      "actors": ["bill.williams@enron.com", "bert.meyers@enron.com", "geir.solberg@enron.com", "jim.reyes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/312.", "signal": "rework", "quote": "We had a variance in the SAR for the West BOM Book on Friday night."},
+        {"msg": "williams-w3/sent_items/312.", "signal": "request", "quote": "When buying from any desk on the floor, you should have a sale from that desk (say ST-CALI) to either WHourly or WBOM"},
+        {"msg": "williams-w3/sent_items/334.", "signal": "reminder", "quote": "be sure to put the other desk as the Customer in CAPS."},
+        {"msg": "williams-w3/sent_items/308.", "signal": "rework", "quote": "I have added deals to Enpower to flatten the report, these deals are only necessary for the sake of the report."},
+        {"msg": "williams-w3/sent_items/313.", "signal": "occurrence", "quote": "Please remove me from this list."},
+        {"msg": "williams-w3/sent_items/293.", "signal": "handoff", "quote": "HERE ARE THE BOOK TO BOOK TRANSFER NUMBERS FOR BOM AND STSW"},
+        {"msg": "williams-w3/sent_items/304.", "signal": "reminder", "quote": "Purchases made under one book must be sold under the same book."}
+      ]
+    },
+    {
+      "process": "Real-time short position and lending coverage notices between desks",
+      "description": "The real-time desk lead tells the scheduler which MW are short by hub and period (SP-15, PV, MidC, off-peak) and tells her to confirm prices with the other desks. Done repeatedly before each day or weekend, with manual price checks as handoffs.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/310.", "signal": "handoff", "quote": "Let me know if you have questions, and you may want to check prices with these desks."},
+        {"msg": "williams-w3/sent_items/310.", "signal": "occurrence", "quote": "We are short 25 mws in SP15 at $43 for Tuesday."},
+        {"msg": "williams-w3/sent_items/295.", "signal": "handoff", "quote": "25 mws on peak Monday at @$50 at PV with EPE (check with Holden)"},
+        {"msg": "williams-w3/sent_items/296.", "signal": "handoff", "quote": "The ST-NW desk will also be short day-ahead to PGE for Friday and Saturday."},
+        {"msg": "williams-w3/sent_items/314.", "signal": "request", "quote": "Please do not charge EPE the $0.25 scheduling fee on EPE lending or parking with us or ST-SW."}
+      ]
+    },
+    {
+      "process": "Ancillary services dispatch tracking and reporting to EES settlements",
+      "description": "The real-time desk tracks ancillary service (spin) bids and dispatches in the service sheet and reports exercised amounts to EES settlements the next morning. Revisions follow when the sheet changes.",
+      "actors": ["bill.williams@enron.com", "settlements.ees@enron.com", "kate.symes@enron.com", "neil.bresnan@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/330.", "signal": "request", "quote": "We need to keep track of the amount exercised.  We should do this in the Service Sheet"},
+        {"msg": "williams-w3/sent_items/325.", "signal": "rework", "quote": "Spin was exercised for HE 9 and HE 10 at 08:35 and 09:35 respectively."},
+        {"msg": "williams-w3/sent_items/335.", "signal": "occurrence", "quote": "The new column on the services sheet regards energy that we may need to market but that is not prescheduled"},
+        {"msg": "williams-w3/sent_items/319.", "signal": "handoff", "quote": "The revenue for the sale that Phil entered to the CAISO will be captured by our volume management group."}
+      ]
+    },
+    {
+      "process": "Gas settlements price and volume corrections in Sitara (Guadalupe Power)",
+      "description": "Gas settlements asks the logistics team to change Sitara deal prices and volumes for monthly swing and base deals. It comes back repeatedly with questions on volumes that conflict and pricing that Sitara cannot hold, and asks to be notified when changes land.",
+      "actors": ["valerie.vela@enron.com", "j..farmer@enron.com", "joseph.smith@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/79.", "signal": "request", "quote": "Here are the swing volumes as you requested."},
+        {"msg": "farmer-d/logistics/78.", "signal": "stall", "quote": "On day 18, did you intentionally enter 50,000 days or was it a slip of the fingers?"},
+        {"msg": "farmer-d/logistics/74.", "signal": "request", "quote": "Deal 819592 - the commodity price needs to be 3.6318"},
+        {"msg": "farmer-d/logistics/74.", "signal": "request", "quote": "Please notify me when these changes have been made."},
+        {"msg": "farmer-d/logistics/73.", "signal": "stall", "quote": "I was told that Sitara could not handle this pricing structure, that it had to be calculated and entered as a fixed price."},
+        {"msg": "farmer-d/logistics/71.", "signal": "handoff", "quote": "Can you answer with some specifics to Jeff's question on (a)"}
+      ]
+    },
+    {
+      "process": "Texas General Land Office gas/crude intercompany deal booking",
+      "description": "Accounting needs monthly intercompany deals booked across HPLC, ENA and EGM for the TGLO gas-for-crude exchange. Months from March on were never completed and values were reversed by someone else, so Daren is asked to finish them and find missing deal numbers.",
+      "actors": ["megan.parker@enron.com", "j..farmer@enron.com", "joy.werner@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/83.", "signal": "rework", "quote": "Zero out the prices on the HPLC sales to Texas General Land Office"},
+        {"msg": "farmer-d/logistics/83.", "signal": "request", "quote": "Here is a preliminary list of what needs to be done to finish out the trans"},
+        {"msg": "farmer-d/logistics/72.", "signal": "stall", "quote": "We are not able to find out July deal for TGLO in the system."}
+      ]
+    },
+    {
+      "process": "Volume actualization and meter or pipe-code set-up questions routed to the right owner",
+      "description": "Questions about scheduled versus actualized volumes, meter set-ups and producer payments get forwarded between logistics, AEP and volume management until the right contact is found. Each routes to a different person depending on pipeline.",
+      "actors": ["j..farmer@enron.com", "bryce.baxter@enron.com", "buddy.majorwitz@enron.com", "hakeem.ogunbunmi@enron.com", "megan.parker@enron.com", "marlene.hilliard@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/77.", "signal": "request", "quote": "Can you check into this and get back with Daren?"},
+        {"msg": "farmer-d/logistics/75.", "signal": "handoff", "quote": "ENA Volume Management has assumed all of the volume duties associated with all Texas deals that are not specifically on Houston Pipe Line."},
+        {"msg": "farmer-d/logistics/85.", "signal": "request", "quote": "Can you help me with this?"},
+        {"msg": "farmer-d/logistics/82.", "signal": "handoff", "quote": "Per authorization fromDaren Farmer, I have changed pipe code PGEV to PGTT."}
+      ]
+    },
+    {
+      "process": "Group access and user ID administration requests",
+      "description": "The real-time lead sends lists of group members to IT or external parties to restrict directory access or register IDs. Lists are retyped each time.",
+      "actors": ["bill.williams@enron.com", "david.steiner@enron.com", "jack_todd@pgn.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/323.", "signal": "request", "quote": "I would like only the members of the real-time group to have access."},
+        {"msg": "williams-w3/sent_items/297.", "signal": "request", "quote": "Below are the names of the folks in our real-time group"}
+      ]
+    },
+    {
+      "process": "Schedule and market-notice relay to real-time group (CAISO, BPA, El Paso)",
+      "description": "The lead forwards CAISO and BPA operational notices and repeats scheduling rules to the group (El Paso floor price, tag reporting, server cutoffs). Rules get repeated after mistakes.",
+      "actors": ["bill.williams@enron.com", "lester.rawson@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/298.", "signal": "reminder", "quote": "DO NOT SELL BELOW $15 FOR EL PASO WITHOUT RAMPING DOWN FOUR CORNERS!"},
+        {"msg": "williams-w3/sent_items/298.", "signal": "reminder", "quote": "Do NOT let this happen again."},
+        {"msg": "williams-w3/sent_items/327.", "signal": "occurrence", "quote": "CAISO returns to Primary server."},
+        {"msg": "williams-w3/sent_items/335.", "signal": "occurrence", "quote": "Enron needs to report the total generator output"}
+      ]
+    },
+    {
+      "process": "Monthly hours survey and performance review form chasing",
+      "description": "Managers collect monthly OPM hours allocation by commercial team and complete PEP reviews through attached forms. Incomplete sections are sent back for completion.",
+      "actors": ["roxanne.saldana@enron.com", "bill.williams@enron.com", "elliot.mainzer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/84.", "signal": "request", "quote": "Will you please let know which commercial team you supported and the percentage"},
+        {"msg": "williams-w3/sent_items/331.", "signal": "stall", "quote": "The last three categories regarding goal setting and objectives to be acheived still need to be completed."},
+        {"msg": "williams-w3/sent_items/301.", "signal": "occurrence", "quote": "I have attached your review, for our conference call tomorrow morning at 10 AM Houston time."}
+      ]
+    }
+  ]
+}

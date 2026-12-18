@@ -1,0 +1,121 @@
+{
+  "shard": "shard-035",
+  "shard_hash": "c1a20871a36e01df",
+  "messages_read": 86,
+  "observations": [
+    {
+      "process": "Moving terminated-counterparty deals into bankruptcy books",
+      "description": "After the Enron bankruptcy, Credit/Legal analysts send lists of deals for terminated counterparties and the gas risk/books group (Love, Giron, Gossett, Theriot) must move them from live books to the bankruptcy books and cross-check the price book. It is triggered by daily legal termination notices, arrives in repeated piecemeal lists ('stragglers'), and stalls on IT retranslation time and reconciling deals back to Sitara numbers.",
+      "actors": ["stacey.richardson@enron.com", "cyndie.balfour-flanagan@enron.com", "m..love@enron.com", "c..giron@enron.com", "c..gossett@enron.com", "s..theriot@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/115.", "signal": "request", "quote": "here are some deals that need to be moved into the bankruptcy books"},
+        {"msg": "giron-d/inbox/105.", "signal": "request", "quote": "Here are more deals that need to be moved into the bankruptcy books."},
+        {"msg": "giron-d/inbox/103.", "signal": "handoff", "quote": "Please note that there are still several deals that I am trying to reconcile back to Sitara numbers."},
+        {"msg": "giron-d/inbox/93.", "signal": "rework", "quote": "Cyndie Balfour-Flanagan will combine all our spreadsheets so that we are working off one document."},
+        {"msg": "giron-d/inbox/72.", "signal": "request", "quote": "Attached please find some \"stragglers\" that need to moved into the bankruptcy books."},
+        {"msg": "giron-d/inbox/57.", "signal": "request", "quote": "Here are a few more stragglers to move into the bankruptcy books:"},
+        {"msg": "giron-d/inbox/55.", "signal": "occurrence", "quote": "Here are a few more stragglers to move into the bankruptcy books:"},
+        {"msg": "giron-d/inbox/95.", "signal": "stall", "quote": "I am still waiting on a final list to cross reference with our calcs."},
+        {"msg": "giron-d/inbox/94.", "signal": "stall", "quote": "Because of the translation to the bankruptcy book, we can not calc the bankruptcy book for a while"},
+        {"msg": "giron-d/inbox/91.", "signal": "request", "quote": "the following contracts are terminated effective 12/30/01."},
+        {"msg": "giron-d/inbox/88.", "signal": "occurrence", "quote": "This is complete.  These deals have been moved previously.  Thanks."},
+        {"msg": "giron-d/inbox/61.", "signal": "rework", "quote": "please move the following transactions from the BANKRUPTCY book back to the 'Live' side"}
+      ]
+    },
+    {
+      "process": "Book-to-book deal move requests to IT/Risk systems (Cecilia Cheung)",
+      "description": "Risk analysts email lists of counterparties to Cecilia Cheung, who moves deals between books (NG-PRICE, NG-PR-OPT, bankruptcy, ENA-FT-WT-SOCAL) and retranslates. Requests are urgent and typically bounce back with clarification questions (book IDs, cutoff date, commodity code), adding a round trip.",
+      "actors": ["m..love@enron.com", "c..giron@enron.com", "cecilia.cheung@enron.com", "s..theriot@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/85.", "signal": "request", "quote": "I will send the legal names to Cecilia to get these moved today"},
+        {"msg": "giron-d/inbox/84.", "signal": "request", "quote": "We need to have it done by the time we calc our books today - no exceptions."},
+        {"msg": "giron-d/inbox/83.", "signal": "reminder", "quote": "I should be able to finish before 3:30p.m. (if there are not too many deals)"},
+        {"msg": "giron-d/inbox/82.", "signal": "occurrence", "quote": "2923 deals with NG-PRICE book attached have been moved to the Bankruptcy bookand retranslated successfully."},
+        {"msg": "giron-d/inbox/67.", "signal": "rework", "quote": "1. I can't find the book ENA-WT-SOCAL in Estate database (please provide the CP ID)"},
+        {"msg": "giron-d/inbox/65.", "signal": "handoff", "quote": "the book is ENA-FT-WT-SOCAL.  Answer to question 2 & 3 - yes"},
+        {"msg": "giron-d/inbox/58.", "signal": "occurrence", "quote": "The deals have been moved to ENA-FT-WT-SOCAL and retranslated successfully."},
+        {"msg": "giron-d/inbox/108.", "signal": "request", "quote": "termination list for deals to be moved to bankruptcy book"},
+        {"msg": "giron-d/inbox/76.", "signal": "handoff", "quote": "There aren't enough deals to involve IT, so can you please have your Risk groups move the attached deals to the Bankruptcy books."}
+      ]
+    },
+    {
+      "process": "Financial deal value extracts by counterparty for estate/settlement",
+      "description": "Giron builds spreadsheets of active financial deals and net-positive values by counterparty (NG-PRICE, Peoples valuation) for Love, Chilkina and McCaffrey. Recipients push back on numbers or ask for refined cuts (exclude internal entities, revalue at an earlier date), so the file is reworked; large files also bounce or must be dropped on a shared drive.",
+      "actors": ["c..giron@enron.com", "deirdre.mccaffrey@enron.com", "elena.chilkina@enron.com", "m..love@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/104.", "signal": "rework", "quote": "This looks way too high - can we get together in the morning."},
+        {"msg": "giron-d/inbox/96.", "signal": "request", "quote": "could we get the supply deal valued as of 1/16/01."},
+        {"msg": "giron-d/inbox/100.", "signal": "occurrence", "quote": "His list does not include any of the transport positions."},
+        {"msg": "giron-d/inbox/77.", "signal": "rework", "quote": "could you please refine it a bit further and exclude all Internal Enron entities and NYMEX."},
+        {"msg": "giron-d/inbox/78.", "signal": "rework", "quote": "It contains only financial trades in the active NG-PRICE book."},
+        {"msg": "giron-d/inbox/77.", "signal": "handoff", "quote": "The file was too big to email."}
+      ]
+    },
+    {
+      "process": "Netco Sitara access and desk setup lists",
+      "description": "Russ Severson collects lists of people needing Sitara Netco security access for each region and desk, then sets up access from scratch. He has to chase regional managers for lists, and naming conventions (cash desk prefixes) change mid-setup.",
+      "actors": ["russ.severson@enron.com", "kam.keiser@enron.com", "c..giron@enron.com", "scott.palmer@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/114.", "signal": "reminder", "quote": "I still need a list of people who need Netco Sitara access for the East and Central Regions."},
+        {"msg": "giron-d/inbox/112.", "signal": "request", "quote": "Can you give me a list of who should have access to the Central Desk, including Risk, Trading and Logistics."},
+        {"msg": "giron-d/inbox/111.", "signal": "rework", "quote": "The Cash desks in Sitara for Netco are being revised to take off the 'IM' in front of the names."},
+        {"msg": "giron-d/inbox/66.", "signal": "handoff", "quote": "Send me a final list of who will be trading on your desk.  Thanks."},
+        {"msg": "giron-d/inbox/59.", "signal": "occurrence", "quote": "We should also start creating a common file for each region to post the P&L to the website."}
+      ]
+    },
+    {
+      "process": "Transwestern available firm capacity bid solicitation",
+      "description": "Michelle Lokay posts available firm capacity on the TW EBB and emails the same short reminder to each shipper and internal reviewers before the 5:00 bid deadline. It is a repeated manual one-by-one send with near-identical text.",
+      "actors": ["michelle.lokay@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/39.", "signal": "request", "quote": "Can you guys review this posting prior to Tuesday morning?  Thanks."},
+        {"msg": "lokay-m/sent_items/38.", "signal": "reminder", "quote": "Due today at 5:00 CST...hope you guys bid!"},
+        {"msg": "lokay-m/sent_items/37.", "signal": "reminder", "quote": "Due today at 5:00...hope you guys bid!"},
+        {"msg": "lokay-m/sent_items/35.", "signal": "reminder", "quote": "Due today at 5:00...hope you guys bid!"},
+        {"msg": "lokay-m/sent_items/34.", "signal": "reminder", "quote": "Bids are due today at 5:00...hope you guys bid!"},
+        {"msg": "lokay-m/sent_items/36.", "signal": "occurrence", "quote": "Here is the internet link from TW's EBB."}
+      ]
+    },
+    {
+      "process": "Weekly pipeline California capacity and imbalance reporting",
+      "description": "Michelle Lokay compiles and emails a weekly California capacity and price report to marketing staff, and sends reconciliation spreadsheets to counterparties such as El Paso for interconnect imbalances. Figures are assembled by hand each week.",
+      "actors": ["michelle.lokay@enron.com", "michael.clark@elpaso.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/30.", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 933 MMBtu/d (86%), with San Juan lateral throughput at 864 MMBtu/d."},
+        {"msg": "lokay-m/sent_items/29.", "signal": "request", "quote": "Here is a spreadsheet that will hopefully help with reconciling the Mojave interconnect."}
+      ]
+    },
+    {
+      "process": "Portland real-time desk data scrape and DA/HA finals failures",
+      "description": "Real-time shift traders in Portland import day-ahead and hour-ahead finals from the ISO using the El Paso scrape tool. When Netscape or the scrape is down the finals are not created, and the shift reports it to Bill Williams and Dave Steiner and circulates replacement URLs.",
+      "actors": ["john.anderson@enron.com", "bill.williams@enron.com", "david.steiner@enron.com", "john.oh@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/102.", "signal": "stall", "quote": "The El Paso scrape was down from 5AM through the end of my night shift."},
+        {"msg": "williams-w3/inbox/93.", "signal": "stall", "quote": "there were no DA or HA finals created for 1/27 or the 1/28."},
+        {"msg": "williams-w3/inbox/100.", "signal": "rework", "quote": "http://localhost/elpaso/current.asp"},
+        {"msg": "williams-w3/inbox/98.", "signal": "rework", "quote": "The \"Real\" URL for El Paso Scrape"}
+      ]
+    },
+    {
+      "process": "Real-time shift schedule changes and trades",
+      "description": "The Portland real-time group posts a monthly shift schedule; staff trade shifts among themselves and must email Bill Williams and write changes on the schedule. Changes are relayed by email and manual notes.",
+      "actors": ["albert.meyers@enron.com", "bill.williams@enron.com", "john.anderson@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/13.", "signal": "request", "quote": "Please be sure to send me an email regarding changes, and write them on the schedule."},
+        {"msg": "williams-w3/inbox/95.", "signal": "occurrence", "quote": "Traded 1/29 day shift for 2/1 night shift.  See schedule for details."},
+        {"msg": "williams-w3/sent_items/13.", "signal": "handoff", "quote": "IF YOU HAVE ANY CONFLICTS THEN PLEASE TRADE WITH SOMEONE ELSE."}
+      ]
+    },
+    {
+      "process": "Real-time deal entry instructions and daily model sends",
+      "description": "Portland desk staff receive trading-desk instructions for Enpower deal entry and special deals (leading deal at PV), and send out daily EPE model files to the counterparty. These are routine handoffs between traders, schedulers and external contacts.",
+      "actors": ["bill.williams@enron.com", "lester.rawson@enron.com", "albert.meyers@enron.com", "john.postlethwaite@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/16.", "signal": "request", "quote": "please use EPMI-WEST-PERFORMANCE for the trading desk."},
+        {"msg": "williams-w3/inbox/103.", "signal": "handoff", "quote": "Steve was supposed to let the dispatchers know all the details."},
+        {"msg": "williams-w3/inbox/94.", "signal": "occurrence", "quote": "Please find the enclosed epe model for 01/25/02:"},
+        {"msg": "williams-w3/inbox/96.", "signal": "request", "quote": "The following expense report is ready for approval:"}
+      ]
+    }
+  ]
+}

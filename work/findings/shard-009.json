@@ -1,0 +1,114 @@
+{
+  "shard": "shard-009",
+  "shard_hash": "a3135e093b09a94b",
+  "messages_read": 85,
+  "observations": [
+    {
+      "process": "EOL deal handling and change control in Sitara",
+      "description": "Logistics schedulers must keep EOL deal tickets unchanged and communicate any volume or path change to Daren Farmer. Changes are made after the fact (customer splits volume, path edited), then Pat Clynes and Mark McCoy chase and re-explain the rule.",
+      "actors": ["pat.clynes@enron.com", "mary.poorman@enron.com", "daren.farmer@enron.com", "mark.mccoy@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1298.", "signal": "reminder", "quote": "All EOL deals at Katy must stay at the tailgate of the Exxon Katy Plant"},
+        {"msg": "farmer-d/logistics/1299.", "signal": "request", "quote": "Please be careful of EOL deals."},
+        {"msg": "farmer-d/logistics/1299.", "signal": "stall", "quote": "I got a call on Friday evening about this"},
+        {"msg": "farmer-d/logistics/1300.", "signal": "rework", "quote": "Aquila split the volume between two points, that is why the deal changed."},
+        {"msg": "farmer-d/logistics/1302.", "signal": "rework", "quote": "any deal they make on EOL cannot be changed in any way"}
+      ]
+    },
+    {
+      "process": "Deal booking, linking and counterparty fixes across Sitara, Tagg and EOL",
+      "description": "Risk/ops staff such as Darron Giron correct deal tickets, counterparty names, Sitara numbers and books after EOL deals fail or are booked wrongly. Trade credit, accounting and risk groups send corrections and ask for confirmation, and rules for linking Tagg and Sitara numbers have to be restated.",
+      "actors": ["darron.giron@enron.com", "kevin.radous@enron.com", "lesli.campbell@enron.com", "karie.hastings@enron.com", "gary.stadler@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/710.", "signal": "reminder", "quote": "Manually rebook every EOL deal that fails"},
+        {"msg": "giron-d/sent/710.", "signal": "request", "quote": "Link all physical Tagg deals by putting the Sitara number in the LINK field"},
+        {"msg": "giron-d/sent/724.", "signal": "rework", "quote": "I changed the counterparty name in Tagg"},
+        {"msg": "giron-d/sent/724.", "signal": "request", "quote": "Could you please make sure that this deal was really done with Dynegy Eenrgy"},
+        {"msg": "giron-d/sent/721.", "signal": "handoff", "quote": "The new exchange deals for the EMW Park & Loan are 350499 and 350511."},
+        {"msg": "giron-d/sent/721.", "signal": "stall", "quote": "Can you let me know when you finish correcting this EOL deal and the correct"},
+        {"msg": "giron-d/sent/711.", "signal": "request", "quote": "We need to have two more books created as soon as possible."}
+      ]
+    },
+    {
+      "process": "Unassigned meter volumes needing a deal or writeoff",
+      "description": "Logistics analysts find flow at meters with no deal, or duplicate purchases, and ask Daren Farmer whether to create a deal, extend a ticket, or write off to unaccounted-for gas. Each is an individual email request that waits on one person's answer.",
+      "actors": ["clem.cernosek@enron.com", "mary.poorman@enron.com", "daren.farmer@enron.com", "pat.clynes@enron.com", "robert.lloyd@enron.com", "karen.lindley@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1346.", "signal": "request", "quote": "Logistics needs either a deal to record these volumes which have"},
+        {"msg": "farmer-d/logistics/1347.", "signal": "request", "quote": "Please let me know if we should be paying the swing parties"},
+        {"msg": "farmer-d/logistics/1349.", "signal": "request", "quote": "I feel that a sales deal should be out there."},
+        {"msg": "farmer-d/logistics/1342.", "signal": "request", "quote": "do you want to"},
+        {"msg": "farmer-d/logistics/1317.", "signal": "request", "quote": "Will there be a Buyback ticket for Formosa during August 2000 activity."},
+        {"msg": "farmer-d/logistics/1333.", "signal": "handoff", "quote": "Mark has informed me that one of you would handle anything prior to 5/00 on"}
+      ]
+    },
+    {
+      "process": "Invoice price and settlement corrections",
+      "description": "Billing and settlement staff ask logistics or risk to verify a Sitara price after a customer disputes it or an adjustment is not reflected. The invoice run is waiting on the fix, so they chase.",
+      "actors": ["nicole.vo@enron.com", "daren.farmer@enron.com", "kevin.drachenberg@enron.com", "darron.giron@enron.com", "lee.papayoti@enron.com", "stacey.neuweiler@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1309.", "signal": "request", "quote": "Please verify the price and let me know"},
+        {"msg": "giron-d/sent/717.", "signal": "stall", "quote": "Have you had a chance to look at this adjustment to $.1134?"},
+        {"msg": "giron-d/sent/717.", "signal": "occurrence", "quote": "I'd like to include this adjustment on the 7/00 invoice I'm sending out"},
+        {"msg": "farmer-d/logistics/1304.", "signal": "occurrence", "quote": "It's been created - sitara # 343421"},
+        {"msg": "farmer-d/logistics/1327.", "signal": "request", "quote": "Please do not pay this charge when we receive"}
+      ]
+    },
+    {
+      "process": "Pipeline outage and maintenance notices to logistics",
+      "description": "Gas control forwards pipeline pigging, shut-in and capacity-reduction notices to the logistics team. Dates change and notices get re-forwarded, and follow-up letters to producers must be sent.",
+      "actors": ["gary.hanks@enron.com", "cheryl.dudley@enron.com", "daren.farmer@enron.com", "pat.clynes@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1315.", "signal": "occurrence", "quote": "The meters will be shut-in early on the morning of August 15"},
+        {"msg": "farmer-d/logistics/1331.", "signal": "rework", "quote": "The Baytown 12\" pigging project scheduled for August 15 has been cancelled."},
+        {"msg": "farmer-d/logistics/1375.", "signal": "reminder", "quote": "Please make sure letters are sent out this week for the Baytown 12\" pigging"},
+        {"msg": "farmer-d/logistics/1332.", "signal": "occurrence", "quote": "This is a reduction in total capacity from 528,000 to 400,000 at Station 809."}
+      ]
+    },
+    {
+      "process": "Bridge and EOL-Sitara error monitoring",
+      "description": "Deals erroring out in the bridge or EOL spreadsheet must be watched and fixed by the support group. Farmer's team flags errors and waits for a fix confirmation.",
+      "actors": ["thomas.engel@enron.com", "daren.farmer@enron.com", "mary.smith@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1323.", "signal": "reminder", "quote": "Keep an eye on the bridge - these are still erroring out."},
+        {"msg": "farmer-d/logistics/1326.", "signal": "handoff", "quote": "This is fixed as of right now.  Don't see it in the bridge monitor as"}
+      ]
+    },
+    {
+      "process": "Counterparty existing-deal queries for risk and origination",
+      "description": "Origination asks risk management for a list of existing transactions with counterparty families. Giron runs a query, then must answer follow-ups about coverage and look up the Meta ID.",
+      "actors": ["darron.giron@enron.com", "gregg.penman@enron.com", "kevin.radous@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/729.", "signal": "request", "quote": "Please send me the Meta ID.  I don't remember it."},
+        {"msg": "giron-d/sent/728.", "signal": "occurrence", "quote": "I used the following counterparties in the query:"},
+        {"msg": "giron-d/sent/722.", "signal": "stall", "quote": "There is still a remaining difference of  771.00 dollars that IM Central"}
+      ]
+    },
+    {
+      "process": "Daily nominations and weekend on-call handoff",
+      "description": "Customers such as Calpine send daily gas nomination documents and on-call staff circulate weekend notes to the logistics group. These are routine emails requiring manual pickup.",
+      "actors": ["rickya@calpine.com", "robert.lloyd@enron.com", "mark.mccoy@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1330.", "signal": "occurrence", "quote": "Calpine Daily Gas Nomination (weekend)"},
+        {"msg": "farmer-d/logistics/1334.", "signal": "handoff", "quote": "Attached are the notes from this weekend."}
+      ]
+    },
+    {
+      "process": "Monthly activity driver survey and reporting requests",
+      "description": "Finance asks every cost centre to complete monthly activity surveys by a deadline. Owners must fill and return them manually each month.",
+      "actors": ["james.scribner@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1319.", "signal": "request", "quote": "Need the activity driver surveys completed for July and August"}
+      ]
+    },
+    {
+      "process": "Correcting email addresses in distribution lists",
+      "description": "Staff have to remind group lists to use the right address so they get EES sheets and cut notes. The same correction is sent repeatedly.",
+      "actors": ["bill.williams@enron.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/471.", "signal": "reminder", "quote": "Bill Williams III needs to appear in the outlook box, otherwise I do not receive the email."},
+        {"msg": "giron-d/sent/737.", "signal": "reminder", "quote": "Use dgiron@enron.com for my email address."}
+      ]
+    }
+  ]
+}

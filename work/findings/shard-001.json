@@ -1,0 +1,148 @@
+{
+  "shard": "shard-001",
+  "shard_hash": "150e19a761ef4370",
+  "messages_read": 105,
+  "observations": [
+    {
+      "process": "Daily gas nomination from Calpine",
+      "description": "Calpine fuel supply emails a daily nomination Word document to the Enron logistics desk, usually after a phone call, and the desk confirms volumes and path. It recurs almost every day for years with the recipient list changing, and relies on phone follow-up for changes.",
+      "actors": ["rickya@calpine.com", "robert.lloyd@enron.com", "daren.farmer@enron.com", "mary.poorman@enron.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/579.", "signal": "occurrence", "quote": "Subject: Calpine Daily Gas Nomination"},
+        {"msg": "farmer-d/logistics/880.", "signal": "occurrence", "quote": "As we spoke of this morning."},
+        {"msg": "farmer-d/logistics/1027.", "signal": "occurrence", "quote": "As we spoke about by phone, here is the nomination, Thanks."},
+        {"msg": "farmer-d/logistics/1099.", "signal": "occurrence", "quote": "Yesterdays (10th) as we spoke of by"},
+        {"msg": "farmer-d/logistics/1411.", "signal": "occurrence", "quote": "As we spoke of by phone. Thanks."},
+        {"msg": "farmer-d/logistics/1537.", "signal": "occurrence", "quote": "Subject: Calpine Daily Gas Nomination"},
+        {"msg": "farmer-d/logistics/184.", "signal": "occurrence", "quote": "Subject: Calpine Daily Gas Nomination"},
+        {"msg": "farmer-d/logistics/169.", "signal": "occurrence", "quote": "Will be out Friday, will call if there are any changes.Thanks"},
+        {"msg": "farmer-d/logistics/619.", "signal": "occurrence", "quote": "Subject: Calpine January 2000 Nomination"},
+        {"msg": "giron-d/sent/795.", "signal": "handoff", "quote": "Confirmed on my end. Same volumes as yesterday, no changes to the path."}
+      ]
+    },
+    {
+      "process": "Third-party pipeline and customer nominations and actuals intake",
+      "description": "Customers and pipelines (TXU, Reliant, Enron Methanol) send nomination or actuals spreadsheets by email, which are forwarded to schedulers for entry into the nom and allocation systems. It is a manual forward-and-key cycle triggered by each day or month.",
+      "actors": ["timpowell@txu.com", "ami.chokshi@enron.com", "daren.farmer@enron.com", "carlos.rodriguez@enron.com", "michael.mitcham@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/615.", "signal": "occurrence", "quote": "Subject: HPL Nominations for December 28, 1999"},
+        {"msg": "farmer-d/logistics/627.", "signal": "occurrence", "quote": "Subject: Enron Actuals for December 28, 1999"},
+        {"msg": "farmer-d/logistics/628.", "signal": "occurrence", "quote": "Subject: HPL Nomination for December 30, 1999"},
+        {"msg": "farmer-d/logistics/651.", "signal": "occurrence", "quote": "Subject: Enron Actuals for January 4, 2000"},
+        {"msg": "farmer-d/logistics/620.", "signal": "handoff", "quote": "Subject: JAN NOMS"},
+        {"msg": "farmer-d/logistics/653.", "signal": "handoff", "quote": "Subject: 5th Noms"},
+        {"msg": "farmer-d/logistics/607.", "signal": "occurrence", "quote": "Enron Methanol Company nominates the following requirements for the Methanol"},
+        {"msg": "farmer-d/logistics/657.", "signal": "handoff", "quote": "I've moved around volumes in order to keep the Enron"}
+      ]
+    },
+    {
+      "process": "Missing or expired deal tickets in Sitara blocking settlement",
+      "description": "Volume management and settlement staff find meters with flow but no deal, or an expired deal, and ask the desk (mostly Daren Farmer) to extend or create a Sitara ticket. Requests also come from traders to set up spot tickets; they stall waiting for Daren to act and need follow-ups.",
+      "actors": ["howard.camp@enron.com", "daren.farmer@enron.com", "aimee.lannou@enron.com", "stella.morris@enron.com", "donald.reinhardt@enron.com", "jackie.young@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/590.", "signal": "request", "quote": "Sitara Deal 92943 for meter 1431 has expired on Oct 31, 1999"},
+        {"msg": "farmer-d/logistics/591.", "signal": "handoff", "quote": "Could you please resolve this issue for Howard?"},
+        {"msg": "farmer-d/logistics/596.", "signal": "request", "quote": "deal 96731 is not in CPR for 6/98 or OSS."},
+        {"msg": "farmer-d/logistics/1224.", "signal": "request", "quote": "I checked the deal ticket (286824) and it ends on 6/17."},
+        {"msg": "farmer-d/logistics/638.", "signal": "request", "quote": "Please establish a spot ticket for United Oil & Minerals, Inc. at meter 5053"},
+        {"msg": "farmer-d/logistics/647.", "signal": "request", "quote": "Please create a Sitara record for this production at your"},
+        {"msg": "farmer-d/logistics/606.", "signal": "request", "quote": "can you please look into this for me and see if you can provide me"},
+        {"msg": "farmer-d/logistics/604.", "signal": "stall", "quote": "I have a feeling I won't be hearing from him."}
+      ]
+    },
+    {
+      "process": "UA4 unallocated volume research",
+      "description": "Staff such as Stella Morris investigate UA4 report items where volume was allocated to a meter or contract but no deal exists in OSS or CPR, then ask Daren Farmer and Howard Camp what contract applies. Answers are slow and she must resend or revise her notes.",
+      "actors": ["stella.morris@enron.com", "daren.farmer@enron.com", "howard.camp@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/595.", "signal": "request", "quote": "Daren - I need your help in resolving this issue."},
+        {"msg": "farmer-d/logistics/617.", "signal": "reminder", "quote": "I need some information for Daren before it"},
+        {"msg": "farmer-d/logistics/621.", "signal": "request", "quote": "Daren is there a deal in CPR which may not have fed over to OSS?"},
+        {"msg": "farmer-d/logistics/622.", "signal": "rework", "quote": "Revision - According to measurement, there is flow of 7,394 in 8/98"},
+        {"msg": "farmer-d/logistics/670.", "signal": "stall", "quote": "So, is this ok now?"}
+      ]
+    },
+    {
+      "process": "Meter allocation and imbalance corrections",
+      "description": "Volume management asks schedulers or allocators to zero out, reallocate or fix volumes on specific meters and packages, often for prior months. Items bounce between people and get chased when nobody picks them up.",
+      "actors": ["howard.camp@enron.com", "george.grant@enron.com", "anita.luong@enron.com", "kenneth.seaman@enron.com", "kimberly.vaughn@enron.com", "aimee.lannou@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/583.", "signal": "request", "quote": "Allocate flow of 149 to 012-64610-02-055 Deliv Package Id 392"},
+        {"msg": "farmer-d/logistics/581.", "signal": "handoff", "quote": "Subject: Meter 7268 Nov Allocation"},
+        {"msg": "farmer-d/logistics/582.", "signal": "reminder", "quote": "We need to resolve this as soon as possible so Settlement"},
+        {"msg": "farmer-d/logistics/605.", "signal": "stall", "quote": "No one resolved this. It still needs to be done."},
+        {"msg": "farmer-d/logistics/654.", "signal": "rework", "quote": "The gas looks like it is not allocating correctly in Jan."},
+        {"msg": "farmer-d/logistics/1227.", "signal": "request", "quote": "I would like to go over what has been allocated"}
+      ]
+    },
+    {
+      "process": "Month-end Unify to Sitara bridge back and close",
+      "description": "Each month Melissa Ratnala sends the close schedule with the bridge back deadline, mass draft and accrual start, and schedulers must clear bridge back errors before the cutoff. Errors are chased to Daren Farmer for the right deal, with tight deadlines.",
+      "actors": ["melissa.ratnala@enron.com", "charlotte.hawkins@enron.com", "anita.luong@enron.com", "daren.farmer@enron.com", "george.grant@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/589.", "signal": "occurrence", "quote": "Unify to Sitara bridge back 1:45p.m. Thursday, Dec 30th (all errors must be"},
+        {"msg": "farmer-d/logistics/976.", "signal": "occurrence", "quote": "Unify to Sitara bridge back 1:45p.m. Friday, March 31st (all errors must be"},
+        {"msg": "farmer-d/logistics/629.", "signal": "request", "quote": "I have to be clear by noon tomorrow"},
+        {"msg": "farmer-d/logistics/649.", "signal": "request", "quote": "Meter 980068 has a bridge back error for 9/99 production."}
+      ]
+    },
+    {
+      "process": "Monthly buyback, swing and industrial customer setup",
+      "description": "Each month the desk sets up base, swing and buyback tickets for industrial customers (Valero, Lyondell, Beaumont Methanol) and circulates buyback spreadsheets. Disputes over whether buybacks apply, and mis-ranked deals that fail to allocate, need status chasers.",
+      "actors": ["kenneth.seaman@enron.com", "howard.camp@enron.com", "robert.lloyd@enron.com", "julie.meyers@enron.com", "gary.lamphier@enron.com", "pat.clynes@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/593.", "signal": "request", "quote": "My latest understanding is the buyback will be in place through 12/31/99."},
+        {"msg": "farmer-d/logistics/601.", "signal": "request", "quote": "Do we have an active buyback in place and how do you decide to use the"},
+        {"msg": "farmer-d/logistics/602.", "signal": "request", "quote": "Please follow up with your counterpart to secure the letter of notice"},
+        {"msg": "farmer-d/logistics/626.", "signal": "stall", "quote": "What is the status of this?"},
+        {"msg": "farmer-d/logistics/642.", "signal": "rework", "quote": "These will not allocate properly as you know."},
+        {"msg": "farmer-d/logistics/645.", "signal": "occurrence", "quote": "Attached are the current buyback deals I'm aware of."},
+        {"msg": "farmer-d/logistics/662.", "signal": "handoff", "quote": "Scheduling will repath and renom Unify, and"},
+        {"msg": "farmer-d/logistics/650.", "signal": "reminder", "quote": "PLEASE MAKE SURE"},
+        {"msg": "farmer-d/logistics/1078.", "signal": "occurrence", "quote": "Here are the updates for May."},
+        {"msg": "farmer-d/logistics/1253.", "signal": "reminder", "quote": "Please make sure that Gary gets a copy of the Industrial spreadsheet."}
+      ]
+    },
+    {
+      "process": "HL&P flow month-to-date spreadsheet distribution",
+      "description": "Kimberly Vaughn emails the latest HL&P flow numbers spreadsheet to Janet Wallis, Howard Camp and Daren Farmer many times a month. It is a manual recurring report, and discrepancies lead to Sitara nom changes.",
+      "actors": ["kimberly.vaughn@enron.com", "janet.wallis@enron.com", "howard.camp@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/603.", "signal": "occurrence", "quote": "I have updated the HL&P flow MTD."},
+        {"msg": "farmer-d/logistics/630.", "signal": "occurrence", "quote": "Attached are the most recent numbers."},
+        {"msg": "farmer-d/logistics/660.", "signal": "occurrence", "quote": "Attached are the most recent numbers."},
+        {"msg": "farmer-d/logistics/678.", "signal": "occurrence", "quote": "Here are the most recent numbers."},
+        {"msg": "farmer-d/logistics/697.", "signal": "occurrence", "quote": "The most recent numbers"},
+        {"msg": "farmer-d/logistics/644.", "signal": "occurrence", "quote": "Attached is the best available for December."},
+        {"msg": "farmer-d/logistics/652.", "signal": "occurrence", "quote": "Attached is the HL&P spreadsheet for January."}
+      ]
+    },
+    {
+      "process": "Desk coverage handoffs during absences",
+      "description": "Schedulers send out-of-office emails listing who covers daily noms, confirmations, pathing and bridge back for each pipeline. The coverage map is rewritten by hand each time and sent to wide lists.",
+      "actors": ["carlos.rodriguez@enron.com", "mark.mccoy@enron.com", "robert.lloyd@enron.com", "mary.poorman@enron.com", "brenda.herod@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/611.", "signal": "handoff", "quote": "I have asked Steve Venturatos to be the point person for Texas Operations."},
+        {"msg": "farmer-d/logistics/1269.", "signal": "handoff", "quote": "Oneok transport--daily scheduling"},
+        {"msg": "farmer-d/logistics/1301.", "signal": "handoff", "quote": "please call Mark"},
+        {"msg": "farmer-d/logistics/1382.", "signal": "handoff", "quote": "In my absence please contact"},
+        {"msg": "farmer-d/logistics/1501.", "signal": "handoff", "quote": "Bob C - Daily noms, path ENE and Bridge Back"},
+        {"msg": "farmer-d/logistics/1547.", "signal": "handoff", "quote": "Bob C - Daily noms HPL & ENA, path ENA and Bridge Back"},
+        {"msg": "farmer-d/logistics/142.", "signal": "handoff", "quote": "Tom Acton will be my back up"}
+      ]
+    },
+    {
+      "process": "Unpathed gas and unclear scheduling ownership on pipelines",
+      "description": "Schedulers find unpathed deals or supply gaps (King Ranch, Channel, MidCon, Cage Ranch) and ask who owns them, since assignments were unclear. Managers repeat that Sitara and Unify must be kept accurate because discrepancies cost the desk.",
+      "actors": ["mandy.mackinnon@enron.com", "pat.clynes@enron.com", "daren.farmer@enron.com", "stella.morris@enron.com", "brenda.herod@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/585.", "signal": "request", "quote": "There are two fields of gas that I am having difficulty with in the Unify"},
+        {"msg": "farmer-d/logistics/640.", "signal": "stall", "quote": "HPL Operational seems to be left unassigned."},
+        {"msg": "farmer-d/logistics/613.", "signal": "reminder", "quote": "Please keep in mind that there are interstate sales"},
+        {"msg": "farmer-d/logistics/1008.", "signal": "reminder", "quote": "Too many \ndiscrepancies"},
+        {"msg": "farmer-d/logistics/1033.", "signal": "reminder", "quote": "it is critical that we"},
+        {"msg": "farmer-d/logistics/663.", "signal": "request", "quote": "Darren,  we had a situation in December that we need your help to resolve."}
+      ]
+    }
+  ]
+}

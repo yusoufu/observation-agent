@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the company loses time</title>
+<style>
+  :root{
+    --ink:#16181d; --ink2:#4a4f5a; --ink3:#8a8f99; --line:#e4e1da; --paper:#faf8f4; --card:#ffffff;
+    --accent:#1f5f4a; --accent-soft:#e3efe9; --warn:#a4542a; --warn-soft:#f6e9e1; --hl:#fff1a8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--paper);color:var(--ink);
+    font:15px/1.5 "Inter","SF Pro Text",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    -webkit-font-smoothing:antialiased}
+  .wrap{max-width:1240px;margin:0 auto;padding:40px 32px 80px}
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
+    border-bottom:1px solid var(--line);padding-bottom:22px}
+  h1{font:600 34px/1.1 "Iowan Old Style","Charter",Georgia,serif;letter-spacing:-.01em;margin:0 0 8px}
+  .sub{color:var(--ink2);max-width:720px}
+  .stamp{color:var(--ink3);font-size:13px;text-align:right;white-space:nowrap}
+  .kpis{display:grid;grid-template-columns:1.6fr 1.2fr 1fr 1fr 1fr;gap:14px;margin:26px 0 30px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;cursor:pointer;
+    transition:border-color .15s}
+  .kpi:hover{border-color:var(--accent)}
+  .kpi .v{font:600 30px/1.1 "Iowan Old Style",Georgia,serif;font-variant-numeric:tabular-nums}
+  .kpi.big .v{font-size:44px;color:var(--accent)}
+  .kpi .l{color:var(--ink3);font-size:12.5px;text-transform:none;margin-top:6px}
+  .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .panel h2{font-size:13px;font-weight:600;line-height:1;color:var(--ink3);letter-spacing:.02em;margin:0;padding:16px 20px;
+    border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  th{font-weight:500;font-size:12px;color:var(--ink3);text-align:right;padding:10px 10px;white-space:nowrap;border-bottom:1px solid var(--line)}
+  th:nth-child(2){text-align:left}
+  td{padding:11px 10px;border-bottom:1px solid #f0ede7;text-align:right;vertical-align:middle}
+  td.name{text-align:left;width:46%}
+  td.name b{font-weight:550;display:block}
+  td.name span{color:var(--ink3);font-size:12.5px}
+  tr.row{cursor:pointer}
+  tr.row:hover td{background:#fbfaf7}
+  tr.row.sel td{background:var(--accent-soft)}
+  .bar{height:6px;border-radius:3px;background:var(--accent);opacity:.85;margin-top:6px}
+  .rank{color:var(--ink3);width:28px}
+  .tag{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);margin-left:6px}
+  .tag.w{background:var(--warn-soft);color:var(--warn)}
+  #detail{padding:22px 24px 26px;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+  #detail h3{font:600 24px/1.2 "Iowan Old Style",Georgia,serif;margin:0 0 8px}
+  .muted{color:var(--ink2)}
+  .formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0;padding:14px 16px;
+    background:var(--paper);border:1px solid var(--line);border-radius:10px;font-variant-numeric:tabular-nums}
+  .formula .t{display:flex;flex-direction:column;align-items:center}
+  .formula .t b{font:600 19px "Iowan Old Style",Georgia,serif}
+  .formula .t small{color:var(--ink3);font-size:11px}
+  .formula .op{color:var(--ink3);font-size:18px}
+  .formula .t.click{cursor:pointer;border-bottom:1px dashed var(--accent)}
+  h4{font-size:12.5px;color:var(--ink3);font-weight:500;margin:22px 0 8px}
+  .ev{border-left:3px solid var(--accent);padding:6px 12px;margin:8px 0;cursor:pointer;border-radius:0 6px 6px 0}
+  .ev:hover{background:var(--paper)}
+  .ev q{display:block;font-family:"Iowan Old Style",Georgia,serif;font-size:15px}
+  .ev .m{font:12px ui-monospace,Menlo,monospace;color:var(--ink3)}
+  .ev.stall,.ev.reminder,.ev.rework{border-left-color:var(--warn)}
+  .chips span{display:inline-block;background:var(--paper);border:1px solid var(--line);border-radius:99px;
+    padding:3px 10px;margin:0 6px 6px 0;font-size:12.5px}
+  .tabs{display:flex;gap:6px;margin:34px 0 14px}
+  .tabs button{font:inherit;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 16px;cursor:pointer;color:var(--ink2)}
+  .tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .arts{display:grid;grid-template-columns:280px minmax(0,1fr);gap:22px}
+  .artlist div{padding:12px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+  .artlist div.on{background:var(--accent-soft)}
+  .artlist small{color:var(--ink3);display:block}
+  .md{padding:24px 30px;font-size:15px}
+  .md h1,.md h2,.md h3{font-family:"Iowan Old Style",Georgia,serif;line-height:1.2}
+  .md h1{font-size:26px}
+  .md code{font:12.5px ui-monospace,Menlo,monospace;background:var(--paper);padding:1px 5px;border-radius:4px}
+  .md a.cite{color:var(--accent);font-weight:600;text-decoration:none;cursor:pointer}
+  .md table td,.md table th{border:1px solid var(--line);text-align:left}
+  .method{color:var(--ink2);font-size:13.5px;columns:2;column-gap:40px;padding:22px 26px}
+  .method p{margin:0 0 10px;break-inside:avoid}
+  #modal{position:fixed;inset:0;background:rgba(22,24,29,.45);display:none;align-items:center;justify-content:center;z-index:9}
+  #modal.on{display:flex}
+  #modal .box{background:var(--card);width:min(920px,92vw);max-height:88vh;border-radius:14px;display:flex;flex-direction:column;overflow:hidden}
+  #modal .hd{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  #modal .hd code{font:13px ui-monospace,Menlo,monospace}
+  #modal pre{margin:0;padding:18px 22px;overflow:auto;white-space:pre-wrap;font:12.5px/1.55 ui-monospace,Menlo,monospace}
+  #modal mark{background:var(--hl);padding:1px 0}
+  #modal .cites{padding:10px 20px;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink2);max-height:120px;overflow:auto}
+  .x{border:0;background:none;font-size:22px;cursor:pointer;color:var(--ink3)}
+  .hidden{display:none}
+  @media (max-width:1100px){.grid{grid-template-columns:1fr}#detail{position:static;max-height:none}.kpis{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Where the company loses time</h1>
+      <div class="sub" id="sub"></div>
+    </div>
+    <div class="stamp" id="stamp"></div>
+  </header>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="tabs">
+    <button class="on" data-tab="opps">Opportunities</button>
+    <button data-tab="arts">Drafted artifacts</button>
+    <button data-tab="method">Method and coverage</button>
+  </div>
+
+  <section id="tab-opps" class="grid">
+    <div class="panel">
+      <h2><span>Ranked automation opportunities</span><span id="ratebox"></span></h2>
+      <table><thead><tr><th>#</th><th>Process</th><th>Instances</th><th>Hrs/mo</th><th>$/mo</th><th>Running</th></tr></thead>
+      <tbody id="rows"></tbody></table>
+    </div>
+    <div class="panel" id="detail"></div>
+  </section>
+
+  <section id="tab-arts" class="hidden">
+    <div class="arts">
+      <div class="panel artlist" id="artlist"></div>
+      <div class="panel md" id="artbody"></div>
+    </div>
+  </section>
+
+  <section id="tab-method" class="hidden">
+    <div class="panel method" id="method"></div>
+  </section>
+</div>
+
+<div id="modal"><div class="box">
+  <div class="hd"><code id="mid"></code><button class="x" onclick="closeMsg()">&times;</button></div>
+  <div class="cites" id="mcites"></div>
+  <pre id="mraw"></pre>
+</div></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const fmt$ = n => "$" + Math.round(n).toLocaleString("en-US");
+const fmtN = n => Number(n).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D, sel;
+
+fetch("/api/data").then(r => r.json()).then(d => { D = d; render(); });
+
+function render(){
+  const t = D.totals, c = D.coverage;
+  $("#sub").textContent = `${fmtN(c.files)} emails read end to end. ${c.duplicates} duplicates folded into their originals, ${fmtN(c.canonical)} distinct messages analysed. Every number below opens the messages it came from.`;
+  $("#stamp").innerHTML = `Generated ${esc(D.generated)}<br>Blended rate ${fmt$(D.rate)}/hour`;
+  $("#ratebox").textContent = `${fmt$(D.rate)}/h blended`;
+  const k = [
+    ["big", fmt$(t.dollars_per_month), "automatable cost per month", () => pick(D.processes[0].id)],
+    ["", fmt$(t.adjusted_dollars_per_month), "adjusted for missing archive files", () => tab("method")],
+    ["", t.processes, "recurring processes", () => tab("opps")],
+    ["", fmtN(t.citations), "verbatim citations", () => tab("method")],
+    ["", t.artifacts, "drafted artifacts", () => tab("arts")],
+  ];
+  $("#kpis").innerHTML = k.map((x,i) => `<div class="kpi ${x[0]}" data-i="${i}"><div class="v">${x[1]}</div><div class="l">${x[2]}</div></div>`).join("");
+  document.querySelectorAll(".kpi").forEach(el => el.onclick = k[+el.dataset.i][3]);
+  const max = Math.max(...D.processes.map(p => p.dollars_per_month));
+  let run = 0;
+  $("#rows").innerHTML = D.processes.map(p => {
+    run += p.dollars_per_month;
+    const art = p.artifact_queued && D.artifacts.some(a => a.process_id === p.id) ? `<span class="tag">artifact</span>` : "";
+    const st = p.stalled_thread_count ? `<span class="tag w">${p.stalled_thread_count} stalled</span>` : "";
+    return `<tr class="row" data-id="${p.id}">
+      <td class="rank">${p.rank}</td>
+      <td class="name"><b>${esc(p.name)}${art}</b><span>${esc(p.first_seen||"")} to ${esc(p.last_seen||"")} ${st}</span>
+        <div class="bar" style="width:${Math.max(3, 100*p.dollars_per_month/max)}%"></div></td>
+      <td>${p.occurrences}</td><td>${p.hours_per_month}</td><td><b>${fmt$(p.dollars_per_month)}</b></td><td class="muted">${fmt$(run)}</td></tr>`;
+  }).join("");
+  document.querySelectorAll("tr.row").forEach(tr => tr.onclick = () => pick(tr.dataset.id));
+  pick(D.processes[0].id);
+  renderArts(); renderMethod();
+  document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => tab(b.dataset.tab));
+}
+
+function tab(name){
+  document.querySelectorAll(".tabs button").forEach(b => b.classList.toggle("on", b.dataset.tab === name));
+  ["opps","arts","method"].forEach(n => $("#tab-"+n).classList.toggle("hidden", n !== name));
+}
+
+function pick(id){
+  tab("opps");
+  sel = D.processes.find(p => p.id === id);
+  document.querySelectorAll("tr.row").forEach(tr => tr.classList.toggle("sel", tr.dataset.id === id));
+  const p = sel, art = D.artifacts.find(a => a.process_id === p.id);
+  $("#detail").innerHTML = `
+    <div class="muted" style="font-size:12.5px">Rank ${p.rank} &middot; ${p.id}</div>
+    <h3>${esc(p.name)}</h3>
+    <div class="muted">${esc(p.description)}</div>
+    <div class="formula">
+      <div class="t click" onclick="showThreads()"><b>${p.occurrences}</b><small>instances</small></div><span class="op">&divide;</span>
+      <div class="t"><b>${p.span_months}</b><small>months seen</small></div><span class="op">&times;</span>
+      <div class="t"><b>${p.minutes_per_occurrence}</b><small>min each</small></div><span class="op">&times;</span>
+      <div class="t"><b>${Math.round(p.automatable_share*100)}%</b><small>automatable</small></div><span class="op">=</span>
+      <div class="t"><b>${p.hours_per_month} h</b><small>per month</small></div><span class="op">&times; ${fmt$(D.rate)} =</span>
+      <div class="t"><b style="color:var(--accent)">${fmt$(p.dollars_per_month)}</b><small>per month</small></div>
+    </div>
+    <div class="muted" style="font-size:13px;margin-bottom:8px">Adjusted for files missing from the archive: <b>${fmt$(p.adjusted_dollars_per_month)}</b>/month (${p.adjusted_hours_per_month} h). Ranking uses the observed figure.</div>
+    <div class="muted" style="font-size:13px"><b>Why these estimates:</b> ${esc(p.estimate_rationale)}</div>
+    <h4>Where it stalls</h4><div>${esc(p.stall_summary)} <span class="muted">${p.stalled_thread_count} of ${p.threads.length} threads had a gap over 48 hours.</span></div>
+    <h4>Opportunity</h4><div><b>${esc(p.opportunity.title)}.</b> ${esc(p.opportunity.what_to_automate)}
+      ${art ? `<div style="margin-top:8px"><a href="#" onclick="openArt('${p.id}');return false">Open the drafted ${esc(art.type)} &rarr;</a></div>` : ""}</div>
+    <h4>Who touches it</h4><div class="chips">${p.actors.map(a => `<span>${esc(a.who)} &middot; ${a.messages}</span>`).join("")}</div>
+    <h4 id="evh">Evidence (${p.evidence.length} quotes from ${p.messages.length} messages)</h4>
+    <div id="evlist">${p.evidence.map(e => `<div class="ev ${e.signal}" onclick="openMsg('${esc(e.msg)}')">
+      <q>${esc(e.quote)}</q><span class="m">${esc(e.msg)} &middot; ${e.signal}</span></div>`).join("")}</div>`;
+}
+
+function showThreads(){
+  const p = sel;
+  $("#evh").textContent = `${p.occurrences} instances in ${p.threads.length} threads (${p.counted_messages} messages)`;
+  $("#evlist").innerHTML = `<div class="muted" style="font-size:13px;margin-bottom:8px">An instance is one day of activity on one thread. Each thread below was cited as this process; all of its messages in the archive are counted. ${p.shared_threads.length ? p.shared_threads.length + " cited threads count toward another process that cites them more." : ""}</div>` +
+    p.threads.map(t => `<div class="ev"><q>${esc(t.thread || "(no subject)")}</q><span class="m">${t.instances} instances &middot; ${t.messages} messages &middot; ${t.cited} cited</span></div>`).join("") +
+    `<h4>Cited quotes</h4>` +
+    p.evidence.map(e => `<div class="ev ${e.signal}" onclick="openMsg('${esc(e.msg)}')"><q>${esc(e.quote)}</q><span class="m">${esc(e.msg)}</span></div>`).join("");
+}
+
+async function openMsg(id){
+  const r = await fetch("/api/msg?id=" + encodeURIComponent(id)).then(r => r.json());
+  $("#mid").textContent = "corpus/" + id;
+  const spans = r.citations.flatMap(c => c.spans).sort((a,b) => a[0]-b[0]);
+  let out = "", pos = 0;
+  for (const [s,e] of spans){ if (s < pos) continue; out += esc(r.raw.slice(pos,s)) + "<mark>" + esc(r.raw.slice(s,e)) + "</mark>"; pos = e; }
+  out += esc(r.raw.slice(pos));
+  $("#mraw").innerHTML = out;
+  $("#mcites").innerHTML = r.citations.length ? "Cited by: " + [...new Set(r.citations.map(c => `${c.process} ${esc(c.name)}`))].join(" &middot; ") : "Not cited.";
+  $("#modal").classList.add("on");
+  const m = $("#mraw mark"); if (m) m.scrollIntoView({block:"center"});
+}
+function closeMsg(){ $("#modal").classList.remove("on"); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeMsg(); });
+$("#modal").addEventListener("click", e => { if (e.target.id === "modal") closeMsg(); });
+
+function md(src, cites){
+  let h = esc(src);
+  h = h.replace(/^### (.*)$/gm,"<h3>$1</h3>").replace(/^## (.*)$/gm,"<h2>$1</h2>").replace(/^# (.*)$/gm,"<h1>$1</h1>")
+       .replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^*])\*([^*\n]+)\*/g,"$1<i>$2</i>")
+       .replace(/`([^`\n]+)`/g,"<code>$1</code>");
+  h = h.replace(/\[(\d+)\]/g, (m,n) => cites[n-1] ? `<a class="cite" onclick="openMsg('${esc(cites[n-1].msg)}')">[${n}]</a>` : m);
+  const lines = h.split("\n"); let out = "", list = null;
+  for (const l of lines){
+    const ul = l.match(/^\s*[-*] (.*)/), ol = l.match(/^\s*\d+\. (.*)/), tb = l.match(/^\|(.*)\|$/);
+    if (tb){ if (/^\|[\s:|-]+\|$/.test(l)) continue; if (list !== "table"){ if (list) out += `</${list}>`; out += "<table>"; list = "table"; }
+      out += "<tr>" + tb[1].split("|").map(c => `<td>${c.trim()}</td>`).join("") + "</tr>"; continue; }
+    if (ul || ol){ const t = ul ? "ul" : "ol"; if (list !== t){ if (list) out += `</${list}>`; out += `<${t}>`; list = t; } out += `<li>${(ul||ol)[1]}</li>`; continue; }
+    if (list){ out += `</${list}>`; list = null; }
+    out += /^<h\d/.test(l) ? l : (l.trim() ? `<p>${l}</p>` : "");
+  }
+  if (list) out += `</${list}>`;
+  return out;
+}
+
+function renderArts(){
+  if (!D.artifacts.length){ $("#artlist").innerHTML = "<div>No opportunity cleared the threshold.</div>"; return; }
+  $("#artlist").innerHTML = D.artifacts.map(a => {
+    const p = D.processes.find(x => x.id === a.process_id);
+    return `<div data-id="${a.process_id}"><b>${esc(a.title)}</b><small>${esc(a.type)} &middot; rank ${p.rank} &middot; ${fmt$(p.dollars_per_month)}/mo</small></div>`;
+  }).join("");
+  document.querySelectorAll(".artlist div[data-id]").forEach(d => d.onclick = () => openArt(d.dataset.id));
+  showArt(D.artifacts[0].process_id);
+}
+function openArt(id){ tab("arts"); showArt(id); }
+function showArt(id){
+  const a = D.artifacts.find(x => x.process_id === id);
+  document.querySelectorAll(".artlist div[data-id]").forEach(d => d.classList.toggle("on", d.dataset.id === id));
+  $("#artbody").innerHTML = (a.why ? `<p class="muted"><i>${esc(a.why)}</i></p>` : "") + md(a.markdown, a.citations);
+}
+
+function renderMethod(){
+  const c = D.coverage;
+  $("#method").innerHTML = `
+    <p><b>Coverage.</b> ${fmtN(c.files)} files parsed by code. ${c.duplicates} were duplicates (same Message-ID, or same sender, subject and body) and were folded into the first copy. ${fmtN(c.canonical)} distinct messages were split into thread-grouped shards and every shard was read in full by a subagent. ${c.date_issues.length} messages had unusable dates: ${c.date_issues.map(d => `<a href="#" onclick="openMsg('${esc(d.id)}');return false">${esc(d.id)}</a> (${esc(d.issue)})`).join(", ")}. They stay as evidence but do not count toward frequency.</p>
+    <p><b>Evidence.</b> Every quote was checked by code against the raw file (whitespace and reply markers normalized, nothing else). Quotes that failed were dropped before scoring; a process left without evidence does not appear.</p>
+    <p><b>Arithmetic.</b> Done in code: instances (one day of activity on a cited thread, counting every message the archive holds in that thread; each thread counts toward one process only), divided by months between first and last sighting (minimum one), times minutes per instance, times automatable share, divided by 60, times ${fmt$(D.rate)}. Minutes and share are model estimates, shown with their reasons on each process.</p>
+    <p><b>Stalls.</b> A thread counts as stalled when two consecutive messages in it are more than 48 hours apart. Stall, reminder and rework quotes are marked in orange.</p>
+    <p><b>Archive gaps.</b> Files in each folder are numbered by the original export, so gaps show what this archive dropped: ${Object.entries(D.coverage.folder_coverage).map(([f,v]) => `${esc(f)} keeps ${v.present} of ${v.highest}`).join(", ")}. The adjusted figure weights each instance by one over its folder's kept share. It assumes the dropped files look like the kept ones.</p>
+    <p><b>Limits.</b> Four mailboxes are a sample of the company. Frequencies are what these mailboxes saw, so totals are a floor for this group, not the company.</p>
+    <p><b>Files.</b> <a href="/report.md">report.md</a> &middot; <a href="/api/data">data.json</a></p>`;
+}
+</script>
+</body>
+</html>

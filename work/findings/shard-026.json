@@ -1,0 +1,112 @@
+{
+  "shard": "shard-026",
+  "shard_hash": "5826a65d4bfbcf2b",
+  "messages_read": 71,
+  "observations": [
+    {
+      "process": "Real-time deal entry standardization and rework (Enpower/CAPS, EOL trades, interdesk deals)",
+      "description": "The Portland real-time power desk enters EOL and hourly trades in Enpower/CAPS under specific books, with interdesk deals done by the night shift. Because entry was inconsistent, the manager repeatedly issues rules and reminders, and deals end up misbooked or uncleared.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "heather.dunton@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/275.", "signal": "request", "quote": "We have had significant difficulty integrating the increased volume of EOL trades into our current business practice."},
+        {"msg": "williams-w3/sent_items/268.", "signal": "reminder", "quote": "INC SHEETS MUST BE MAINTAINED, DEALS ENTERED AND ROUTED EACH HOUR--only way to stay ahead"},
+        {"msg": "williams-w3/sent_items/254.", "signal": "reminder", "quote": "The night shift will average the sales price and make one strip for the on-peak piece."},
+        {"msg": "williams-w3/sent_items/519.", "signal": "rework", "quote": "The EOL trades were not properly acccounted for."},
+        {"msg": "williams-w3/sent_items/273.", "signal": "stall", "quote": "August Hourly Bloomberg deals still not cleared"}
+      ]
+    },
+    {
+      "process": "Counterparty dispute and imbalance reconciliation using tapes (El Paso, SRP, MPC)",
+      "description": "Disputes with southwest and Montana counterparties are resolved by requesting voice tapes and reconciling numbers. They drag on for months and the manager reviews outgoing emails and pushes the group to avoid new disputes.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "virginia.thompson@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/289.", "signal": "reminder", "quote": "Recently our disputes with EPE and other SW cou="},
+        {"msg": "williams-w3/sent_items/280.", "signal": "handoff", "quote": "Can you check this before I send it to El Paso?"},
+        {"msg": "williams-w3/sent_items/278.", "signal": "request", "quote": "Sound reasonable? Or should I be more firm?"},
+        {"msg": "williams-w3/sent_items/276.", "signal": "stall", "quote": "As we have been back and forth for 5 months now, there has to be a decision made on the Montana Imbalance piece for March 2001."}
+      ]
+    },
+    {
+      "process": "Month-end close: books, annuities, ISO true-ups and profit-share accounting",
+      "description": "At month end the desk and accounting reconcile inter-book annuities, ISO true-up variances and prior-period deals, and scheduling freezes changes after cutoff. Accounting chases the trader for explanations and risk only captured part of the variance.",
+      "actors": ["bill.williams@enron.com", "virginia.thompson@enron.com", "kate.symes@enron.com", "richard.pinion@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/68.", "signal": "reminder", "quote": "after Friday, August 31st at 6PM there can be no changes"},
+        {"msg": "williams-w3/sent_items/272.", "signal": "request", "quote": "As it is month-end and we have many other things to finish by today, I ne="},
+        {"msg": "williams-w3/sent_items/271.", "signal": "rework", "quote": "All deals were originally sourced under ST-NW."},
+        {"msg": "williams-w3/sent_items/266.", "signal": "stall", "quote": "Risk has only accounted for July variances, not August"},
+        {"msg": "williams-w3/sent_items/270.", "signal": "handoff", "quote": "please allocate all Hour-Ahead Congestion charges or revenues to the ECTRT group"}
+      ]
+    },
+    {
+      "process": "Gas deal ticket, pathing and meter research requests to logistics",
+      "description": "Settlement and volume-management staff ask Daren Farmer and others to explain or create deal tickets and meter assignments for past production months. Late or wrong pathing causes bridgeback errors and the questions need chasers.",
+      "actors": ["j..farmer@enron.com", "megan.parker@enron.com", "sherlyn.schumack@enron.com", "michael.olsen@enron.com", "stephen.swisher@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/70.", "signal": "request", "quote": "Do you know why we added the GEPL meter to the deal in April?"},
+        {"msg": "farmer-d/logistics/69.", "signal": "stall", "quote": "I have no idea why Tom edited the deal ticket to include the GEPL meters."},
+        {"msg": "farmer-d/logistics/67.", "signal": "request", "quote": "ENA was invoiced by Coral Energy for two deals on Tejas for June 2001 that I do not see in the system."},
+        {"msg": "farmer-d/logistics/63.", "signal": "request", "quote": "the late pathing has caused a bridgeback error for January and February 2001."},
+        {"msg": "farmer-d/logistics/59.", "signal": "reminder", "quote": "Have you had a chance to look at this yet?"},
+        {"msg": "farmer-d/logistics/58.", "signal": "occurrence", "quote": "It has been taken care of."},
+        {"msg": "farmer-d/logistics/60.", "signal": "request", "quote": "I need another deal ticket.  I need the opposite of 1038590."},
+        {"msg": "farmer-d/logistics/62.", "signal": "handoff", "quote": "Here is the e-mail you needed."}
+      ]
+    },
+    {
+      "process": "Real-time shift instructions: congestion bids, length and shorts, waivers, scheduling",
+      "description": "The manager sends the shift group recurring instructions on bidding, tiering, covering shorts and length, waivers and weekend California scheduling. Most are reminders of practices that were not followed.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "bert.meyers@enron.com", "eric.linder@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/261.", "signal": "reminder", "quote": "we must begin adjust bidding for congestion at ALL tie points"},
+        {"msg": "williams-w3/sent_items/250.", "signal": "reminder", "quote": "We have developed a process for tiering our bids and should do so going forward."},
+        {"msg": "williams-w3/sent_items/267.", "signal": "request", "quote": "We are short for HE 21 through HE 23 at Malin."},
+        {"msg": "williams-w3/sent_items/262.", "signal": "reminder", "quote": "we should notify the services desk if it is during the day"},
+        {"msg": "williams-w3/sent_items/288.", "signal": "handoff", "quote": "we will be scheduling for California on Saturday and Sunday"},
+        {"msg": "williams-w3/sent_items/283.", "signal": "reminder", "quote": "Please call me before you call our customer."}
+      ]
+    },
+    {
+      "process": "Gas nomination change confirmations from suppliers",
+      "description": "Suppliers and analysts send estimated nomination changes and ask for confirmation of receipt, then contacts are redirected to the people who handle them.",
+      "actors": ["bryant.frihart@enron.com", "c..giron@enron.com", "tammy.gilmore@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/211.", "signal": "handoff", "quote": "Contacts we discussed."},
+        {"msg": "giron-d/inbox/211.", "signal": "request", "quote": "Please confirm the receipt of"}
+      ]
+    },
+    {
+      "process": "Equipment, access and system change requests to IT and facilities",
+      "description": "Staff request desktops, turrets, phones, access cards and application changes, and IT asks for details before work begins. Requests are sometimes sent to the wrong person or need a status check.",
+      "actors": ["bill.williams@enron.com", "david.steiner@enron.com", "tommy.garza@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/284.", "signal": "request", "quote": "We need to get a third turret in the mix at RT."},
+        {"msg": "williams-w3/sent_items/258.", "signal": "reminder", "quote": "Any word from PGE regarding a phone for Kate?"},
+        {"msg": "farmer-d/logistics/65.", "signal": "request", "quote": "Can you provide me with the following information so I can start imaging your pc"},
+        {"msg": "williams-w3/sent_items/259.", "signal": "rework", "quote": "I think you have the wrong Bill Williams."},
+        {"msg": "williams-w3/sent_items/281.", "signal": "request", "quote": "How do I get David removed from schedule crawler?"},
+        {"msg": "giron-d/inbox/210.", "signal": "occurrence", "quote": "runm will eventually be replaced by runmm"}
+      ]
+    },
+    {
+      "process": "Annual budget and headcount planning submissions",
+      "description": "The desk manager fills out the G&A expense worksheet with finance and revises it after HR input. It is revised and resent as inputs such as headcount and technology costs change.",
+      "actors": ["bill.williams@enron.com", "david.vandor@enron.com", "amy.fitzpatrick@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/253.", "signal": "rework", "quote": "I have made some revisions to the budget after spending some time with Amy Fitzpatrick"},
+        {"msg": "williams-w3/sent_items/242.", "signal": "rework", "quote": "I have attached a revised budget forecast for 2002."},
+        {"msg": "williams-w3/sent_items/257.", "signal": "request", "quote": "Could you please sign up Bert Meyers, Mark Guzman, and Kate Symes for the pilot program."}
+      ]
+    },
+    {
+      "process": "Performance review communication and origination market-list updates",
+      "description": "Managers prompt staff to communicate review rankings, and the origination group is asked to pull data into recurring market lists reviewed at the weekly meeting.",
+      "actors": ["karen.buckley@enron.com", "c..giron@enron.com", "laura.luce@enron.com", "patrick.tucker@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/213.", "signal": "reminder", "quote": "Pls ensure you communicate Elizabeth's ranking."},
+        {"msg": "giron-d/inbox/219.", "signal": "request", "quote": "Please review this information and pull your relevant date."},
+        {"msg": "giron-d/inbox/220.", "signal": "request", "quote": "Please ensure you review the attached e-mail"}
+      ]
+    }
+  ]
+}

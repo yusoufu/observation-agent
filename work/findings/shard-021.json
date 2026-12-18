@@ -1,0 +1,119 @@
+{
+  "shard": "shard-021",
+  "shard_hash": "9733645c5c26345d",
+  "messages_read": 86,
+  "observations": [
+    {
+      "process": "Daily credit report forwarding",
+      "description": "Darron Giron forwards the daily Credit Report from Credit (Veronica Espinoza / Russell Diamond) to a book admin (Ryan O'Rourke, later Carole Frank) almost every business day. It is a manual forward triggered by the daily mailing, with no added content.",
+      "actors": ["darron.giron@enron.com", "ryan.o'rourke@enron.com", "carole.frank@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/53.", "signal": "occurrence", "quote": "Subject: Credit Report--4/20/01"},
+        {"msg": "giron-d/sent/50.", "signal": "occurrence", "quote": "Subject: Credit Report--4/23/01"},
+        {"msg": "giron-d/sent/43.", "signal": "occurrence", "quote": "Subject: Credit Report--4/24/01"},
+        {"msg": "giron-d/sent/41.", "signal": "occurrence", "quote": "Subject: Credit Report--4/25/01"},
+        {"msg": "giron-d/sent/39.", "signal": "occurrence", "quote": "Subject: Credit Report--4/26/01"},
+        {"msg": "giron-d/sent/33.", "signal": "occurrence", "quote": "Subject: Credit Report--4/27/01"},
+        {"msg": "giron-d/sent/31.", "signal": "occurrence", "quote": "Subject: Credit Report--4/30/01"},
+        {"msg": "giron-d/sent/28.", "signal": "occurrence", "quote": "Subject: Credit Report--5/1/01"},
+        {"msg": "giron-d/sent/24.", "signal": "occurrence", "quote": "Subject: Credit Report--5/2/01"},
+        {"msg": "giron-d/sent/19.", "signal": "occurrence", "quote": "Subject: Credit Report--5/3/01"},
+        {"msg": "giron-d/sent/16.", "signal": "occurrence", "quote": "Subject: Credit Report--5/4/01"},
+        {"msg": "giron-d/sent/14.", "signal": "occurrence", "quote": "Subject: Credit Report - 5/7/01"}
+      ]
+    },
+    {
+      "process": "Deal price and term corrections in Sitara/TAGG",
+      "description": "Settlement, accounting and risk staff ask the deal owner (Daren Farmer, Darron Giron, Julie Meyers) to fix prices, terms or counterparties on deal tickets after an invoice or broker disagrees. Each fix is a one-off email request that waits on the trader or scheduler to answer.",
+      "actors": ["darron.giron@enron.com", "j..farmer@enron.com", "katherine.herrera@enron.com", "julie.meyers@enron.com", "genaro.mendoza@enron.com", "patrick.mulvany@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/151.", "signal": "request", "quote": "Could you please change the following deal tickets to the rates detailed below:"},
+        {"msg": "giron-d/sent/12.", "signal": "request", "quote": "Can you please update the 04/01 price for deal # 27253 in Sitara?"},
+        {"msg": "giron-d/sent/9.", "signal": "request", "quote": "V83656.1:  Counterparty name should be BANKAMENAT."},
+        {"msg": "farmer-d/logistics/148.", "signal": "request", "quote": "I need  deal ticket 745546 extended on both ends."},
+        {"msg": "giron-d/sent/32.", "signal": "handoff", "quote": "Take a look at this for me.  Thanks."}
+      ]
+    },
+    {
+      "process": "Invoice vs Sitara price discrepancy checks",
+      "description": "Settlement and billing analysts email the gas scheduler when a counterparty invoice or confirmation disagrees with the price or volume in Sitara. The scheduler has to verify with the trader or counterparty, and the question often sits with no deal number or unclear ownership.",
+      "actors": ["j..farmer@enron.com", "rebecca.griffin@enron.com", "cynthia.hakemack@enron.com", "megan.parker@enron.com", "charlene.richmond@enron.com", "julie.meyers@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/164.", "signal": "request", "quote": "Please confirm the pricing for TXU Gas deal #646679 for March 8, 2001."},
+        {"msg": "farmer-d/logistics/147.", "signal": "request", "quote": "BP invoiced HPL at $4.955 for the deal below, and Sitara shows $4.95.  Can you please verify the pricing?"},
+        {"msg": "farmer-d/logistics/138.", "signal": "request", "quote": "I have a price discrepancy with one of Stacey's deals with Texaco Natural Gas for April 2001."},
+        {"msg": "farmer-d/logistics/139.", "signal": "request", "quote": "Can you tell me who you did this deal with at Mirant?"},
+        {"msg": "farmer-d/logistics/141.", "signal": "handoff", "quote": "CrossTex  said that they were paid incorrectly on deal 681360 for the days of 3/24 thru 3/26/2001."},
+        {"msg": "farmer-d/logistics/143.", "signal": "request", "quote": "Please let me know what price Tenaska should be billed for these two days."},
+        {"msg": "farmer-d/logistics/137.", "signal": "stall", "quote": "We had flow of 76 for the month of April but no deal came across in Sitarra."}
+      ]
+    },
+    {
+      "process": "Monthly volume imbalance and actuals vs nomination reconciliation",
+      "description": "Gas accounting and schedulers chase differences between nominated, flashed and actual volumes (CPR, Unify, meter statements) each month, e.g. PGEV park/lend, Big Cowboy/GEPL, Oasis. Resolution needs pipeline statements or meter and trade-zone fixes, and the same variance recurs month after month.",
+      "actors": ["rita.wynne@enron.com", "mary.poorman@enron.com", "thu.nguyen@enron.com", "mark.mccoy@enron.com", "milton.bolanos@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/166.", "signal": "occurrence", "quote": "Subject: Oasis Transport Imbalances"},
+        {"msg": "farmer-d/logistics/163.", "signal": "request", "quote": "Should there be something in CPR for these volumes?  Let me know because it is causing an OA variance for us."},
+        {"msg": "farmer-d/logistics/160.", "signal": "stall", "quote": "We have an ongoing issue every month between what we nominate from GEPL into HGPL and on to King Ranch"},
+        {"msg": "farmer-d/logistics/159.", "signal": "rework", "quote": "I think that I have found the missing volumes on Big Cowboy."},
+        {"msg": "farmer-d/logistics/157.", "signal": "occurrence", "quote": "I have created the following tickets to account for the physical and economic impact of the ENA Texas PLE00004 agreement"}
+      ]
+    },
+    {
+      "process": "Monthly and daily gas nominations from customers and suppliers",
+      "description": "Schedulers receive customer or supplier nominations and outage or maintenance notices by email (Equistar, Duke, Swift, El Paso) and must turn them into deals and nominations. Deal numbers are often missing, so schedulers ask Daren for them before confirming.",
+      "actors": ["juliann.kemp@enron.com", "j..farmer@enron.com", "mary.poorman@enron.com", "craig.breslau@enron.com", "thomas.vanmatre@elpaso.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/152.", "signal": "request", "quote": "Can you give me deal numbers so I can confirm it."},
+        {"msg": "farmer-d/logistics/153.", "signal": "occurrence", "quote": "Subject: Duke Energy meter 6722 May 2001"},
+        {"msg": "farmer-d/logistics/158.", "signal": "handoff", "quote": "check the purchase from Swift at the Tailgate (Meter 9643) and make sure to nom the correct quantity."},
+        {"msg": "farmer-d/logistics/150.", "signal": "request", "quote": "What would you like to do with the two day outage on May 8th and 9th."},
+        {"msg": "farmer-d/logistics/149.", "signal": "occurrence", "quote": "Looks like the outage scheduled is postponed."},
+        {"msg": "farmer-d/logistics/144.", "signal": "occurrence", "quote": "Equistar will be bringing the Syngas plant back up effective May 10."},
+        {"msg": "farmer-d/logistics/146.", "signal": "occurrence", "quote": "Subject: Planned Deliveries For Phase II Pigging"}
+      ]
+    },
+    {
+      "process": "Park and lend / transport contract administration",
+      "description": "Gas logistics staff manage park-and-lend agreements and which entity (ENA or HPL) holds transport contracts on Oasis, PGEV, Channel and others. Information from the hub arrives late and ownership questions go back and forth among schedulers, accounting and legal.",
+      "actors": ["mary.poorman@enron.com", "m.hall@enron.com", "rita.wynne@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/140.", "signal": "stall", "quote": "We are not receiving timely information from the Hub regarding our Park and"},
+        {"msg": "farmer-d/logistics/156.", "signal": "request", "quote": "Someone let me hear what you think."},
+        {"msg": "farmer-d/logistics/155.", "signal": "occurrence", "quote": "Keep you posted."},
+        {"msg": "farmer-d/logistics/136.", "signal": "reminder", "quote": "just a quick reminder that we need to cover the Entex delivery off of Oasis."}
+      ]
+    },
+    {
+      "process": "Curve validation questions from risk",
+      "description": "Risk analysts (Jennifer Nguyen) ask Darron Giron to explain monthly price curve shifts before they send the validation memo. Giron relays trader views, and the analyst pushes back that the explanations are too general, causing another round.",
+      "actors": ["darron.giron@enron.com", "jennifer.nguyen@enron.com", "jeffrey.gossett@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/49.", "signal": "request", "quote": "Before I send out the memo for March, I have a few questions about 3 curves"},
+        {"msg": "giron-d/sent/47.", "signal": "rework", "quote": "looking for specific reasons as to why this is so."}
+      ]
+    },
+    {
+      "process": "Book admin and trading group maintenance in TAGG",
+      "description": "Darron Giron asks the systems and admin team to add book admins, move books under the right trading group and archive unused ones. He also keeps the trader-to-book-admin list and answers audit questions on TAGG values.",
+      "actors": ["darron.giron@enron.com", "jennifer.velasco@enron.com", "theresa.staab@enron.com", "larry.hunter@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/18.", "signal": "request", "quote": "Please add Elizabeth Shim to the Book Admin list on the Web sight."},
+        {"msg": "giron-d/sent/17.", "signal": "request", "quote": "I also noticed that we have some books that are not listed under US"},
+        {"msg": "giron-d/sent/15.", "signal": "handoff", "quote": "No positions.  Archive."},
+        {"msg": "giron-d/sent/1.", "signal": "occurrence", "quote": "Subject: Book Admins"},
+        {"msg": "giron-d/sent/6.", "signal": "handoff", "quote": "Please follow up with Joe about how we arrived at the amounts on the"}
+      ]
+    },
+    {
+      "process": "Weekend systems availability on-call notices",
+      "description": "Brandee Jackson circulates the weekend on-call and systems outage notice to a large distribution list. It is a recurring broadcast that the logistics team receives with no action in the mail itself.",
+      "actors": ["brandee.jackson@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/167.", "signal": "occurrence", "quote": "Subject: FW: On Call"},
+        {"msg": "farmer-d/logistics/26.", "signal": "occurrence", "quote": "W E E K E N D   S Y S T E M S   A V A I L A B I L I T Y"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "shard": "shard-015",
+  "shard_hash": "a512ebf5c2c13f4c",
+  "messages_read": 77,
+  "observations": [
+    {
+      "process": "Unaccounted-for-gas write-off approvals for meter flow with no deal",
+      "description": "Clem Cernosek in HPL Logistics sends Daren Farmer (and Mary Poorman or Aimee Lannou) one email per meter. Each one lists flow booked to HPL Strangers Gas and asks for a deal, a deal extension, or a signed write-off approval. Every request is hand-written with a print, sign and return-the-original step, and the replies are slow or ask for background.",
+      "actors": ["clem.cernosek@enron.com", "daren.farmer@enron.com", "aimee.lannou@enron.com", "mary.poorman@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1961.", "signal": "request", "quote": "Logistics needs approval to writeoff these volumes to Unaccounted for Gas."},
+        {"msg": "farmer-d/logistics/1963.", "signal": "stall", "quote": "would not go back and reallocate due to the statute of limitations (6"},
+        {"msg": "farmer-d/logistics/1973.", "signal": "request", "quote": "Provide authorization to writeoff the volumes."},
+        {"msg": "farmer-d/logistics/1974.", "signal": "request", "quote": "recorded flow of 26 Mmbtus"},
+        {"msg": "farmer-d/logistics/1975.", "signal": "request", "quote": "recorded flow of 101 Mmbtus"},
+        {"msg": "farmer-d/logistics/1978.", "signal": "request", "quote": "but it expired on 9/14/99."},
+        {"msg": "farmer-d/logistics/1985.", "signal": "request", "quote": "Currently, these volumes are being booked under the HPL Strangers Gas"},
+        {"msg": "farmer-d/logistics/1986.", "signal": "request", "quote": "recorded flow of 437 Mmbtus"},
+        {"msg": "farmer-d/logistics/1988.", "signal": "request", "quote": "Currently, Logistics has these volumes recorded to HPL Strangers Gas"},
+        {"msg": "farmer-d/logistics/2002.", "signal": "request", "quote": "Deal #120891 was at that meter during 12/99 production month, but it expired"}
+      ]
+    },
+    {
+      "process": "Month-end requests to create or extend deals for meters with flow but no nomination",
+      "description": "Volume management and logistics analysts email Daren Farmer asking him to set up or extend a deal so a meter's flow can be allocated. It is triggered by the monthly allocation and error reports, and it depends on one person who has access to the deal.",
+      "actors": ["aimee.lannou@enron.com", "thu.nguyen@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1559.", "signal": "request", "quote": "Please let me know if you create a deal for meter 1351 and if you extend the"},
+        {"msg": "farmer-d/logistics/1560.", "signal": "request", "quote": "I need a deal set up for Nov 00."}
+      ]
+    },
+    {
+      "process": "Enerfin / TETCO meter discrepancy: deal extensions and re-allocation of prior-month volumes",
+      "description": "Jackie Young, Victor Lamadrid, Sherlyn Schumack, Meredith Mitchell and Daren Farmer pass one October meter problem back and forth. Small volumes landed on strangers gas, and deals must be extended and accounting arrangements and track ids created before the interconnect report balances. The thread runs for more than a week, with repeated extension requests, a wrong deal number, confusion over who owns which deal, and the OBA effective date changing.",
+      "actors": ["jackie.young@enron.com", "victor.lamadrid@enron.com", "sherlyn.schumack@enron.com", "meredith.mitchell@enron.com", "daren.farmer@enron.com", "clem.cernosek@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1960.", "signal": "request", "quote": "Can these deals be rolled to cover these couple of days?"},
+        {"msg": "farmer-d/logistics/1967.", "signal": "request", "quote": "Is this Enerfin gas we delivered?  What are the deal numbers in Sitara and"},
+        {"msg": "farmer-d/logistics/1971.", "signal": "rework", "quote": "Enerfin has changed the OBA's effective date again."},
+        {"msg": "farmer-d/logistics/1972.", "signal": "rework", "quote": "We go round and round at this point"},
+        {"msg": "farmer-d/logistics/1977.", "signal": "handoff", "quote": "Jackie, Talk to Darren about this."},
+        {"msg": "farmer-d/logistics/1981.", "signal": "reminder", "quote": "Volume Mgmt is trying to clear up these issues."},
+        {"msg": "farmer-d/logistics/2003.", "signal": "occurrence", "quote": "It did but TETCO prorated the flow between the two parties (Dynegy and ENA)"},
+        {"msg": "farmer-d/logistics/1982.", "signal": "request", "quote": "Can you extend deal #465490 to cover a flow volume of 141 dec. for 11/21/2000?"},
+        {"msg": "farmer-d/logistics/1983.", "signal": "rework", "quote": "465490 is not a deal between ENA and HPL.."},
+        {"msg": "farmer-d/logistics/1987.", "signal": "rework", "quote": "Typo............Deal #462490"},
+        {"msg": "farmer-d/logistics/1999.", "signal": "reminder", "quote": "I know that this is a busy part of the day for you."}
+      ]
+    },
+    {
+      "process": "Deal book corrections and deal lookups (flip deals to another book, find TAGG numbers)",
+      "description": "Settlement and accounting contacts send Darron Giron lists of deals that must be moved to another book or need a TAGG number. They are often urgent, since invoicing is due that day. Darron does not own every book, so he forwards each request to whoever does.",
+      "actors": ["darron.giron@enron.com", "stacey.vallejo@enron.com", "luchas.johnson@enron.com", "jason.wolfe@enron.com", "patrick.ryder@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/406.", "signal": "handoff", "quote": "Here's another deal that needs to be flipped to the FT-US/CAND-ERMS book"},
+        {"msg": "giron-d/sent/405.", "signal": "request", "quote": "These need to be fixed right away this"},
+        {"msg": "giron-d/sent/404.", "signal": "handoff", "quote": "I forwarded your request to Luchas Johnson.  He runs the G-Daily-Est book."},
+        {"msg": "giron-d/sent/396.", "signal": "handoff", "quote": "I don't have access to Denver deals."}
+      ]
+    },
+    {
+      "process": "Schedule C credit release and removal notices",
+      "description": "Darron Giron emails Chris Abel and others after hours to say how many millions are being added to, released from, or removed from Schedule C. It is a repeating manual status notice with no template or log. The amounts and release timing change from one email to the next.",
+      "actors": ["darron.giron@enron.com", "chris.abel@enron.com", "daniel.falcone@enron.com", "kenneth.thibodeaux@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/399.", "signal": "occurrence", "quote": "We released $75M tonight."},
+        {"msg": "giron-d/sent/392.", "signal": "occurrence", "quote": "We released more tonight."},
+        {"msg": "giron-d/sent/200.", "signal": "occurrence", "quote": "We are taking $100M to Schedule C tonight."},
+        {"msg": "giron-d/sent/197.", "signal": "handoff", "quote": "We are taking $100M to Schedule C tonight."},
+        {"msg": "giron-d/sent/191.", "signal": "rework", "quote": "We are removing the $100M from Schedule C that was put there on Friday."},
+        {"msg": "giron-d/sent/109.", "signal": "occurrence", "quote": "We added $75M so Schedule C tonight."}
+      ]
+    },
+    {
+      "process": "TAGG / Sitara / EOL deal bridging and booking-rule compliance",
+      "description": "Darron Giron and the risk desks verify that EOL deals bridge to Sitara and TAGG, and they follow rules on book names, physical flags and curve naming. Gaps keep appearing: the link field is not populated, the TAGG number is not carried into SCI, and the rules need constant reminders.",
+      "actors": ["darron.giron@enron.com", "dawn.kenne@enron.com", "william.kelly@enron.com", "russ.severson@enron.com", "jeffrey.gossett@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/383.", "signal": "stall", "quote": "The deals look good in both Tagg and Sitara"},
+        {"msg": "giron-d/sent/372.", "signal": "request", "quote": "Also, can we get the Tagg number entered in SCI?"},
+        {"msg": "giron-d/sent/380.", "signal": "request", "quote": "please do not bridge manually"},
+        {"msg": "giron-d/sent/381.", "signal": "reminder", "quote": "Please make sure that all physical deals with a finacial component are marked"},
+        {"msg": "giron-d/sent/384.", "signal": "reminder", "quote": "extremely important that any deal booked to the East is communicated quickly"},
+        {"msg": "giron-d/sent/395.", "signal": "occurrence", "quote": "Internally created curves used for gas daily purposes should be"}
+      ]
+    },
+    {
+      "process": "Forwarding desk-control rules and spreadsheets to the book admin team",
+      "description": "Darron Giron receives process notices from Jeff Gossett and others and forwards them to his analysts with 'Please read'. Examples are how books reach credit, new East books, and the GRMS spreadsheet. It is a manual relay with no confirmation that anyone read or acted on it.",
+      "actors": ["darron.giron@enron.com", "jason.wolfe@enron.com", "anne.bike@enron.com", "carole.frank@enron.com", "jennifer.bagwell@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/401.", "signal": "handoff", "quote": "Please read.  Thanks."},
+        {"msg": "giron-d/sent/384.", "signal": "handoff", "quote": "Please read."},
+        {"msg": "giron-d/sent/382.", "signal": "handoff", "quote": "Please read."},
+        {"msg": "giron-d/sent/402.", "signal": "handoff", "quote": "Here's an example of the GRMS spreadsheet."}
+      ]
+    },
+    {
+      "process": "Daily plant and pipeline nomination, delivery and counterparty fixes by Texas Logistics",
+      "description": "Mary Poorman and the logistics desk handle day-to-day issues with plant deliveries, such as unnominated flow, meter moves, MDQ increases and assignments. They send each one to Daren Farmer and others for a quick decision, and the answers sit while the gas day is already running.",
+      "actors": ["mary.poorman@enron.com", "daren.farmer@enron.com", "sabrae.zajac@enron.com", "elsa.villarreal@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1976.", "signal": "request", "quote": "I would like to resolve this today, if at all possible."},
+        {"msg": "farmer-d/logistics/1979.", "signal": "request", "quote": "Duke is calling regarding the volumes we are delivering into Channel at the"},
+        {"msg": "farmer-d/logistics/1980.", "signal": "occurrence", "quote": "I am updating deal ticket 503046, the HPL sale to El Paso Merchant to move"},
+        {"msg": "farmer-d/logistics/1969.", "signal": "request", "quote": "Should I change the counterparty on this sale, or is that handled by"},
+        {"msg": "farmer-d/logistics/1968.", "signal": "request", "quote": "Can you please increase HPLC's MDQ for contract 5910 from 50,000 MMBTU's to"},
+        {"msg": "farmer-d/logistics/1557.", "signal": "occurrence", "quote": "HPL/Aquila to be delivered to OPL/Aquila for 12/12/00."},
+        {"msg": "farmer-d/logistics/1558.", "signal": "rework", "quote": "I cannot find where Enron or HPL has ever executed a base"}
+      ]
+    },
+    {
+      "process": "Billing dispute validation and system access follow-ups to Daren Farmer",
+      "description": "Billing and admin contacts send Daren Farmer questions that need his deal knowledge. Examples are whether a deal ticket was really physical gas, and whether a CQG request was filed. They chase when he doesn't answer.",
+      "actors": ["julie.meyers@enron.com", "laura.vuittonet@enron.com", "daren.farmer@enron.com", "katherine.herrera@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1998.", "signal": "reminder", "quote": "Have you found anything?"},
+        {"msg": "farmer-d/logistics/1992.", "signal": "request", "quote": "Daren, I completely forgot about Stacey's CQG"}
+      ]
+    }
+  ]
+}

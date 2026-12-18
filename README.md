@@ -1,3 +1,23 @@
+# Observation agent: submission
+
+```bash
+./run.sh              # full unattended run (skips finished work), then dashboard on http://127.0.0.1:8765
+./run.sh --no-serve   # run only
+python3 -m obs serve  # dashboard for the last run
+python3 -m unittest discover -s tests   # tests, no model involved
+```
+
+Needs Python 3.10+ (standard library only) and Claude Code logged in to a subscription. No API key is
+read; `run.sh` unsets `ANTHROPIC_API_KEY` so nothing can bill one.
+
+Where to look:
+- `out/report.md`, `out/data.json`, `out/artifacts/`, `out/logs/`: the output of one real run.
+- `.claude/`: the orchestration command, three subagents, the validation hook, permissions.
+- `obs/`: deterministic core (parse, dedup, shard, validate, score, report, server).
+- `NOTES.md`: how it was driven, where it is likely wrong.
+
+---
+
 # Build assignment: an observation agent
 
 You are given a company's email archive. Build a system that reads all of it, works out where that company is losing time, proves every claim it makes, and puts the result on a dashboard. It should also act on what it finds rather than only describing it.

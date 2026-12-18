@@ -1,0 +1,134 @@
+{
+  "shard": "shard-011",
+  "shard_hash": "dcec174e0c44adfd",
+  "messages_read": 75,
+  "observations": [
+    {
+      "process": "Trading book and counterparty setup requests (Tagg, Sitara, CPR)",
+      "description": "Darron Giron asks risk, books and systems staff to create new trading books and regions for desks (Chicago/Enovate, West) in Tagg, Sitara and CPR, and later to move deals between books. Each request goes to several people one by one with an ASAP deadline, and he has to re-explain and clarify who owns what.",
+      "actors": ["darron.giron@enron.com", "gary.stadler@enron.com", "susan.trevino@enron.com", "regina.perkins@enron.com", "burton.mcintyre@enron.com", "jeremy.wong@enron.com", "scott.mills@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/650.", "signal": "request", "quote": "And as \nusual I need these as soon as possible."},
+        {"msg": "giron-d/sent/648.", "signal": "request", "quote": "Attached is the completed book request form."},
+        {"msg": "giron-d/sent/644.", "signal": "handoff", "quote": "I have \nattached the book request I sent Susan Trevino."},
+        {"msg": "giron-d/sent/641.", "signal": "rework", "quote": "Richard Tomaski wants one more physical book set up under the Enovate name"},
+        {"msg": "giron-d/sent/557.", "signal": "request", "quote": "This book is for the West desk."},
+        {"msg": "giron-d/sent/491.", "signal": "request", "quote": "Here is another one.  It will be another Chicago book."},
+        {"msg": "giron-d/sent/160.", "signal": "reminder", "quote": "Thanks for your help.  I need to use this tomorrow."},
+        {"msg": "giron-d/sent/619.", "signal": "request", "quote": "I want to move all deals currently in the INTRA-EMWMEH book into the \nFT-IM-ENOV book."},
+        {"msg": "giron-d/sent/623.", "signal": "handoff", "quote": "Darron - please provide me with the trader's name for the following books:"},
+        {"msg": "giron-d/inbox/70.", "signal": "occurrence", "quote": "The following books have been created in Netco database today (Canadian P/B/I)."}
+      ]
+    },
+    {
+      "process": "Meter variance and unallocated flow clean-up",
+      "description": "Volume management and logistics staff find meters whose flow differs from nominations or has no purchase deal, and ask traders and schedulers for a deal number or a nomination change. It is triggered by the UA4 variance report and stalls waiting for the trader or logistics contact to answer.",
+      "actors": ["mary.poorman@enron.com", "daren.farmer@enron.com", "vance.taylor@enron.com", "aimee.lannou@enron.com", "tom.acton@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1413.", "signal": "request", "quote": "I will need a \npurchase for each of them.  Please respond with a deal number"},
+        {"msg": "farmer-d/logistics/1413.", "signal": "reminder", "quote": "Once the variance has been cleared, please send \nme an e-mail."},
+        {"msg": "farmer-d/logistics/1428.", "signal": "request", "quote": "Should the nom be increased?"},
+        {"msg": "farmer-d/logistics/1429.", "signal": "request", "quote": "two wells with \nzero noms flowed a considerable volume."}
+      ]
+    },
+    {
+      "process": "Multi-step meter replacement and reallocation coordination",
+      "description": "A scheduler lists numbered steps across several people to zero nominations, change allocation method, reallocate, update facility and POPS records and move scheduling to a replacement meter. Each person has to confirm and call back, and the coverage person has to take over verification when someone is out.",
+      "actors": ["clem.cernosek@enron.com", "howard.camp@enron.com", "romeo.d'souza@enron.com", "sherlyn.schumack@enron.com", "jackie.young@enron.com", "donna.consemiu@enron.com", "mary.poorman@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1439.", "signal": "request", "quote": "Please change the confirmed noms to zero for all contracts"},
+        {"msg": "farmer-d/logistics/1442.", "signal": "handoff", "quote": "Sherlyn, verify step # 2 tomorrow and call me when completed."},
+        {"msg": "farmer-d/logistics/1444.", "signal": "handoff", "quote": "Mary, since Jackie is out tomorrow, you will need to verify the following"}
+      ]
+    },
+    {
+      "process": "Monthly volumetric and hours survey collection",
+      "description": "Reporting groups send recurring monthly surveys (wholesale volume explanations, OPM hours survey) to many managers who must verify and return data by a deadline. Deadline reminders go out and follow-up questions come back on incomplete submissions, and tool access problems force workarounds.",
+      "actors": ["misti.day@enron.com", "david.baumbach@enron.com", "james.scribner@enron.com", "suzanne.nicholie@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1416.", "signal": "request", "quote": "provide explanations for all material changes (+/- 10%)"},
+        {"msg": "farmer-d/logistics/1416.", "signal": "occurrence", "quote": "Yr to Yr and Qtr to Qtr changes due to EOL and increased Entex takes."},
+        {"msg": "farmer-d/logistics/1415.", "signal": "request", "quote": "On Wednesday, September 27, 2000 a new Hours Survey will be distributed to \nyou"},
+        {"msg": "farmer-d/logistics/1436.", "signal": "request", "quote": "please complete the OPM Survey using the database by end of day, \nFriday, October 6."},
+        {"msg": "farmer-d/logistics/1445.", "signal": "reminder", "quote": "As a reminder, today is the deadline for completion of the OPM Survey."},
+        {"msg": "farmer-d/logistics/1447.", "signal": "rework", "quote": "One thing I still need from you is what \ncommercial teams your group was supporting overall ?"},
+        {"msg": "farmer-d/logistics/1437.", "signal": "occurrence", "quote": "The attached spreadsheet could be used to help you in the collection of the \nhours for your group"}
+      ]
+    },
+    {
+      "process": "Counterparty payment and invoice follow-up",
+      "description": "Settlements, accounting and traders chase payments, invoices and suspended amounts with counterparties (Duke, Ocean Energy, Wisconsin Electric, New Power, Peoples Gas). Questions get passed between people, are re-asked after days, and stall on missing invoices or unclear ownership.",
+      "actors": ["darron.giron@enron.com", "steve.ross@enron.com", "melissa.ratnala@enron.com", "kristen.hanson@enron.com", "daren.farmer@enron.com", "cynthia.hakemack@enron.com", "mechelle.stevens@enron.com", "kevin.radous@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/643.", "signal": "reminder", "quote": "Any word?  I am going to send in the water fall today so please let me know."},
+        {"msg": "giron-d/sent/643.", "signal": "rework", "quote": "The deal number in Sitara was changed because of an internal book name \nchange."},
+        {"msg": "giron-d/sent/625.", "signal": "stall", "quote": "Have you had a chance to look at this.  Dave at The New Power Group is \nwanting his money."},
+        {"msg": "giron-d/sent/630.", "signal": "reminder", "quote": "Have \nyou had a chance to look into this?"},
+        {"msg": "farmer-d/logistics/1420.", "signal": "stall", "quote": "Megan was not receiving invoices, and since it is our policy to withhold \npayment unless we are invoiced, payment was not made on this until now."},
+        {"msg": "farmer-d/logistics/1438.", "signal": "request", "quote": "A person who is no longer in my group \nsuspended payment for these deals."},
+        {"msg": "farmer-d/logistics/1440.", "signal": "occurrence", "quote": "We just need to move the suspense amount."}
+      ]
+    },
+    {
+      "process": "Monthly gas purchase price calculation and Sitara price fix",
+      "description": "Darron prepares a calc-sheet for gas purchase pricing (Agave at Hobbs) and corrects Sitara when it was not updated, so settlements can redraft in Unify. The payer asks for the sheet only after an invoice mismatch appears.",
+      "actors": ["darron.giron@enron.com", "genaro.mendoza@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/636.", "signal": "rework", "quote": "The Sitara was not updated for Aug.  I just corrected Sitara."},
+        {"msg": "giron-d/sent/636.", "signal": "request", "quote": "can you forward a copy to me?"},
+        {"msg": "giron-d/sent/635.", "signal": "occurrence", "quote": "So just pay the lesser of."}
+      ]
+    },
+    {
+      "process": "Pipeline imbalance review and netting",
+      "description": "A manager lists open imbalances by counterparty and asks the team to net contracts, explain odd balances and fix the imbalance report. The same report weaknesses and unresolved items come up repeatedly.",
+      "actors": ["edward.gottlob@enron.com", "pat.clynes@enron.com", "lauri.a.allen@enron.com", "mary.poorman@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1433.", "signal": "request", "quote": "We need to resolve this \nimbalance.  Can we net some  of these contracts?"},
+        {"msg": "farmer-d/logistics/1433.", "signal": "rework", "quote": "Some \nof the columns did not add and there seemed to be a lot of missing information."},
+        {"msg": "farmer-d/logistics/1433.", "signal": "stall", "quote": "Where do we stand on the NGPL reconcilliation?"}
+      ]
+    },
+    {
+      "process": "Deal term and evergreen flag corrections in Sitara",
+      "description": "When a deal ends or volumes change, the trader or scheduler must get the deal changed in Sitara, but the system keeps rolling or mismatches. Daren forwards notices to deal entry staff to fix after the fact.",
+      "actors": ["daren.farmer@enron.com", "julie.meyers@enron.com", "carlos.rodriguez@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1454.", "signal": "rework", "quote": "the evergreen flag is activated in \nSitara and a new line has been created for November."},
+        {"msg": "farmer-d/logistics/1424.", "signal": "occurrence", "quote": "This is the last month we will be buying this gas!!!!"},
+        {"msg": "giron-d/sent/615.", "signal": "rework", "quote": "It looks like we need to be consistent in booking the GD spread deals."}
+      ]
+    },
+    {
+      "process": "Monthly nominations and operational notices to schedulers",
+      "description": "Customers and logistics staff send monthly nomination volumes, new product points, and maintenance or cut notices that schedulers must apply to noms. It is done by email forwarding to the desk with no confirmation loop.",
+      "actors": ["michael.mitcham@enron.com", "eric.bass@enron.com", "mary.poorman@enron.com", "sabrae.zajac@enron.com", "mark.mccoy@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1423.", "signal": "request", "quote": "Enron Methanol nominates the following natural gas requirements for the \nMethanol Plant for October 2000:"},
+        {"msg": "farmer-d/logistics/1412.", "signal": "request", "quote": "We would like to get these products out by bid week if at all possible."},
+        {"msg": "farmer-d/logistics/1418.", "signal": "occurrence", "quote": "will require that HPL shut-in the 20M del. for that time"},
+        {"msg": "farmer-d/logistics/1816.", "signal": "occurrence", "quote": "PG&E will keep the noms whole for \nthe 28th."},
+        {"msg": "farmer-d/logistics/1422.", "signal": "occurrence", "quote": "Oasis made cut to WGR sale to HPL on Sunday 9/24 & Monday 9/25"}
+      ]
+    },
+    {
+      "process": "Annual budget input collection",
+      "description": "The budget coordinator asks each manager for staff salary levels, training and other costs, then builds the spreadsheets. Managers answer late and individually.",
+      "actors": ["diane.cook@enron.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1409.", "signal": "request", "quote": "Make a list of your staff just their positions."},
+        {"msg": "giron-d/sent/791.", "signal": "stall", "quote": "I sincerely apologize about my \ntardiness."}
+      ]
+    },
+    {
+      "process": "System access and contact list requests",
+      "description": "Staff request application or deal-system access through approval emails and ask managers for contact details. Access to Sitara regions has to be requested separately after role changes.",
+      "actors": ["arsystem@ect.enron.com", "daren.farmer@enron.com", "darron.giron@enron.com", "regina.perkins@enron.com", "irena.hogan@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1407.", "signal": "request", "quote": "Please review and act upon this request."},
+        {"msg": "giron-d/sent/618.", "signal": "request", "quote": "I need access to West deals in Sitara."},
+        {"msg": "giron-d/sent/646.", "signal": "occurrence", "quote": "Please send me at your earliest convenience the following info:"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "shard": "shard-039",
+  "shard_hash": "9ca4ad692c679cf5",
+  "messages_read": 25,
+  "observations": [
+    {
+      "process": "Contract and OBA amendments via Contract Administration",
+      "description": "Marketer Michelle Lokay relays counterparty requests (name changes, volume changes on amendments) to Contract Administration (Dennis Lee), who edits the contracts. Handoffs stall when the counterparty has not made the request officially in writing, so Lokay forwards and asks them to resend.",
+      "actors": ["michelle.lokay@enron.com", "dennis.lee@enron.com", "jreames@br-inc.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/149.", "signal": "request", "quote": "Can we update the name from BURLINGTON RESOURCES TRADING, INC.  to BURLINGTON RESOURCES Gathering, INC."},
+        {"msg": "lokay-m/sent_items/150.", "signal": "handoff", "quote": "Contract Administration needs you to email them officially requesting a name change."},
+        {"msg": "lokay-m/sent_items/154.", "signal": "handoff", "quote": "Bass hereby requests that the MAXDTQ volume on the proposed amendment dated"}
+      ]
+    },
+    {
+      "process": "TW contract status tracking and CAF processing",
+      "description": "Contract administration circulates a periodic list of TW contracts by stage (processing, tendered, executed). Several items are blocked waiting on a CAF, and amendments are revised after tender.",
+      "actors": ["craig.buehler@enron.com", "michelle.lokay@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/37.", "signal": "occurrence", "quote": "TW Contract Status as of March 25th @ 5:15 pm"},
+        {"msg": "lokay-m/inbox/37.", "signal": "stall", "quote": "25071\tBP Energy\tEff 4/2-4/5/02\t90,000/d\tSwap RP Volumes\tNeed CAF"},
+        {"msg": "lokay-m/sent_items/154.", "signal": "rework", "quote": "be changed from 2,500 Dth to 2,200 Dth."}
+      ]
+    },
+    {
+      "process": "OBA imbalance and line pack reporting",
+      "description": "Operations and marketing staff send summaries of imbalances, OBA reconciliations and operational line pack sales to the commercial team. These are compiled by hand and forwarded on.",
+      "actors": ["richard.hanagriff@enron.com", "michelle.lokay@enron.com", "kimberly.watson@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/30.", "signal": "occurrence", "quote": "line pack has increased by approximately 253,000 mmbtus during March as a result of oba activity"},
+        {"msg": "lokay-m/sent_items/160.", "signal": "occurrence", "quote": "Finalized OBA reconciliations with Mojave Pipeline."}
+      ]
+    },
+    {
+      "process": "Weekly marketing reports (California capacity, bullets)",
+      "description": "Michelle Lokay writes a weekly California capacity and price report and a weekly bullets summary, then forwards them up and across. Both are built by hand every week.",
+      "actors": ["michelle.lokay@enron.com", "kimberly.watson@enron.com", "darrell.schoolcraft@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/32.", "signal": "occurrence", "quote": "California Capacity Report for Week of 03/18-03/22"},
+        {"msg": "lokay-m/sent_items/160.", "signal": "handoff", "quote": "Subject: FW: Bullets 03/22/02"}
+      ]
+    },
+    {
+      "process": "Capacity posting delays",
+      "description": "Capacity postings are circulated to the team, and one has gone up late again, so shippers called before it was live. The issue is forwarded so it does not get lost.",
+      "actors": ["tammy.jaquet@enron.com", "michelle.lokay@enron.com", "darrell.schoolcraft@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/74.", "signal": "stall", "quote": "The posting went up late again"},
+        {"msg": "lokay-m/inbox/28.", "signal": "occurrence", "quote": "Subject: Postings"}
+      ]
+    },
+    {
+      "process": "Scheduling of training and team meetings",
+      "description": "Assistants and coordinators gather lists and availability by email to book CAS training sessions and commercial team meetings. Scheduling takes several back-and-forth messages, and meetings get cancelled and rescheduled.",
+      "actors": ["ramona.betancourt@enron.com", "perry.frazier@enron.com", "michelle.lokay@enron.com", "audrey.robertson@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/153.", "signal": "handoff", "quote": "Let's schedule all the marketers:  me, Lorraine, TK, Paul, Mark, and Kim."},
+        {"msg": "lokay-m/inbox/31.", "signal": "occurrence", "quote": "Michelle will meet with you on Friday morning 3/22/02 from 10:30 to 11:00 for CAS training."},
+        {"msg": "lokay-m/inbox/34.", "signal": "rework", "quote": "has been cancelled due to recent personnel changes at Transwestern. Another meeting will be scheduled later this week."},
+        {"msg": "lokay-m/inbox/33.", "signal": "request", "quote": "Please let me know if there are any conflicts."}
+      ]
+    },
+    {
+      "process": "Meter volume recaps tied to scheduled quantity",
+      "description": "A recap is sent for a meter in the usual format and checked against scheduled quantity. One day does not tie and is still being worked with the operator.",
+      "actors": ["clem.cernosek@enron.com", "bill.williams@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/142.", "signal": "stall", "quote": "Volumes tie to the"}
+      ]
+    }
+  ]
+}

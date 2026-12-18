@@ -1,0 +1,123 @@
+{
+  "shard": "shard-004",
+  "shard_hash": "ef3dfea6a2195fed",
+  "messages_read": 74,
+  "observations": [
+    {
+      "process": "Sitara deal extension / missing contract fixes for allocation close",
+      "description": "Schedulers and settlements analysts find flow at a meter with an expired or missing Sitara deal or contract and ask Daren Farmer (or traders) to extend or replace the deal so allocations clear. It is triggered by allocation exception screens at close, and stalls while waiting on Daren, Julie Meyers or the trader to confirm the contract.",
+      "actors": ["jackie.young@enron.com", "daren.farmer@enron.com", "aimee.lannou@enron.com", "stella.morris@enron.com", "anita.luong@enron.com", "julie.meyers@enron.com", "sherlyn.schumack@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/872.", "signal": "request", "quote": "Can you please extend sitara deal #156657 for 3/1/00, if the deal will \nallow?"},
+        {"msg": "farmer-d/logistics/873.", "signal": "request", "quote": "Daren, can these deals be extended or are there new deals to replace the ones \nindicated below?"},
+        {"msg": "farmer-d/logistics/879.", "signal": "request", "quote": "I'm attempting to clean up my allocations, due to this being allocation close \nweek for Volume Management."},
+        {"msg": "farmer-d/logistics/881.", "signal": "request", "quote": "Could one of you please extend deal # 151203 for meter 1595?  This deal \nexpired 12/31/99."},
+        {"msg": "farmer-d/logistics/896.", "signal": "request", "quote": "Can you please check into whether or not the below deals for the above meters \ncan be rolled and extended?"},
+        {"msg": "farmer-d/logistics/897.", "signal": "handoff", "quote": "Is the contract with Cokinos on deal 151669 valid for Feb and Mar 20000?"},
+        {"msg": "farmer-d/logistics/899.", "signal": "handoff", "quote": "In the future, please run \nall wellhead deals through Tom Acton first."},
+        {"msg": "farmer-d/logistics/919.", "signal": "request", "quote": "Volume managEment would like \nthis done before close."},
+        {"msg": "farmer-d/logistics/942.", "signal": "rework", "quote": "Someone needs to either correct the deal \nfor 1/00 or put in a new deal"}
+      ]
+    },
+    {
+      "process": "Intercompany volume and accrual variance clearing",
+      "description": "Settlements analysts compare HPL/HPLC/ENA Sitara deals on both sides at month end and chase the logistics/scheduling person to fix missing or mismatched sides. Requests repeat with 'have you had a chance to look' chasers and tight month-end deadlines.",
+      "actors": ["gregg.lenart@enron.com", "thu.nguyen@enron.com", "stacey.neuweiler@enron.com", "tina.valadez@enron.com", "heidi.withers@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/868.", "signal": "request", "quote": "Below is a list of Sitara deals that had volume variances or where one side \n(purchase/sale) did not get accrued for the FEB 2000 accrual."},
+        {"msg": "farmer-d/logistics/876.", "signal": "request", "quote": "Do I cut \ndeal 157279 by 10000 to make up to Lower Colorado?"},
+        {"msg": "farmer-d/logistics/877.", "signal": "reminder", "quote": "Have you a chance to look into this?  We are required to clear intercompany \nvariances by the end of the month"},
+        {"msg": "farmer-d/logistics/878.", "signal": "reminder", "quote": "The new deal, 158220, is missing 10,000 for day 1.  Please let me know when \n you have this corrected."},
+        {"msg": "farmer-d/logistics/878.", "signal": "reminder", "quote": "Could you let me know when you've had a chance to look at the LCRA volume?"},
+        {"msg": "farmer-d/logistics/874.", "signal": "request", "quote": "I need your help in clearing PMA's for Oasis."},
+        {"msg": "farmer-d/logistics/869.", "signal": "stall", "quote": "Jackie is still having \ndifficulty identifying all the wellhead purchase."}
+      ]
+    },
+    {
+      "process": "Wellhead volume change requests from producers",
+      "description": "Gas control/wellhead staff relay producer requests to raise or lower monthly meter volumes (EOG, Yates, Vintage, Costilla) to Daren Farmer and others for approval. Each change risks imbalances so the requests recur every month.",
+      "actors": ["tom.acton@enron.com", "daren.farmer@enron.com", "vance.taylor@enron.com", "stacey.neuweiler@enron.com", "ami.chokshi@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/866.", "signal": "request", "quote": "They would like to drop the volume again to 4400."},
+        {"msg": "farmer-d/logistics/895.", "signal": "request", "quote": "Costilla has sent in a new request , take a look and let me know."},
+        {"msg": "farmer-d/logistics/920.", "signal": "occurrence", "quote": "It started with  12,036 on the first and has slowly droped to 10,483 on the \n12th."}
+      ]
+    },
+    {
+      "process": "Customer nomination revisions and daily nom forwarding",
+      "description": "Producers and customers (KCS Josey Ranch, Calpine, Reliant) send revised monthly or daily nominations that trader support or schedulers forward to Daren and schedulers for entry. Revisions come repeatedly within the same month.",
+      "actors": ["susan.trevino@enron.com", "daren.farmer@enron.com", "tom.acton@enron.com", "lauri.allen@enron.com", "ami.chokshi@enron.com", "rickya@calpine.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/913.", "signal": "occurrence", "quote": "Here's REVISED March 2000 (effective 3/18/00 ) setup for Josey: (using 1.075"},
+        {"msg": "farmer-d/logistics/921.", "signal": "rework", "quote": "Here's REVISED March 2000 (effective 3/21/00 9:00am cycle) setup for Josey:"},
+        {"msg": "farmer-d/logistics/908.", "signal": "occurrence", "quote": "Per our phone conversation. <<CALPINE DAILY GAS NOMINATION 1.doc>>"},
+        {"msg": "farmer-d/logistics/907.", "signal": "occurrence", "quote": "(See attached file: egmnom-Mar.xls)"},
+        {"msg": "farmer-d/logistics/902.", "signal": "request", "quote": "Do you want to arrange a buyback for this activity."},
+        {"msg": "farmer-d/logistics/905.", "signal": "handoff", "quote": "Please zero out the volumes until further notice."}
+      ]
+    },
+    {
+      "process": "Unaccounted-for (UA4) and imbalance reconciliation",
+      "description": "Volume management, schedulers and gas control reconcile UA4 and pipeline imbalances (King Ranch, MidTex, Texoma, Cilco storage) by comparing POPS/MOPS/pipeline numbers and overriding volumes. Escalations arrive when numbers look too high, and fixes are hand-corrected in MOPS/POPS.",
+      "actors": ["rita.wynne@enron.com", "howard.camp@enron.com", "aimee.lannou@enron.com", "lauri.allen@enron.com", "charlotte.hawkins@enron.com", "kenny.soignet@enron.com", "george.grant@enron.com", "bryan.hull@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/910.", "signal": "occurrence", "quote": "you have been selected to be a part of a team to address \nvarious issues associated with reconciling and clearing 1999 UA4."},
+        {"msg": "farmer-d/logistics/917.", "signal": "reminder", "quote": "unaccounted for March 2000 on Texas was a little over \n400,000 mmbtus."},
+        {"msg": "farmer-d/logistics/925.", "signal": "request", "quote": "Someone needs to be overriding the 0 volumes so that Sitara is receiving \ncorrect information"},
+        {"msg": "farmer-d/logistics/928.", "signal": "rework", "quote": "In the \nmean time we are overriding the volumes in POPS with the estimated volumes."},
+        {"msg": "farmer-d/logistics/937.", "signal": "stall", "quote": "I don't \nknow if they fixed this problem or not."},
+        {"msg": "farmer-d/logistics/1141.", "signal": "rework", "quote": "I have gone back into MOPS and \ncorrected these volumes."},
+        {"msg": "farmer-d/logistics/924.", "signal": "request", "quote": "Please let me know the best way to correct the problem."},
+        {"msg": "farmer-d/logistics/934.", "signal": "stall", "quote": "in the future we need to devise some sort of \ncommunication from Lisa Kinsey"},
+        {"msg": "farmer-d/logistics/946.", "signal": "rework", "quote": "Robert and I put our heads together and decided to enter the partnership \nagreement on the days in question"}
+      ]
+    },
+    {
+      "process": "Daily P&L calculation and reporting to traders",
+      "description": "Desk analysts run the nightly P&L after deal entry, report book totals and UA4 to traders, and explain unusual swings or system-down gaps. Trader asks (e.g. UA4 balance, send P&L to another address) trigger manual replies.",
+      "actors": ["darron.giron@enron.com", "bryan.hull@enron.com", "james.simpson@enron.com", "richard.tomaski@enron.com", "lee.fascetti@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/703.", "signal": "occurrence", "quote": "I held back \n$1,087,409 from the MEH book."},
+        {"msg": "giron-d/sent/694.", "signal": "stall", "quote": "after I put in the deals, the system went down and I was not able to get \nthem to calc."},
+        {"msg": "giron-d/sent/375.", "signal": "occurrence", "quote": "Your UA4 is 12,000 MMBtu and $103,800."},
+        {"msg": "giron-d/sent/373.", "signal": "handoff", "quote": "Forwarded by Darron C Giron/HOU/ECT on 12/22/2000"},
+        {"msg": "farmer-d/logistics/888.", "signal": "occurrence", "quote": "we attached both a consolidated p&l and an updated prudency schedule."}
+      ]
+    },
+    {
+      "process": "Transport rate and price discrepancy checks",
+      "description": "Settlements and scheduling staff compare rates and prices in Sitara/Unify against matrices or counterparty statements and ask traders or Daren which is right. Answers are slow, with chasers when a trader is out.",
+      "actors": ["heidi.withers@enron.com", "mary.smith@enron.com", "megan.parker@enron.com", "julie.meyers@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/867.", "signal": "request", "quote": "yes let's check the rates on the transport usage tickets."},
+        {"msg": "farmer-d/logistics/904.", "signal": "request", "quote": "We have a purchase deal in the system, 205116, for Feb. 2000 production that \nAmoco does not show."},
+        {"msg": "farmer-d/logistics/922.", "signal": "request", "quote": "We have HSC -0.05 and Mitchell shows HSC - 0.04."},
+        {"msg": "farmer-d/logistics/999.", "signal": "stall", "quote": "Is this still outstanding?  Craig is back in the office now."},
+        {"msg": "farmer-d/logistics/929.", "signal": "rework", "quote": "This \ntransaction has not been scheduled correctly."},
+        {"msg": "farmer-d/logistics/927.", "signal": "request", "quote": "I need a desk to desk deal set up at meter 378 for February 2000."}
+      ]
+    },
+    {
+      "process": "Labor distribution, RC charge and cost allocation surveys",
+      "description": "Finance and admin staff send managers headcount, labor distribution and survey requests to correct cost-center charges. Managers must verify and return corrections by close deadlines, and distribution of the reports has been inconsistent.",
+      "actors": ["lisa.cousino@enron.com", "lisa.csikos@enron.com", "yvette.connevey@enron.com", "brian.heinrich@enron.com", "shari.mao@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/863.", "signal": "request", "quote": "Please review the \nattached files for January and February to ensure that the proper RC was and \nis going to be charged."},
+        {"msg": "farmer-d/logistics/914.", "signal": "request", "quote": "please verify that you are not being charged any payroll dollars \nfor him."},
+        {"msg": "farmer-d/logistics/931.", "signal": "stall", "quote": "Who do I talk to about getting Daren Farmer a Labor Distribution report."},
+        {"msg": "farmer-d/logistics/923.", "signal": "request", "quote": "Please fill out the \nfollowing survey and return it to me ASAP."},
+        {"msg": "farmer-d/logistics/887.", "signal": "request", "quote": "Please fill out and have submitted back to Kim by Friday at 3:00 pm."}
+      ]
+    },
+    {
+      "process": "Storage and contract deal cleanup",
+      "description": "Storage and scheduling analysts find duplicate or inconsistent storage deals or contract numbers and ask Julie Meyers or Daren to determine which to kill. Resolution depends on a third person's lookup.",
+      "actors": ["karie.hastings@enron.com", "julie.meyers@enron.com", "daren.farmer@enron.com", "stacey.neuweiler@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/933.", "signal": "request", "quote": "There are two Storage deals that are using the same contract number."},
+        {"msg": "farmer-d/logistics/965.", "signal": "reminder", "quote": "Can you cut off deal 47472 going forward?"},
+        {"msg": "farmer-d/logistics/930.", "signal": "occurrence", "quote": "The Oasis contract #s are:  028 27099 201"}
+      ]
+    }
+  ]
+}

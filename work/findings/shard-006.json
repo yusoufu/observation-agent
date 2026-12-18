@@ -1,0 +1,142 @@
+{
+  "shard": "shard-006",
+  "shard_hash": "cf184b2971c61927",
+  "messages_read": 77,
+  "observations": [
+    {
+      "process": "Sitara deal ticket creation for meters flowing without a deal",
+      "description": "Logistics analysts (Aimee Lannou, Fred Boas) find meters with flow or allocations but no valid Sitara deal and ask Daren Farmer to create or fix the deal ticket. Triggered by allocation or settlement problems; it stalls because it waits on one person, and chasers follow.",
+      "actors": ["aimee.lannou@enron.com", "daren.farmer@enron.com", "fred.boas@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1048.", "signal": "request", "quote": "Would there be a problem if I created a desk to desk for meter 378"},
+        {"msg": "farmer-d/logistics/1090.", "signal": "request", "quote": "Can you set up new deals for meter 6757 and 5192?"},
+        {"msg": "farmer-d/logistics/1129.", "signal": "request", "quote": "Can you set up a deal for the days that"},
+        {"msg": "farmer-d/logistics/1093.", "signal": "handoff", "quote": "an electronic copy of the failed deals which need to be booked into"},
+        {"msg": "farmer-d/logistics/1067.", "signal": "request", "quote": "Am I correct to say that this meter"},
+        {"msg": "farmer-d/logistics/1072.", "signal": "reminder", "quote": "Have you had a chance to check this out?"}
+      ]
+    },
+    {
+      "process": "Deal price and ticket corrections for producer month-end (PanEnergy/Duke)",
+      "description": "Katherine Herrera asks Daren Farmer to split a spot deal off an exchange deal and change a Sitara price. The request was chased for two months before it was fixed, and the split was still open.",
+      "actors": ["katherine.herrera@enron.com", "daren.farmer@enron.com", "lisa.csikos@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1061.", "signal": "request", "quote": "pls. separate the Centena term deal"},
+        {"msg": "farmer-d/logistics/1160.", "signal": "reminder", "quote": "Have we made any"},
+        {"msg": "farmer-d/logistics/1200.", "signal": "stall", "quote": "Have you had a chance to change the pricing in the system?"},
+        {"msg": "farmer-d/logistics/1238.", "signal": "rework", "quote": "Will you break out this spot deal separately?"}
+      ]
+    },
+    {
+      "process": "Pipeline allocation and volume discrepancy resolution with counterparties",
+      "description": "Schedulers and settlements staff compare pipeline or counterparty volumes with internal allocations and ask for confirmation before month-end is finalised. These issues sit unresolved for weeks, which delays payments and the interconnect report.",
+      "actors": ["katherine.herrera@enron.com", "stacey.neuweiler@enron.com", "sherlyn.schumack@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1073.", "signal": "request", "quote": "Can you ask PG&E"},
+        {"msg": "farmer-d/logistics/1126.", "signal": "stall", "quote": "This issue still has not been resolved"},
+        {"msg": "farmer-d/logistics/1146.", "signal": "request", "quote": "Loraine sent an allocation for fuel that is not scheduled."},
+        {"msg": "farmer-d/logistics/1130.", "signal": "request", "quote": "I do not know the intent of these deals so I am hesitant to just"},
+        {"msg": "farmer-d/logistics/1133.", "signal": "request", "quote": "please verify that is correct."}
+      ]
+    },
+    {
+      "process": "Monthly customer nomination volume estimates",
+      "description": "Ami Chokshi sends Daren Farmer next-month nomination estimates for customers (Southern Union, Tufco, Calpine, Entex, SDS/TUFCO), built from prior months or last year. They arrive as many small emails and are sometimes corrected and resent.",
+      "actors": ["ami.chokshi@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1051.", "signal": "occurrence", "quote": "I would assume 40000 for Midcon."},
+        {"msg": "farmer-d/logistics/1053.", "signal": "occurrence", "quote": "These are my estimates."},
+        {"msg": "farmer-d/logistics/1054.", "signal": "occurrence", "quote": "My est. for Tufco is the same as last May's (1999) nom."},
+        {"msg": "farmer-d/logistics/1056.", "signal": "rework", "quote": "5031 at TVille I-.02 for May"},
+        {"msg": "farmer-d/logistics/1057.", "signal": "rework", "quote": "Total 5031+2100+2100+7000 = 16231"},
+        {"msg": "farmer-d/logistics/1063.", "signal": "request", "quote": "Does this average represent a good estimate of the Calpine May nom?"},
+        {"msg": "farmer-d/logistics/1137.", "signal": "occurrence", "quote": "i put in 35000 for the expected volume for the sale to SDS/TUFCO."}
+      ]
+    },
+    {
+      "process": "Purchase deal entry and payment readiness chasing",
+      "description": "A trader announces a purchase and asks for matching Sitara entries and a wired payment by a date. Settlements finds the volume is not scheduled, so the deal does not pull into Unify, and a reminder follows the day before the due date.",
+      "actors": ["kenny.soignet@enron.com", "stephanie.gomes@enron.com", "daren.farmer@enron.com", "david.baumbach@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1082.", "signal": "request", "quote": "Please enter Texas purchase from Cannon Interest and a Texas sale to"},
+        {"msg": "farmer-d/logistics/1114.", "signal": "stall", "quote": "I see that the volume has not been scheduled"},
+        {"msg": "farmer-d/logistics/1120.", "signal": "reminder", "quote": "Reminder...   This payment is due tomorrow."}
+      ]
+    },
+    {
+      "process": "Meter and volume error report clearing (POPS/MOPS/Sitara)",
+      "description": "Staff clear meters that show on error reports such as the Revenue Volume Comparison and interconnect variance reports, or ask for a nomination change. Each one needs Daren Farmer's or another colleague's approval, and the issues are traced across Sitara, MOPS and POPS.",
+      "actors": ["jackie.young@enron.com", "daren.farmer@enron.com", "stacey.neuweiler@enron.com", "charlotte.hawkins@enron.com", "pat.clynes@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1069.", "signal": "request", "quote": "Can you approve this modification?"},
+        {"msg": "farmer-d/logistics/1066.", "signal": "request", "quote": "Please check meter #1591 Lamay gas lift."},
+        {"msg": "farmer-d/logistics/1105.", "signal": "handoff", "quote": "Could you please look into this for me?"},
+        {"msg": "farmer-d/logistics/1107.", "signal": "occurrence", "quote": "Sitara did not feed this deal to MOPS at all therefore it didn't feed to"},
+        {"msg": "farmer-d/logistics/1124.", "signal": "occurrence", "quote": "Attached is a M-T-D daily reading of gas that has flowed at meter #: 1528"}
+      ]
+    },
+    {
+      "process": "Unresolved flow without a deal ticket (meter 1520 sale)",
+      "description": "Gas is found flowing on an HPL meter with no current Sitara ticket, and the question moves between schedulers, the trader and the deal owner. Nobody is sure who should roll the deal, so the email chain just grows.",
+      "actors": ["heidi.withers@enron.com", "lauri.allen@enron.com", "george.weissman@enron.com", "william.c.falbaum@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1055.", "signal": "handoff", "quote": "could you guys coordinate who should be rolling"},
+        {"msg": "farmer-d/logistics/1059.", "signal": "request", "quote": "Do you have any documentation on a gas lift deal with Coastal?Engage?"},
+        {"msg": "farmer-d/logistics/1060.", "signal": "rework", "quote": "I thought it was"}
+      ]
+    },
+    {
+      "process": "Ad hoc data and report requests to the gas desk (ENA sales on HPL)",
+      "description": "Support staff ask Daren Farmer and Mary Smith to confirm which counterparties and contracts apply, because Sitara reports include more than they need. It takes several rounds, ends with a contract question, and is handed off to legal.",
+      "actors": ["cheryl.dudley@enron.com", "daren.farmer@enron.com", "julie.meyers@enron.com", "mary.smith@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1098.", "signal": "request", "quote": "If I eliminate the Buys & the desk-to-desk deals, will"},
+        {"msg": "farmer-d/logistics/1100.", "signal": "request", "quote": "I will begin gathering the contractual volumes under the"},
+        {"msg": "farmer-d/logistics/1131.", "signal": "rework", "quote": "I am confused about Praxair though."},
+        {"msg": "farmer-d/logistics/1135.", "signal": "handoff", "quote": "Cheryl:  I would ask Dan Hyvl to find out where legal stands on this."}
+      ]
+    },
+    {
+      "process": "Monthly transport usage ticket refresh",
+      "description": "Heidi Withers updates the next month's transport usage tickets in Sitara: rates are refreshed and volumes zeroed or kept. Schedulers then have to check volumes by hand, and third-party rates are chased.",
+      "actors": ["heidi.withers@enron.com", "david.baumbach@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1144.", "signal": "occurrence", "quote": "I updated the June transport usage tickets today through HPL"},
+        {"msg": "farmer-d/logistics/1144.", "signal": "handoff", "quote": "your schedulers will have to update volumes as they know them."},
+        {"msg": "farmer-d/logistics/1145.", "signal": "occurrence", "quote": "The tickets are finished."}
+      ]
+    },
+    {
+      "process": "Mid-year performance review reviewer collection",
+      "description": "Managers and their staff submit reviewer lists to Brenda Herod by email. A system outage forced a manual fallback, with the PRC date and availability confirmed by hand.",
+      "actors": ["yvette.connevey@enron.com", "ami.chokshi@enron.com", "stacey.neuweiler@enron.com", "daren.farmer@enron.com", "brenda.herod@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1104.", "signal": "request", "quote": "Please confirm to me ASAP (by end"},
+        {"msg": "farmer-d/logistics/1117.", "signal": "rework", "quote": "please submit your list of reviewers to Brenda via e-mail."},
+        {"msg": "farmer-d/logistics/1119.", "signal": "occurrence", "quote": "Janet Wallis"},
+        {"msg": "farmer-d/logistics/1121.", "signal": "occurrence", "quote": "Here's my performance evaluation choices:"}
+      ]
+    },
+    {
+      "process": "Unify/Sitara enhancement and survey data collection",
+      "description": "Michael Eiben and Shari Mao send recurring requests for lists, hours-saved estimates and activity surveys, each with a deadline. Replies are gathered by hand from many people.",
+      "actors": ["michael.eiben@enron.com", "shari.mao@enron.com", "brenda.herod@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1081.", "signal": "request", "quote": "Please provide me your lists by end of day today."},
+        {"msg": "farmer-d/logistics/1127.", "signal": "request", "quote": "Please supply"},
+        {"msg": "farmer-d/logistics/1084.", "signal": "request", "quote": "We are starting to collect data for April."},
+        {"msg": "farmer-d/logistics/1102.", "signal": "request", "quote": "How do you get your hands around this??  Are there reports which can help?"}
+      ]
+    },
+    {
+      "process": "Logistics desk work reassignment and contact updates",
+      "description": "Managers announce who covers which desks, risk areas or calendars, and staff must re-route their requests accordingly. These notices come repeatedly as people change roles.",
+      "actors": ["pat.clynes@enron.com", "yvette.connevey@enron.com", "brenda.herod@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1142.", "signal": "handoff", "quote": "Logistics has made the following changes:"},
+        {"msg": "farmer-d/logistics/1087.", "signal": "handoff", "quote": "Following is the"},
+        {"msg": "farmer-d/logistics/1118.", "signal": "handoff", "quote": "To get immediate response on an EOL issue"}
+      ]
+    }
+  ]
+}

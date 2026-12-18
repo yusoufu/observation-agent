@@ -1,0 +1,112 @@
+{
+  "shard": "shard-028",
+  "shard_hash": "082bf31db0a4a404",
+  "messages_read": 70,
+  "observations": [
+    {
+      "process": "Real-time power position balancing (short/long, lending, parking) handoffs",
+      "description": "The Portland real-time desk emails schedulers and deal control the open short or long pieces, prices and deal numbers so position managers and sheets can be adjusted. It is repeated almost daily by hand, and deal numbers must be re-sent for each following day.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "kysa.alport@enron.com", "cara.semperger@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/175.", "signal": "request", "quote": "We are short 2 pieces of BOM at SP-15 7-22."},
+        {"msg": "williams-w3/sent_items/171.", "signal": "request", "quote": "We are short 3 pieces tomorrow at $27.20, $28.00, and a piece at the ST-CALI index."},
+        {"msg": "williams-w3/sent_items/168.", "signal": "handoff", "quote": "This deal is just hanging out there under W-BOM and should make us 80 mws long at PV on Friday and Saturday."},
+        {"msg": "williams-w3/sent_items/164.", "signal": "reminder", "quote": "Same deal # as yesterday--#826094. If you could adjust your sheets for tomorrow I would appreciate it."},
+        {"msg": "williams-w3/sent_items/183.", "signal": "occurrence", "quote": "Please Buy to fill this short at the MidC, for the STNW book."},
+        {"msg": "williams-w3/sent_items/172.", "signal": "rework", "quote": "PGE real-time has had difficulty with scheduling the energy in real-time to or from a point other than originally prescheduled."}
+      ]
+    },
+    {
+      "process": "CAISO schedule and congestion award disputes",
+      "description": "Real-time schedulers reconcile CAISO congestion awards, prices and net-schedule treatment, then write up details to CAISO contacts or colleagues. Bids are misread or mispriced by the ISO, causing repeated manual follow-up calls and emails.",
+      "actors": ["bill.williams@enron.com", "almeida@enron.com", "leaf.harasin@enron.com", "darren.cavanaugh@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/182.", "signal": "occurrence", "quote": "Here are the details on our sale to CERS for HE 14 at Palo Verde devers."},
+        {"msg": "williams-w3/sent_items/169.", "signal": "stall", "quote": "it appears that the CAISO published price is not appropriate for the amount of mws flowed."},
+        {"msg": "williams-w3/sent_items/159.", "signal": "rework", "quote": "The CISO is again having difficulties reading our bids. They have been working on this for a week."}
+      ]
+    },
+    {
+      "process": "Real-time desk procedure and counterparty rule notices to shift",
+      "description": "The real-time manager emails the shift group about changed counterparty rules, market conditions, system downtime and group changes. Each is a manual broadcast the shift must read and apply when scheduling.",
+      "actors": ["bill.williams@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/179.", "signal": "occurrence", "quote": "WWP is good to buy and sell with us again."},
+        {"msg": "williams-w3/sent_items/166.", "signal": "occurrence", "quote": "Please do not fill any sale to EnMax with MPC energy."},
+        {"msg": "williams-w3/sent_items/160.", "signal": "occurrence", "quote": "Also on Saturday morning...Enpower will be down from 5 AM to 7 AM."},
+        {"msg": "williams-w3/sent_items/174.", "signal": "occurrence", "quote": "We are starting to see some market changes as we transition into the winter"}
+      ]
+    },
+    {
+      "process": "Gas Path Manager rewrite and tester designation",
+      "description": "IT asks each gas logistics desk for feedback and a named tester on the Path Manager rewrite, and managers reply by email. Reminders are needed because desks do not respond on their own and IT gives no timeframe.",
+      "actors": ["tammy.jaquet@enron.com", "matt.pena@enron.com", "lisa.kinsey@enron.com", "victor.lamadrid@enron.com", "patti.sullivan@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/47.", "signal": "reminder", "quote": "Please respond with that person name."},
+        {"msg": "farmer-d/logistics/44.", "signal": "handoff", "quote": "Cora and Mark will tag team this one."},
+        {"msg": "farmer-d/logistics/48.", "signal": "occurrence", "quote": "Brokered paths could really just be slammed in there."}
+      ]
+    },
+    {
+      "process": "Collecting desk input for logistics documents and lists",
+      "description": "Logistics staff gather per-desk inputs for a PowerPoint and a critical-notices pipeline list by email. The requester has to send a reminder before the deadline and the list is passed hand to hand.",
+      "actors": ["elizabeth.webb@enron.com", "lisa.kinsey@enron.com", "victor.lamadrid@enron.com", "thinh.nguyen@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/51.", "signal": "reminder", "quote": "This is just a friendly reminder that I need the information for the Gas Logistics PowerPoint presentation by tomorrow"},
+        {"msg": "farmer-d/logistics/49.", "signal": "handoff", "quote": "When you guys are done please forward back to Thinh."},
+        {"msg": "farmer-d/logistics/23.", "signal": "occurrence", "quote": "Attached is a general Logistics PowerPoint presentation"}
+      ]
+    },
+    {
+      "process": "Upstream gas meter volume and statement discrepancy follow-up",
+      "description": "Settlements and facilities staff email upstream schedulers about missing meters, meter setup and State/County data. The schedulers (Olsen, Farmer) are forwarded the items and must research, with some going unresolved.",
+      "actors": ["stephen.swisher@enron.com", "michael.olsen@enron.com", "j..farmer@enron.com", "rita.wynne@enron.com", "ryan.sheeren@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/43.", "signal": "request", "quote": "I am missing the following meters:"},
+        {"msg": "farmer-d/logistics/39.", "signal": "handoff", "quote": "this meter needs to be set up for May 2001 just as it was for April 2001."},
+        {"msg": "farmer-d/logistics/38.", "signal": "stall", "quote": "I cant figure out what to make of this..."},
+        {"msg": "farmer-d/logistics/38.", "signal": "request", "quote": "If you are not the scheduler for this pipe please forward this to the appropriate scheduler."}
+      ]
+    },
+    {
+      "process": "Pipeline imbalance payback and invoice ownership questions",
+      "description": "Imbalances and vendor invoices from legacy HPL/AEP business are forwarded around to find who owns them. Nobody is sure, so forwarding chains grow and invoices stay unpaid.",
+      "actors": ["david.baumbach@enron.com", "m.hall@enron.com", "j..farmer@enron.com", "antoinette.beale@enron.com", "rita.wynne@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/46.", "signal": "handoff", "quote": "AEP/HPL is negotiating on Enron's behalf to clear these historical imbalances."},
+        {"msg": "farmer-d/logistics/45.", "signal": "request", "quote": "Can you guys follow up and let me know what you decided."},
+        {"msg": "farmer-d/logistics/41.", "signal": "stall", "quote": "Currently, the August invoices have not been paid."},
+        {"msg": "farmer-d/logistics/41.", "signal": "request", "quote": "If ENA Upstream is not responsible, let me know who/where I should forward the invoices."}
+      ]
+    },
+    {
+      "process": "Counterparty name correction in deal booking",
+      "description": "Credit or risk staff flag invalid counterparty names on booked deals and ask the logistics owner to change them. The correction is handed down by email from deal control to the scheduler.",
+      "actors": ["richard.deming@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/40.", "signal": "request", "quote": "Can you make the change?"},
+        {"msg": "farmer-d/logistics/40.", "signal": "rework", "quote": "all deals booked under TXU Gas Distribution should be confirmed as TXU Gas Company."}
+      ]
+    },
+    {
+      "process": "Customer lead routing to gas desk for pricing quotes",
+      "description": "Origination colleagues forward customer hedge or structure inquiries to Darron Giron, who must call and send quotes. Handoffs are by email with explicit asks to call and follow-up.",
+      "actors": ["darron.giron@enron.com", "oscar.dalton@enron.com", "lucy.ortiz@enron.com", "patrick.tucker@enron.com", "bryant.frihart@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/243.", "signal": "handoff", "quote": "I have passed on your concerns to Darron Giron who works Mid-Market and Origination on the Central Gas Desk."},
+        {"msg": "giron-d/inbox/254.", "signal": "request", "quote": "Will you please give this guy a call today?"},
+        {"msg": "giron-d/inbox/257.", "signal": "reminder", "quote": "When you send the e-mail on Wed., please copy Kent Kopetzy"},
+        {"msg": "giron-d/inbox/255.", "signal": "handoff", "quote": "Here's the contact report for the lady at Kansas Muni Gas Authority."}
+      ]
+    },
+    {
+      "process": "Real-time reporting and position manager reconciliation",
+      "description": "Real-time staff reconcile position reports by hand across stand-alone position managers and Enpower. The manager asks for a consolidated tool because the manual running of reports costs time.",
+      "actors": ["bill.williams@enron.com", "tim.belden@enron.com", "kysa.alport@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/167.", "signal": "request", "quote": "Consolidated Position Manager"},
+        {"msg": "williams-w3/sent_items/177.", "signal": "stall", "quote": "What is this ZP-15?"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "shard": "shard-022",
+  "shard_hash": "828633cbd47bac08",
+  "messages_read": 87,
+  "observations": [
+    {
+      "process": "Sitara deal price discrepancy resolution",
+      "description": "Settlement and accounting staff find that a counterparty's price differs from the Sitara deal price and ask Daren Farmer or the deal's trader to confirm and correct it. The question often goes unanswered or is bounced between people, so the asker has to chase.",
+      "actors": ["megan.parker@enron.com", "j..farmer@enron.com", "sabrae.zajac@enron.com", "l..hernandez@enron.com", "aepin@aep.com", "tess.ray@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/133.", "signal": "request", "quote": "DEFS says the price on 4/4 should be 5.25 and we have 5.20 in Sitara.  Can you confirm this price for me?"},
+        {"msg": "farmer-d/logistics/129.", "signal": "handoff", "quote": "I found Danny's book and he has the deal priced at 5.25.  I adjusted the price in Sitara."},
+        {"msg": "farmer-d/logistics/110.", "signal": "request", "quote": "The customer is showing a pricing difference according to what we have in Sitara.  Can you please help me resolve this pricing issue."},
+        {"msg": "farmer-d/logistics/99.", "signal": "stall", "quote": "I have not received a response from you regarding the pricing discrepancies on these deals."},
+        {"msg": "farmer-d/logistics/106.", "signal": "request", "quote": "Sitara has two different prices for May 31,2001 causing a problem."},
+        {"msg": "farmer-d/logistics/119.", "signal": "request", "quote": "In our deal, we only have 6,000 on the 24th at $3.975.  Did you do a deal for 40,000?"},
+        {"msg": "farmer-d/logistics/124.", "signal": "request", "quote": "Can you confirm if 04/01 sales price for SA-745578, IF - $.06 per entry in Sitara or IF - $.07"}
+      ]
+    },
+    {
+      "process": "Deal and contract fixes so volumes reach Unify for settlement",
+      "description": "Settlements analysts cannot get a deal to flow into Unify or Volume Management because of missing actuals, a wrong counterparty, or an expired contract term. They email Daren Farmer and others to fix the deal or contract, usually against a payment deadline.",
+      "actors": ["joyce.viltz@enron.com", "mary.ellenberger@enron.com", "carlos.rodriguez@enron.com", "charlene.richmond@enron.com", "tnray@aep.com", "l..hernandez@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/134.", "signal": "request", "quote": "The volumes have not be actualized so there is nothing in Volume Management."},
+        {"msg": "farmer-d/logistics/130.", "signal": "reminder", "quote": "Payment MUST be set up by noon 5/24/01 for prompt payment to Spinnaker."},
+        {"msg": "farmer-d/logistics/127.", "signal": "stall", "quote": "It was nom, tracked and balanced. Let me know if there is anything else I can do."},
+        {"msg": "farmer-d/logistics/132.", "signal": "request", "quote": "Could you fix asap because payment is due on 25th."},
+        {"msg": "farmer-d/logistics/116.", "signal": "handoff", "quote": "Unable to add May production as contract needs to be exteneded."},
+        {"msg": "farmer-d/logistics/114.", "signal": "handoff", "quote": "Deal 70120 has been extended through May 31, 2001."},
+        {"msg": "farmer-d/logistics/112.", "signal": "stall", "quote": "Unable to get deal to come across to Unify"},
+        {"msg": "farmer-d/logistics/117.", "signal": "request", "quote": "Per my e-mail to Julie and her reply (see below), Can you help me with"}
+      ]
+    },
+    {
+      "process": "Counterparty invoice and payment disputes",
+      "description": "Billing staff send invoices to customers and suppliers, and the customer refuses to pay or disputes the price or the invoicing entity. Corrected invoices are reissued and the question goes back to the deal owner.",
+      "actors": ["tess.ray@enron.com", "mltrochta@dow.com", "l..hernandez@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/124.", "signal": "rework", "quote": "Confirmed $5.30 price per correct deal for cowtrap & will send corrected invoice to you via e-mail for this."},
+        {"msg": "farmer-d/logistics/124.", "signal": "stall", "quote": "I'm sorry, but I cannot pay according to your invoice.  Can you please"},
+        {"msg": "farmer-d/logistics/123.", "signal": "handoff", "quote": "Tess, would you please check with your commercial manager on the price."},
+        {"msg": "farmer-d/logistics/111.", "signal": "stall", "quote": "I've called Gary Lamphier, but no response and Client Services needs to get an answer."},
+        {"msg": "farmer-d/logistics/111.", "signal": "request", "quote": "BP is claiming that this deal should have been invoiced by HPL and not ENA."}
+      ]
+    },
+    {
+      "process": "Monthly volume and nomination change confirmations with customers",
+      "description": "Schedulers and traders tell Daren Farmer's group that customer volumes will differ from scheduled amounts, or ask to confirm monthly volumes. This requires nomination changes, buyback pricing decisions, or deal rolls.",
+      "actors": ["craig.breslau@enron.com", "h..wallis@enron.com", "rebecca.griffin@enron.com", "david.baumbach@enron.com", "j..farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/131.", "signal": "request", "quote": "Could we please make the appropriate nomination change and also let me know how we plan to price the buyback."},
+        {"msg": "farmer-d/logistics/125.", "signal": "occurrence", "quote": "I received a fax from CP&L for June 2001.  They nominated 20K a day"},
+        {"msg": "farmer-d/logistics/120.", "signal": "request", "quote": "I want to confirm the May MidCon volumes for Mobil - I think it is 30,000 mmbtu/day?"},
+        {"msg": "farmer-d/logistics/121.", "signal": "occurrence", "quote": "I rolled 740208, 740209,740210 and 740235 into June."}
+      ]
+    },
+    {
+      "process": "Pipeline path and interconnect fixes for historical months",
+      "description": "Gloria Barkowsky asks Daren Farmer and the scheduling staff to path deals and correct interconnect volumes for old months on EPGT and other pipes. Follow-ups on unfinished paths take weeks and are chased repeatedly. Later, Shahnaz Lakho works the same pipe's error messages and pool cleanup in Unify.",
+      "actors": ["g..barkowsky@enron.com", "j..farmer@enron.com", "clarissa.garcia@enron.com", "l..dinari@enron.com", "shahnaz.lakho@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/108.", "signal": "request", "quote": "I need deal #854688 pathed for EPGT and for TETC."},
+        {"msg": "farmer-d/logistics/107.", "signal": "handoff", "quote": "the actuals came in lower than what was nominated and scheduled on MOPS."},
+        {"msg": "farmer-d/logistics/102.", "signal": "reminder", "quote": "Daren - what about February 2000?  It doesn't look like it's been pathed for HPL and CHAN."},
+        {"msg": "farmer-d/logistics/97.", "signal": "reminder", "quote": "Daren - can you please let me know the status on this for 02/2000?"},
+        {"msg": "farmer-d/logistics/18.", "signal": "request", "quote": "I am down to the last few error messages on the EPGT Quick Response"},
+        {"msg": "farmer-d/logistics/17.", "signal": "occurrence", "quote": "I have terminated about 12 to 13 inactive inter pipe/internal pools effective 12/01/01."}
+      ]
+    },
+    {
+      "process": "Demand fee and manual deal adjustments for monthly settlement",
+      "description": "Accounting asks Daren Farmer to add or change demand charges and re-enter deals so that supply and sale deals settle correctly. Adjustments are requested after the month has closed and can need a second correction.",
+      "actors": ["megan.parker@enron.com", "j..farmer@enron.com", "mark.mccoy@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/113.", "signal": "request", "quote": "We need to add demand fees for the over delivery and excess charges."},
+        {"msg": "farmer-d/logistics/113.", "signal": "rework", "quote": "I needed the demand charge for April entered on supply deal 229758."},
+        {"msg": "farmer-d/logistics/122.", "signal": "occurrence", "quote": "Those deals have been manually entered into POPS and reallocated."},
+        {"msg": "farmer-d/logistics/126.", "signal": "handoff", "quote": "Here is the spreadsheet for April....let me know if you have any questions."}
+      ]
+    },
+    {
+      "process": "Daily Portland real-time position and length notices to shift",
+      "description": "Bill Williams emails the Portland shift each day with the long and short positions, which book to use (ST-WBOM, ST-CALI), and how to enter them. The shift then makes the deals and logs the service sheets.",
+      "actors": ["bill.williams@enron.com", "shift.portland@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/512.", "signal": "occurrence", "quote": "We are long 25 mws in NP-15 at $54 for HE 7-22."},
+        {"msg": "williams-w3/sent_items/506.", "signal": "occurrence", "quote": "Going forward, please put all the ST-CALI sales or length in the service sheet beneath our activity."},
+        {"msg": "williams-w3/sent_items/502.", "signal": "occurrence", "quote": "Please make deals under ST-WBOM."},
+        {"msg": "williams-w3/sent_items/496.", "signal": "occurrence", "quote": "We are long 25 mws 7-22 on Monday in SP-15 at $65.  Deals should be under ST-WBOM."},
+        {"msg": "williams-w3/sent_items/487.", "signal": "reminder", "quote": "These schedule changes must be called in.  Just a reminder."}
+      ]
+    },
+    {
+      "process": "Real-time schedule and price corrections in Enpower and CAPS",
+      "description": "The Portland real-time group finds that CAISO schedules or deal prices were entered wrongly in CAPS or Enpower. Bill Williams emails the group and settlements to correct them, and also documents CAISO declines for others.",
+      "actors": ["bill.williams@enron.com", "brooklyn.couch@enron.com", "jim.reyes@enron.com", "rhonda.denton@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/510.", "signal": "rework", "quote": "CAPS shows a final of 25 mws as a firm import.  This should be a n-firm export."},
+        {"msg": "williams-w3/sent_items/501.", "signal": "rework", "quote": "Unfortunately the change to $290 was not the final price for deal #620476 on 05/23."},
+        {"msg": "williams-w3/sent_items/514.", "signal": "request", "quote": "Could you send me and Donna Shediun an e-mail, documenting the Decline to Harbor and Martel"},
+        {"msg": "williams-w3/sent_items/499.", "signal": "request", "quote": "Please tell me who this CP is?"},
+        {"msg": "williams-w3/sent_items/473.", "signal": "occurrence", "quote": "CAPS will be down from HE 20 through HE 1 on Saturday morning."}
+      ]
+    },
+    {
+      "process": "EES real-time deal and model spreadsheet distribution",
+      "description": "The Portland shift sends daily real-time deal spreadsheets and models to EES settlements. They are misaddressed to the wrong Bill Williams, and the recipient list needs to change when staff turn over.",
+      "actors": ["bill.williams@enron.com", "steven.merris@enron.com", "shift.portland@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/507.", "signal": "rework", "quote": "Just want to make sure you have me as Bill Williams III."},
+        {"msg": "williams-w3/sent_items/492.", "signal": "rework", "quote": "Please make the correction."},
+        {"msg": "williams-w3/sent_items/493.", "signal": "rework", "quote": "It is Bill Williams III, not Bill Williiams."},
+        {"msg": "williams-w3/sent_items/489.", "signal": "handoff", "quote": "Please add Ainsley Gaddis and remove Daniel Kang from your list when sending the spreadsheets to EES."}
+      ]
+    },
+    {
+      "process": "CAISO access credentials (ADS cards) renewal chase",
+      "description": "The real-time group's ADS cards for CAISO have expired, and they depend on others to get new cards and passwords. Bill Williams follows up with Chip Cox for an ETA.",
+      "actors": ["bill.williams@enron.com", "chip.cox@enron.com", "david.steiner@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/469.", "signal": "request", "quote": "We are consequently unable to communicate with the CAISO over the ADS."},
+        {"msg": "williams-w3/sent_items/467.", "signal": "stall", "quote": "Any word?  We need those cards and passwords..."}
+      ]
+    }
+  ]
+}

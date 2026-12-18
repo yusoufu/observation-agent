@@ -1,0 +1,111 @@
+{
+  "shard": "shard-024",
+  "shard_hash": "1f6e70b4ef4571d7",
+  "messages_read": 85,
+  "observations": [
+    {
+      "process": "Daily real-time short/long position notices to the West desk",
+      "description": "Bill Williams emails the real-time group each day with MW shorts or longs by book (ST-WBOM, ST-CALI, ST-SW), hours, prices and APX or imbalance purchases to schedule. Piecemeal follow-ups ('one more time') and separate Enpower entries by each trader make the notices repetitive.",
+      "actors": ["bill.williams@enron.com", "todd.bland@enron.com", "craig.dean@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/405.", "signal": "request", "quote": "We are short 50 mws in ST-WBOM at $42.88 for HE 7-22 Friday and Saturday in SP-15."},
+        {"msg": "williams-w3/sent_items/404.", "signal": "rework", "quote": "We have also bought HE 10 and HE 11 from the APX."},
+        {"msg": "williams-w3/sent_items/403.", "signal": "rework", "quote": "We have also bought HE 21 and HE 22 from the APX."},
+        {"msg": "williams-w3/sent_items/392.", "signal": "request", "quote": "Please make real-time purchases from the Calimbalance and corresponding sales under ST-WBOM in Enpower during real time."},
+        {"msg": "williams-w3/sent_items/345.", "signal": "request", "quote": "STWBOM is short tomorrow (07/31/01) on Peak in SP-15.  We are short 25 mws at $51.74."},
+        {"msg": "williams-w3/sent_items/365.", "signal": "request", "quote": "We are short 50 mws for tomorrow at PV through lending with EPE."}
+      ]
+    },
+    {
+      "process": "El Paso Electric lending deal entry and reconciliation",
+      "description": "Each lending day Bill and Kate Symes enter purchase and sale deals (EPE, ST-SW, ST-WBOM), fix prices and tell the group how to schedule them. Preschedule sheets come out wrong (duplicate or wrong MW) and the new deal summary shows false revenue that must be corrected before the morning flash.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "heather.dunton@enron.com", "lisa.gang@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/380.", "signal": "request", "quote": "We are lending from El Paso Electric on Monday."},
+        {"msg": "williams-w3/sent_items/375.", "signal": "rework", "quote": "The EPE preschedule sheet had a 25 mw lending position in..."},
+        {"msg": "williams-w3/sent_items/374.", "signal": "rework", "quote": "Please work with the preschedulers to get the sheet correct (Friday's sheet for Monday had a duplicate 10 mw schedule in it)."},
+        {"msg": "williams-w3/sent_items/367.", "signal": "rework", "quote": "I think we need to enter the buy from EPE flat to our day ahead sale to STSW."},
+        {"msg": "williams-w3/sent_items/366.", "signal": "rework", "quote": "I should not receive the $25524.54 as revenue shown in the new deal summary."},
+        {"msg": "williams-w3/sent_items/340.", "signal": "occurrence", "quote": "You will know you've done this correctly when the CARP report EXACTLY matches the El Paso model."}
+      ]
+    },
+    {
+      "process": "Missing or wrong deals and position manager variances in power books",
+      "description": "Bill asks settlements and support staff (Kate, Cara Semperger, Heather Dunton, Virginia Thompson) to add missing deals, fix variances in position manager or revise annuities. Each fix is a one-off email, and flash or SAR reconciliation depends on them.",
+      "actors": ["bill.williams@enron.com", "cara.semperger@enron.com", "kate.symes@enron.com", "heather.dunton@enron.com", "virginia.thompson@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/373.", "signal": "request", "quote": "Pacificorp deal #694155 is not in for those hours."},
+        {"msg": "williams-w3/sent_items/372.", "signal": "handoff", "quote": "I fixed it, no idea where those megawiggles went"},
+        {"msg": "williams-w3/sent_items/291.", "signal": "request", "quote": "We are off in position manager at Mid Columbia because of Enron Canada."},
+        {"msg": "williams-w3/sent_items/390.", "signal": "request", "quote": "We are missing an ID-S from ST-WBOM to ST-CALI for Saturday."},
+        {"msg": "williams-w3/sent_items/391.", "signal": "request", "quote": "Please make sure that the $44 is accounted for under ST-WBOM in the Volume Management flash."},
+        {"msg": "williams-w3/sent_items/388.", "signal": "request", "quote": "Please revise the annuity as appropriate."}
+      ]
+    },
+    {
+      "process": "Gas deal pricing and missing deal fixes between logistics and settlements",
+      "description": "Settlements and pipeline contacts (Megan Parker, Tess Ray, Antoinette Beale) email Daren Farmer about deals missing from Unify or Sitara, price disputes, meters to add and deals to extend. Questions often wait for answers, get chased, or are solved by someone else.",
+      "actors": ["j..farmer@enron.com", "megan.parker@enron.com", "tnray@aep.com", "antoinette.beale@enron.com", "f..smith@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/98.", "signal": "request", "quote": "there is no sales draft in Unify for this sale."},
+        {"msg": "farmer-d/logistics/96.", "signal": "request", "quote": "Can you verify how this deal should be priced?"},
+        {"msg": "farmer-d/logistics/90.", "signal": "handoff", "quote": "Elizabeth Hernandez fixed this deal for me."},
+        {"msg": "farmer-d/logistics/95.", "signal": "stall", "quote": "I have not heard back from Mike Olsen on this.  Can you extend this deal for me?"},
+        {"msg": "farmer-d/logistics/94.", "signal": "request", "quote": "We need to add TGPL meter 52-1087 to deal 895951."},
+        {"msg": "farmer-d/logistics/91.", "signal": "request", "quote": "I have a price issue with MGI Supply for January 2001."},
+        {"msg": "farmer-d/logistics/89.", "signal": "reminder", "quote": "Could you update me on any information you have acquired?"},
+        {"msg": "farmer-d/logistics/86.", "signal": "request", "quote": "Could you confirm which entity for the month of June?"}
+      ]
+    },
+    {
+      "process": "Generation cut (Colstrip) handling procedure",
+      "description": "When Colstrip or other generation is cut, traders must follow a manual multi-step Enpower and transmission procedure. The procedure is revised after each event and Kate wants a reference manual, but it keeps being deferred and re-explained.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/338.", "signal": "occurrence", "quote": "build an index forward buy from PGE under LTNW book for the total amount of mws cut due to colstrip going down."},
+        {"msg": "williams-w3/sent_items/336.", "signal": "rework", "quote": "After yesterdays cuts there have been some changes in the Colstrip Cut Procedures."},
+        {"msg": "williams-w3/sent_items/384.", "signal": "reminder", "quote": "I don't want to forget to start compiling a reference manual for handling cuts."},
+        {"msg": "williams-w3/sent_items/342.", "signal": "reminder", "quote": "Cuts (yet again)"}
+      ]
+    },
+    {
+      "process": "Hourly generator checkout calls to BPA",
+      "description": "Traders must call Grays Harbor and Frontier every hour, report actual generation to BPA and sign off in the services book. It is manual, and missed calls led BPA to complain.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/357.", "signal": "request", "quote": "We must call Grays Harbor and Frontier at the top of EVERY hour."},
+        {"msg": "williams-w3/sent_items/356.", "signal": "request", "quote": "So, do you mean we have to call EVERY hour?"}
+      ]
+    },
+    {
+      "process": "Transmission reservation and congestion charge/revenue tracking",
+      "description": "The desk has to avoid take-or-pay PACE transmission charges by withdrawing wrong reservations, and has to tell the flash team about congestion revenue after derates. Both depend on manual emails.",
+      "actors": ["bill.williams@enron.com", "kourtney.nelson@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/395.", "signal": "occurrence", "quote": "We have recently paid PACE $57,000 for transmission in May that we reserved but did not flow."},
+        {"msg": "williams-w3/sent_items/395.", "signal": "request", "quote": "Send me an email each time the dispatchers remove requests on our behalf"},
+        {"msg": "williams-w3/sent_items/383.", "signal": "handoff", "quote": "Path 26 was derated last night for HE 19 through HE 24."}
+      ]
+    },
+    {
+      "process": "Forwarding CAISO derate and market notices to the desk",
+      "description": "CAISO notices on derates, TTC changes and FAQ are forwarded by Bill to traders and analysts. Kate is being asked to distill them as part of trading support.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "ryan.slinger@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/363.", "signal": "handoff", "quote": "Subject: FW: ISO Share (PNOB) South to North Derate"},
+        {"msg": "williams-w3/sent_items/361.", "signal": "handoff", "quote": "Subject: FW: Correction to COI rerate message:"},
+        {"msg": "williams-w3/sent_items/397.", "signal": "handoff", "quote": "I would like you to find this information and distill the relevant information from it."}
+      ]
+    },
+    {
+      "process": "System access and trader ID requests",
+      "description": "New traders need Enpower originator IDs, desk access and Sitara access, which go through approvers and help desks. Requests stall or need follow-up.",
+      "actors": ["kate.symes@enron.com", "j..farmer@enron.com", "jill.chatterton@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/87.", "signal": "request", "quote": "You have received this email because you are listed as a data approver."},
+        {"msg": "williams-w3/sent_items/350.", "signal": "stall", "quote": "he is still unable to save deals using his own name"},
+        {"msg": "williams-w3/sent_items/368.", "signal": "stall", "quote": "it's going to take a couple weeks (I think) until I receive access to the timekeeping system."}
+      ]
+    }
+  ]
+}

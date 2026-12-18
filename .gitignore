@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+work/messages.json
+work/shards/
+work/logs/run-stdout.txt
+.DS_Store

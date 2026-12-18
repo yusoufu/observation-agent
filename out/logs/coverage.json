@@ -1,0 +1,110 @@
+{
+ "files": 3240,
+ "canonical": 3194,
+ "duplicates": 46,
+ "in_shards": 3194,
+ "unaccounted": [],
+ "date_issues": [
+  {
+   "id": "giron-d/sent/795.",
+   "raw": "",
+   "issue": "missing"
+  },
+  {
+   "id": "lokay-m/inbox/74.",
+   "raw": "Wed, 12 Mar 2031 08:14:00 -0600 (CST)",
+   "issue": "out of range: 2031-03-12"
+  },
+  {
+   "id": "williams-w3/inbox/142.",
+   "raw": "Tues, 32 Febuary 2001 25:61:00",
+   "issue": "unparseable: Tues, 32 Febuary 2001 25:61:00"
+  }
+ ],
+ "duplicate_map": {
+  "farmer-d/logistics/1310.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/1312.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/1316.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/1318.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/1329.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/1336.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/1348.": "farmer-d/logistics/184.",
+  "farmer-d/logistics/2115.": "farmer-d/logistics/229.",
+  "farmer-d/logistics/2117.": "farmer-d/logistics/227.",
+  "farmer-d/logistics/2119.": "farmer-d/logistics/225.",
+  "farmer-d/logistics/2120.": "farmer-d/logistics/224.",
+  "farmer-d/logistics/2122.": "farmer-d/logistics/222.",
+  "farmer-d/logistics/2124.": "farmer-d/logistics/220.",
+  "farmer-d/logistics/2125.": "farmer-d/logistics/219.",
+  "farmer-d/logistics/2126.": "farmer-d/logistics/218.",
+  "farmer-d/logistics/2127.": "farmer-d/logistics/217.",
+  "farmer-d/logistics/2128.": "farmer-d/logistics/216.",
+  "farmer-d/logistics/2129.": "farmer-d/logistics/215.",
+  "farmer-d/logistics/2130.": "farmer-d/logistics/214.",
+  "farmer-d/logistics/2131.": "farmer-d/logistics/213.",
+  "farmer-d/logistics/2132.": "farmer-d/logistics/212.",
+  "farmer-d/logistics/2133.": "farmer-d/logistics/211.",
+  "farmer-d/logistics/2134.": "farmer-d/logistics/210.",
+  "farmer-d/logistics/2135.": "farmer-d/logistics/209.",
+  "farmer-d/logistics/2136.": "farmer-d/logistics/208.",
+  "farmer-d/logistics/2138.": "farmer-d/logistics/206.",
+  "farmer-d/logistics/2142.": "farmer-d/logistics/202.",
+  "farmer-d/logistics/2143.": "farmer-d/logistics/201.",
+  "farmer-d/logistics/2145.": "farmer-d/logistics/199.",
+  "farmer-d/logistics/2149.": "farmer-d/logistics/195.",
+  "farmer-d/logistics/2150.": "farmer-d/logistics/194.",
+  "farmer-d/logistics/2151.": "farmer-d/logistics/193.",
+  "farmer-d/logistics/2152.": "farmer-d/logistics/192.",
+  "farmer-d/logistics/2153.": "farmer-d/logistics/191.",
+  "farmer-d/logistics/2154.": "farmer-d/logistics/189.",
+  "giron-d/inbox/435.": "giron-d/inbox/434.",
+  "lokay-m/inbox/2.": "giron-d/inbox/271.",
+  "lokay-m/sent_items/1.": "lokay-m/inbox/6.",
+  "lokay-m/sent_items/8.": "lokay-m/sent_items/7.",
+  "lokay-m/sent_items/159.": "lokay-m/inbox/32.",
+  "williams-w3/inbox/6.": "giron-d/inbox/1.",
+  "williams-w3/inbox/9.": "giron-d/inbox/2.",
+  "williams-w3/inbox/33.": "giron-d/inbox/15.",
+  "williams-w3/inbox/45.": "giron-d/inbox/20.",
+  "williams-w3/inbox/143.": "farmer-d/logistics/880.",
+  "williams-w3/sent_items/498.": "williams-w3/sent_items/497."
+ },
+ "corpus_hash": "2262b0e0b2afd923",
+ "folder_coverage": {
+  "farmer-d/logistics": {
+   "present": 1194,
+   "highest": 3221,
+   "share": 0.371
+  },
+  "giron-d/inbox": {
+   "present": 380,
+   "highest": 483,
+   "share": 0.787
+  },
+  "giron-d/sent": {
+   "present": 789,
+   "highest": 795,
+   "share": 0.992
+  },
+  "lokay-m/inbox": {
+   "present": 57,
+   "highest": 74,
+   "share": 0.77
+  },
+  "lokay-m/sent_items": {
+   "present": 161,
+   "highest": 164,
+   "share": 0.982
+  },
+  "williams-w3/inbox": {
+   "present": 139,
+   "highest": 143,
+   "share": 0.972
+  },
+  "williams-w3/sent_items": {
+   "present": 520,
+   "highest": 526,
+   "share": 0.989
+  }
+ }
+}

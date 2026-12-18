@@ -1,0 +1,75 @@
+{"ts": "2026-12-18T19:15:01", "event": "prep", "files": 3240, "canonical": 3194, "shards": 39, "seconds": 0.6}
+{"ts": "2026-12-18T19:15:01", "event": "pending", "done": 0, "todo": 39}
+{"ts": "2026-12-18T19:16:11", "event": "hook-rejected", "file": "findings/shard-001.json", "problems": 1}
+{"ts": "2026-12-18T19:16:33", "event": "prep", "files": 3240, "canonical": 3194, "shards": 39, "seconds": 0.6}
+{"ts": "2026-12-18T19:16:33", "event": "pending", "done": 0, "todo": 39}
+{"ts": "2026-12-18T19:17:06", "event": "hook-rejected", "file": "findings/shard-009.json", "problems": 2}
+{"ts": "2026-12-18T19:17:09", "event": "hook-ok", "file": "findings/shard-004.json"}
+{"ts": "2026-12-18T19:17:10", "event": "hook-ok", "file": "findings/shard-010.json"}
+{"ts": "2026-12-18T19:17:10", "event": "hook-ok", "file": "findings/shard-006.json"}
+{"ts": "2026-12-18T19:17:10", "event": "hook-rejected", "file": "findings/shard-005.json", "problems": 1}
+{"ts": "2026-12-18T19:17:13", "event": "hook-rejected", "file": "findings/shard-002.json", "problems": 1}
+{"ts": "2026-12-18T19:17:20", "event": "hook-ok", "file": "findings/shard-001.json"}
+{"ts": "2026-12-18T19:17:24", "event": "hook-rejected", "file": "findings/shard-003.json", "problems": 1}
+{"ts": "2026-12-18T19:17:26", "event": "hook-ok", "file": "findings/shard-009.json"}
+{"ts": "2026-12-18T19:17:27", "event": "hook-ok", "file": "findings/shard-008.json"}
+{"ts": "2026-12-18T19:17:32", "event": "hook-rejected", "file": "findings/shard-007.json", "problems": 1}
+{"ts": "2026-12-18T19:17:39", "event": "hook-ok", "file": "findings/shard-005.json"}
+{"ts": "2026-12-18T19:17:41", "event": "hook-ok", "file": "findings/shard-002.json"}
+{"ts": "2026-12-18T19:17:52", "event": "hook-ok", "file": "findings/shard-003.json"}
+{"ts": "2026-12-18T19:17:57", "event": "hook-ok", "file": "findings/shard-007.json"}
+{"ts": "2026-12-18T19:18:29", "event": "hook-ok", "file": "findings/shard-013.json"}
+{"ts": "2026-12-18T19:18:30", "event": "hook-ok", "file": "findings/shard-014.json"}
+{"ts": "2026-12-18T19:18:32", "event": "hook-ok", "file": "findings/shard-011.json"}
+{"ts": "2026-12-18T19:18:33", "event": "hook-ok", "file": "findings/shard-019.json"}
+{"ts": "2026-12-18T19:18:38", "event": "hook-ok", "file": "findings/shard-016.json"}
+{"ts": "2026-12-18T19:18:39", "event": "hook-ok", "file": "findings/shard-018.json"}
+{"ts": "2026-12-18T19:18:40", "event": "hook-ok", "file": "findings/shard-020.json"}
+{"ts": "2026-12-18T19:18:42", "event": "hook-ok", "file": "findings/shard-017.json"}
+{"ts": "2026-12-18T19:18:47", "event": "hook-ok", "file": "findings/shard-012.json"}
+{"ts": "2026-12-18T19:18:53", "event": "hook-ok", "file": "findings/shard-015.json"}
+{"ts": "2026-12-18T19:19:24", "event": "hook-ok", "file": "findings/shard-026.json"}
+{"ts": "2026-12-18T19:19:25", "event": "hook-ok", "file": "findings/shard-023.json"}
+{"ts": "2026-12-18T19:19:27", "event": "hook-rejected", "file": "findings/shard-025.json", "problems": 4}
+{"ts": "2026-12-18T19:19:28", "event": "hook-rejected", "file": "findings/shard-028.json", "problems": 1}
+{"ts": "2026-12-18T19:19:29", "event": "hook-ok", "file": "findings/shard-022.json"}
+{"ts": "2026-12-18T19:19:32", "event": "hook-ok", "file": "findings/shard-024.json"}
+{"ts": "2026-12-18T19:19:32", "event": "hook-ok", "file": "findings/shard-027.json"}
+{"ts": "2026-12-18T19:19:33", "event": "hook-ok", "file": "findings/shard-030.json"}
+{"ts": "2026-12-18T19:19:40", "event": "hook-ok", "file": "findings/shard-029.json"}
+{"ts": "2026-12-18T19:19:47", "event": "hook-ok", "file": "findings/shard-028.json"}
+{"ts": "2026-12-18T19:19:49", "event": "hook-ok", "file": "findings/shard-021.json"}
+{"ts": "2026-12-18T19:19:52", "event": "hook-ok", "file": "findings/shard-025.json"}
+{"ts": "2026-12-18T19:20:20", "event": "hook-ok", "file": "findings/shard-033.json"}
+{"ts": "2026-12-18T19:20:21", "event": "hook-ok", "file": "findings/shard-031.json"}
+{"ts": "2026-12-18T19:20:22", "event": "hook-ok", "file": "findings/shard-032.json"}
+{"ts": "2026-12-18T19:20:22", "event": "hook-ok", "file": "findings/shard-034.json"}
+{"ts": "2026-12-18T19:20:26", "event": "hook-ok", "file": "findings/shard-037.json"}
+{"ts": "2026-12-18T19:20:27", "event": "hook-rejected", "file": "findings/shard-036.json", "problems": 2}
+{"ts": "2026-12-18T19:20:28", "event": "hook-rejected", "file": "findings/shard-035.json", "problems": 1}
+{"ts": "2026-12-18T19:20:28", "event": "hook-ok", "file": "findings/shard-039.json"}
+{"ts": "2026-12-18T19:20:29", "event": "hook-ok", "file": "findings/shard-038.json"}
+{"ts": "2026-12-18T19:20:51", "event": "hook-ok", "file": "findings/shard-036.json"}
+{"ts": "2026-12-18T19:20:52", "event": "hook-ok", "file": "findings/shard-035.json"}
+{"ts": "2026-12-18T19:20:55", "event": "pending", "done": 39, "todo": 0}
+{"ts": "2026-12-18T19:20:57", "event": "synth-input", "observations": 372, "chars": 155247}
+{"ts": "2026-12-18T19:23:32", "event": "hook-ok", "file": "processes.json"}
+{"ts": "2026-12-18T19:23:38", "event": "score", "processes": 24, "dollars_per_month": 1799.0, "queued": 0}
+{"ts": "2026-12-18T19:25:41", "event": "score", "processes": 24, "dollars_per_month": 1799.0, "queued": 0}
+{"ts": "2026-12-18T19:26:40", "event": "score", "processes": 24, "dollars_per_month": 2036.0, "queued": 0}
+{"ts": "2026-12-18T19:27:17", "event": "prep", "files": 3240, "canonical": 3194, "shards": 39, "seconds": 1.0}
+{"ts": "2026-12-18T19:27:17", "event": "score", "processes": 24, "dollars_per_month": 2036.0, "queued": 7}
+{"ts": "2026-12-18T19:27:52", "event": "prep", "files": 3240, "canonical": 3194, "shards": 39, "seconds": 0.7}
+{"ts": "2026-12-18T19:27:53", "event": "pending", "done": 39, "todo": 0}
+{"ts": "2026-12-18T19:27:54", "event": "synth-input", "observations": 372, "chars": 155247}
+{"ts": "2026-12-18T19:27:57", "event": "score", "processes": 24, "dollars_per_month": 2036.0, "queued": 7}
+{"ts": "2026-12-18T19:28:22", "event": "hook-ok", "file": "drafts/P01.json"}
+{"ts": "2026-12-18T19:28:23", "event": "hook-ok", "file": "drafts/P23.json"}
+{"ts": "2026-12-18T19:28:29", "event": "hook-ok", "file": "drafts/P20.json"}
+{"ts": "2026-12-18T19:28:29", "event": "hook-ok", "file": "drafts/P21.json"}
+{"ts": "2026-12-18T19:28:44", "event": "hook-ok", "file": "drafts/P20.json"}
+{"ts": "2026-12-18T19:28:46", "event": "hook-ok", "file": "drafts/P05.json"}
+{"ts": "2026-12-18T19:29:13", "event": "hook-ok", "file": "drafts/P22.json"}
+{"ts": "2026-12-18T19:29:25", "event": "hook-ok", "file": "drafts/P22.json"}
+{"ts": "2026-12-18T19:29:37", "event": "hook-ok", "file": "drafts/P19.json"}
+{"ts": "2026-12-18T19:29:50", "event": "hook-ok", "file": "drafts/P19.json"}

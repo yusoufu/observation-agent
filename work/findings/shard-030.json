@@ -1,0 +1,79 @@
+{
+  "shard": "shard-030",
+  "shard_hash": "f5d6e15eb663c137",
+  "messages_read": 66,
+  "observations": [
+    {
+      "process": "Real-time power deal entry in Enpower and CAPS",
+      "description": "Portland real-time traders build deals in Enpower and schedules in CAPS after each purchase or sale, and Bill Williams reviews and corrects timing and entry rules. It is triggered by each trade and stalls when a deal is in one system but not the other, or when the FSP/CAPS reconciliation has to be rerun.",
+      "actors": ["bill.williams@enron.com", "ryan.slinger@enron.com", "kate.symes@enron.com", "kysa.alport@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/112.", "signal": "request", "quote": "The deal is built in Caps but not in enpower."},
+        {"msg": "williams-w3/sent_items/112.", "signal": "rework", "quote": "do not make the Enpower till the next day if it will be under St-Whourly...."},
+        {"msg": "williams-w3/sent_items/101.", "signal": "occurrence", "quote": "I have made the Enpower deals (868223, 868224, 868234) to buy from PinWest and sell to the imbalance in SP-15."},
+        {"msg": "williams-w3/sent_items/104.", "signal": "rework", "quote": "We will return to running the Enpower to CAPS report as usual."},
+        {"msg": "williams-w3/sent_items/97.", "signal": "handoff", "quote": "We can go over the Enpower when I get in in the morning."}
+      ]
+    },
+    {
+      "process": "Congestion revenue settlement between real-time and volume management",
+      "description": "Real-time tells Volume Management when congestion revenue was received so it can be settled from the inc sheet or CAPS the next morning. Settlements gets partial hours, mismatched figures and follow-up emails to fill in the missing hours.",
+      "actors": ["bill.williams@enron.com", "jim.reyes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/96.", "signal": "request", "quote": "Please use the inc sheet or CAPS to settle in the morning."},
+        {"msg": "williams-w3/sent_items/94.", "signal": "occurrence", "quote": "We haven't missed it for a long time, but thanks for the heads up."},
+        {"msg": "williams-w3/sent_items/90.", "signal": "rework", "quote": "We also received congestion revenue for HE 10 through HE 18."},
+        {"msg": "williams-w3/sent_items/89.", "signal": "handoff", "quote": "You can find HE 10 through 18 at the bottom of the November Service Sheet."}
+      ]
+    },
+    {
+      "process": "Broadcasting positions, transmission and compliance rules to the shift group",
+      "description": "Bill Williams emails the trading group the daily positions, available transmission, contract number changes and NERC E-tag rules. These are manual group emails sent after each trade day or rule change.",
+      "actors": ["bill.williams@enron.com", "diana.scholtes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/97.", "signal": "occurrence", "quote": "We are long 20 mws in SDG1 for HE 2 and HE 3."},
+        {"msg": "williams-w3/sent_items/95.", "signal": "occurrence", "quote": "Extra ST-SW transmission can be viewed in the Available Transmission Sheet."},
+        {"msg": "williams-w3/sent_items/92.", "signal": "reminder", "quote": "Our old BPA contract # was 96104 our new BPA Contract # is 10728."},
+        {"msg": "williams-w3/sent_items/100.", "signal": "reminder", "quote": "Everything must be tagged both light load and heavy load."}
+      ]
+    },
+    {
+      "process": "Gas deal back-dating and manual imbalance entries outside POPS",
+      "description": "Logistics and settlements staff ask for deals to be back-dated or booked manually when POPS cannot take them. This stalls on closed periods and inactive contracts.",
+      "actors": ["sherlyn.schumack@enron.com", "michael.olsen@enron.com", "rita.wynne@enron.com", "hbcamp@aep.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/22.", "signal": "request", "quote": "Can you back date deals 83347 and 83905  to start 6/1/99 through  12/31/99 for the Black Marlin meter."},
+        {"msg": "farmer-d/logistics/21.", "signal": "stall", "quote": "we can't do it in POPS so we will have to make manual entries to clear the imbalance from the books"},
+        {"msg": "farmer-d/logistics/21.", "signal": "rework", "quote": "you will have to reactivate the transport contract so you can book it in POPS."}
+      ]
+    },
+    {
+      "process": "Pipeline nomination access and scheduler coordination",
+      "description": "Gas schedulers nominate through pipeline EBBs, and managers regularly poll the desk for which pipelines still need dial-up access, who covers the desk, and what GISB standards change. Information is gathered by email and relayed to the team manually.",
+      "actors": ["richard.pinion@enron.com", "tammy.jaquet@enron.com", "robert.superty@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/20.", "signal": "request", "quote": "Please ask your schedulers to e-mail me which pipelines still maintain the ability to do Nominations via a dial up connection to their EBB"},
+        {"msg": "farmer-d/logistics/24.", "signal": "handoff", "quote": "Subject: FW: BCP Seat Assignments"},
+        {"msg": "farmer-d/logistics/19.", "signal": "occurrence", "quote": "Finalized the Transactional Information (FT, IT, and Capacity Release)."}
+      ]
+    },
+    {
+      "process": "Expense report approvals in Concur",
+      "description": "Managers get system reminders for expense reports waiting more than four days and must approve them in Concur. Login problems push the approval to an assistant.",
+      "actors": ["bill.williams@enron.com", "jill.chatterton@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/91.", "signal": "stall", "quote": "Could you look into my concur expense login/password."},
+        {"msg": "williams-w3/sent_items/91.", "signal": "reminder", "quote": "The following reports have been waiting for your approval for more than 4 days.  Please review."}
+      ]
+    },
+    {
+      "process": "Purchase requisition handling and allocation number requests",
+      "description": "Mary Poorman supplies monthly allocation numbers on request and says she carries the purchase requisition process every week. It is a recurring manual task nobody else picks up.",
+      "actors": ["mary.poorman@enron.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/482.", "signal": "occurrence", "quote": "Number you wanted is 4,412 for the month, I'll send the backup separately."},
+        {"msg": "giron-d/inbox/482.", "signal": "stall", "quote": "the purchase requisition process eats half my week, every"}
+      ]
+    }
+  ]
+}

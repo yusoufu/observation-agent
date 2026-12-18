@@ -1,0 +1,365 @@
+{
+  "input_hash": "af6697478e3915e12f4b6826c1c70358",
+  "processes": [
+    {
+      "id": "P01",
+      "name": "Meter flow without a valid Sitara deal: extend, create or write off",
+      "description": "After measurement closes, volume management, settlements and logistics analysts find gas that flowed at a meter on days with no deal or an expired deal. They email Daren Farmer one meter at a time asking him to extend, roll or create a Sitara ticket, or to sign a write-off of the volume to unaccounted-for gas from HPL Strangers Gas. This happens every month for years.",
+      "stall_summary": "Every case waits on one approver's answer, so the same meters are re-asked weeks later and chased with reminders while allocation exceptions stay open.",
+      "observation_refs": ["shard-001#2", "shard-002#1", "shard-003#1", "shard-004#0", "shard-005#0", "shard-005#1", "shard-006#0", "shard-006#6", "shard-007#0", "shard-008#0", "shard-009#2", "shard-010#1", "shard-011#1", "shard-012#4", "shard-013#0", "shard-013#3", "shard-014#0", "shard-015#0", "shard-015#1", "shard-015#2", "shard-016#0", "shard-016#1", "shard-017#1", "shard-018#2", "shard-019#4"],
+      "minutes_per_occurrence": 30,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Each thread restates the meter, month, last deal number and volume, then follows up and confirms entry, which adds up to about half an hour across analyst and approver. A generated exception list with one-click extend/write-off approval would remove the restating and chasing, but the decision itself stays with the trader.",
+      "opportunity": {
+        "title": "Monthly no-deal flow exception queue with one-click approval",
+        "what_to_automate": "Generate the list of meters with flow and no active deal straight from the allocation/UA4 report, pre-filled with the last deal, term and volume. The deal owner picks extend, new deal or write-off in a single batch instead of answering one email per meter.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P02",
+      "name": "Sitara deal ticket corrections and rebooks requested by settlements",
+      "description": "Settlements, accounting, volume management and risk staff ask the deal owner (Daren Farmer on the Texas desk, Darron Giron on the West and origination desks) to change prices, rates, volumes, dates, counterparties or demand charges on Sitara tickets, split or merge deals, refresh transport usage tickets, or back-date deals so volumes pull into Unify and settle. The requests arrive one email at a time, often for months that have already closed.",
+      "stall_summary": "Requests sit unanswered with the single deal owner and need 'have you had a chance' chasers, and fixes after close often need a second correction.",
+      "observation_refs": ["shard-002#0", "shard-002#2", "shard-004#8", "shard-005#4", "shard-006#1", "shard-006#4", "shard-006#8", "shard-008#1", "shard-010#2", "shard-010#9", "shard-011#5", "shard-011#7", "shard-013#1", "shard-014#6", "shard-014#9", "shard-016#5", "shard-017#2", "shard-017#6", "shard-020#1", "shard-020#5", "shard-021#1", "shard-022#1", "shard-022#5", "shard-023#5", "shard-024#3", "shard-025#4", "shard-025#5", "shard-026#3", "shard-028#7", "shard-029#3", "shard-030#3", "shard-032#5"],
+      "minutes_per_occurrence": 25,
+      "automatable_share": 0.4,
+      "estimate_rationale": "Most threads are a request, a lookup of the deal, an edit and a 'done' reply, sometimes with a reminder in between: about 25 minutes. A structured change-request form with a tracked queue removes the misrouting and chasing, but checking the right price or volume still needs a person.",
+      "opportunity": {
+        "title": "Tracked deal-change request form routed to the deal owner",
+        "what_to_automate": "Replace free-text emails with a form that captures deal number, field, old and new value, production month and reason, routed automatically to the book's owner. Open requests age on a shared list so the requester stops chasing by email.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P03",
+      "name": "Daily and monthly customer and producer nomination intake",
+      "description": "Customers, producers and plants (Calpine, TXU, Reliant, KCS Josey Ranch, Enron Methanol, Forest Oil, Equistar and others) email daily or monthly nomination files and revisions. Logistics forwards them to Daren Farmer and the schedulers, who key them into Sitara, Unify and POPS, set up industrial base, swing and buyback tickets, and confirm volumes back.",
+      "stall_summary": "Revisions arrive several times within the same period as separate forwards, deal numbers are missing, and mismatches against Sitara are found only after entry.",
+      "observation_refs": ["shard-001#0", "shard-001#1", "shard-001#6", "shard-002#6", "shard-002#8", "shard-003#2", "shard-004#2", "shard-004#3", "shard-005#5", "shard-006#3", "shard-007#1", "shard-008#5", "shard-009#7", "shard-010#6", "shard-011#8", "shard-016#3", "shard-017#4", "shard-018#7", "shard-020#6", "shard-021#4", "shard-022#3", "shard-026#5", "shard-031#5"],
+      "minutes_per_occurrence": 20,
+      "automatable_share": 0.6,
+      "estimate_rationale": "Each nomination email is read, forwarded, keyed into Sitara or Unify and confirmed, about 20 minutes including revisions. The files follow a fixed layout per counterparty, so a shared nomination mailbox with parsed intake and a diff against existing deals could remove most of the keying.",
+      "opportunity": {
+        "title": "Central nomination mailbox with parsed intake and deal diff",
+        "what_to_automate": "Route all counterparty nominations to one scheduling mailbox and parse the standard files into a staging sheet that flags differences from the current Sitara deals. Schedulers review and approve the changes instead of re-keying every revision.",
+        "artifact_type": "sop"
+      }
+    },
+    {
+      "id": "P04",
+      "name": "Pipeline pathing and unclear scheduling ownership",
+      "description": "Schedulers path buybacks, storage withdrawals, swing contracts and historical-month deals in POPS/MOPS using one-off emailed procedures, and senior schedulers list pipelines with unpathed deals or no assigned owner. Managers poll the desk about pipeline coverage and nomination access.",
+      "stall_summary": "Unpathed deals stay open because nobody is assigned to the pipeline, and late or wrong pathing causes bridge-back errors that are chased for weeks.",
+      "observation_refs": ["shard-001#9", "shard-002#5", "shard-003#4", "shard-022#4", "shard-027#6", "shard-030#4"],
+      "minutes_per_occurrence": 30,
+      "automatable_share": 0.3,
+      "estimate_rationale": "Threads involve listing unpathed deals, working out an owner and repathing, about half an hour each. A published pipeline-owner matrix and pathing SOP would cut the back-and-forth, but the pathing itself is scheduler judgement.",
+      "opportunity": {
+        "title": "Pipeline ownership matrix and pathing procedure",
+        "what_to_automate": "Keep one maintained table of the pipeline-to-scheduler assignment and the pathing rules for buybacks, storage and swing deals. Generate a daily unpathed-deals list grouped by owner from POPS/MOPS.",
+        "artifact_type": "sop"
+      }
+    },
+    {
+      "id": "P05",
+      "name": "Meter allocation exceptions and accounting arrangements",
+      "description": "Volume management and allocators clear meters on UA4, feedback-monitor and revenue volume comparison error reports by zeroing, reallocating or overriding volumes, creating accounting arrangements, and coordinating multi-step meter replacements and allocation rule changes. They ask schedulers, measurement and Daren Farmer which contract or days apply.",
+      "stall_summary": "Items bounce between allocators, schedulers and measurement with no clear owner, so the same exceptions are re-researched and chased before each close.",
+      "observation_refs": ["shard-001#3", "shard-001#4", "shard-002#3", "shard-002#10", "shard-003#0", "shard-004#1", "shard-005#7", "shard-006#5", "shard-007#2", "shard-010#0", "shard-011#2", "shard-013#2", "shard-013#4", "shard-014#2", "shard-014#4", "shard-017#5", "shard-039#6"],
+      "minutes_per_occurrence": 40,
+      "automatable_share": 0.4,
+      "estimate_rationale": "Each exception means comparing POPS, Sitara and MOPS, emailing several people and redoing the allocation, roughly 40 minutes. An exception report that pre-matches deals, track IDs and paths would remove much of the lookup, but deciding which contract applies stays manual.",
+      "opportunity": {
+        "title": "Pre-matched allocation exception report with owner assignment",
+        "what_to_automate": "Join the UA4 and feedback error reports to Sitara deals, paths and track IDs so each exception arrives with its likely cause and an assigned owner. Standing accounting arrangements for recurring storage and withdrawal volumes replace the monthly workaround.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P06",
+      "name": "Pipeline imbalance and scheduled-versus-actual volume reconciliation",
+      "description": "Schedulers, gas accounting and pipeline marketers reconcile nominated, scheduled, flashed and actual volumes against pipeline and counterparty statements (PG&E/PGEV, Oasis, King Ranch, HL&P, El Paso, park-and-lend). They net contracts, track OBA imbalances and paybacks, and compile owed-gas lists.",
+      "stall_summary": "Discrepancies sit unresolved for weeks while people wait on pipeline statements or argue over who owns legacy imbalances, delaying payments and close.",
+      "observation_refs": ["shard-002#4", "shard-003#3", "shard-004#4", "shard-005#2", "shard-006#2", "shard-008#6", "shard-008#7", "shard-010#5", "shard-011#6", "shard-012#5", "shard-019#6", "shard-021#3", "shard-021#5", "shard-028#5", "shard-028#6", "shard-031#0", "shard-032#2", "shard-038#0", "shard-039#2"],
+      "minutes_per_occurrence": 60,
+      "automatable_share": 0.35,
+      "estimate_rationale": "These threads span several messages comparing statements, faxed support and system numbers, about an hour per instance. A side-by-side variance report automates the comparison, while netting and negotiation with counterparties stays human.",
+      "opportunity": {
+        "title": "Monthly imbalance variance report by pipeline and counterparty",
+        "what_to_automate": "Load pipeline statements alongside internal nominations and allocations and produce a variance report with aging and a named owner per item. Settled items drop off automatically, so the monthly review covers only open differences.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P07",
+      "name": "Gas logistics month-end close and bridge back",
+      "description": "Each month the close schedule with bridge-back, mass draft and accrual deadlines is circulated and revised by hand. Schedulers must clear Unify-to-Sitara bridge-back errors before cutoff and assess the impact of bulk Sitara deal changes on Unify paths.",
+      "stall_summary": "Bridge-back errors are chased to one person close to the cutoff, and revised schedules or bulk changes reach people late or not at all.",
+      "observation_refs": ["shard-001#5", "shard-027#7", "shard-033#0"],
+      "minutes_per_occurrence": 45,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Close coordination involves distributing the schedule, clearing error lists and confirming fixes, about 45 minutes per cycle. A standing calendar plus an automated bridge-back error list routed to owners would remove the redistribution and chasing.",
+      "opportunity": {
+        "title": "Month-end close calendar with routed bridge-back error list",
+        "what_to_automate": "Publish the close schedule once to a shared calendar or distribution list instead of forwarding it. Send each scheduler their bridge-back errors automatically each day of close week.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P08",
+      "name": "Meter shut-in, pipeline outage and weekend on-call notices",
+      "description": "Gas control, field staff and on-call schedulers email meter shut-ins, pigging, leaks, plant outages, force majeure and weekend pipeline cuts to scheduling, allocation and billing. Recipients must adjust nominations and allocations, and producers sometimes need letters.",
+      "stall_summary": "Dates change and notices are re-forwarded, and downstream allocators and billers learn about events late because there is no single log.",
+      "observation_refs": ["shard-002#7", "shard-003#5", "shard-008#4", "shard-009#4", "shard-010#7", "shard-014#5", "shard-016#2", "shard-019#5", "shard-020#8", "shard-021#8"],
+      "minutes_per_occurrence": 15,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Writing a notice, forwarding updates and checking the effect on noms costs about 15 minutes per thread. A structured event log with automatic distribution replaces re-forwarding, though the scheduling response still needs a person.",
+      "opportunity": {
+        "title": "Operational event log with standard notice template",
+        "what_to_automate": "Record every shut-in, outage and weekend cut in one log with meter, dates and expected volume effect, and notify scheduling, allocation and billing from it. Updates change the entry instead of starting new email chains.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P09",
+      "name": "Desk coverage and responsibility handoffs",
+      "description": "Before absences or role changes, schedulers and managers email who covers which pipelines, meters, counterparties and desks. After reassignments, requests keep arriving at the old owner and have to be redirected by hand.",
+      "stall_summary": "The coverage map is rewritten in every email, so requests go to the wrong person and wait until the original owner returns.",
+      "observation_refs": ["shard-001#8", "shard-003#8", "shard-006#11", "shard-007#7", "shard-012#2", "shard-027#4", "shard-029#9", "shard-035#7", "shard-038#7"],
+      "minutes_per_occurrence": 15,
+      "automatable_share": 0.6,
+      "estimate_rationale": "Each handoff email lists tasks by hand and later misrouted requests are forwarded on, about 15 minutes. A maintained coverage roster that people and shared mailboxes consult removes most of that.",
+      "opportunity": {
+        "title": "Living desk coverage roster",
+        "what_to_automate": "Keep one roster of owner and backup per pipeline, desk and book, with out-of-office dates. Coverage emails and request routing read from it, so a change is made once.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P10",
+      "name": "Monthly hours, activity driver, cost allocation and budget surveys",
+      "description": "Finance, planning and the Operations Pricing Model team send managers monthly hours and activity surveys, RC and labor-distribution reviews, volumetric variance explanations, unfinaled invoice lists, and annual budget and staffing questionnaires. Managers fill them in by hand and return them by a deadline.",
+      "stall_summary": "Responses come back late and individually, so coordinators send mass reminders and resends, and spreadsheets with protected cells or corrupted files need to be redone.",
+      "observation_refs": ["shard-002#9", "shard-003#7", "shard-004#7", "shard-005#9", "shard-006#10", "shard-007#4", "shard-007#5", "shard-008#3", "shard-009#8", "shard-010#8", "shard-011#3", "shard-011#9", "shard-018#9", "shard-025#9", "shard-026#7", "shard-028#3", "shard-028#4", "shard-029#4", "shard-030#6"],
+      "minutes_per_occurrence": 30,
+      "automatable_share": 0.6,
+      "estimate_rationale": "Sending, filling, chasing and consolidating a survey round costs about 30 minutes per thread across coordinator and managers. A prefilled web form with automatic reminders removes most of the chasing and consolidation.",
+      "opportunity": {
+        "title": "Prefilled monthly survey form with automatic reminders",
+        "what_to_automate": "Prefill each manager's survey with last month's answers and headcount, collect responses in one form, and send reminders only to non-responders. The coordinator gets a consolidated sheet instead of merging attachments.",
+        "artifact_type": "email"
+      }
+    },
+    {
+      "id": "P11",
+      "name": "HR admin: reviews, recruiting, time reports, expenses and meeting scheduling",
+      "description": "Managers and coordinators collect PRC reviewer lists and feedback, schedule interviews and training, chase time reports and onboarding items, approve Concur expense reports, administer cell phone plans, and arrange team and external meetings through reply-all threads.",
+      "stall_summary": "Items wait on individual replies, so coordinators re-send chasers and reschedule meetings when people don't respond.",
+      "observation_refs": ["shard-006#9", "shard-007#9", "shard-012#8", "shard-016#8", "shard-017#7", "shard-026#8", "shard-027#2", "shard-027#8", "shard-029#8", "shard-030#5", "shard-031#7", "shard-032#8", "shard-033#8", "shard-036#5", "shard-037#4", "shard-037#5", "shard-038#2", "shard-039#5"],
+      "minutes_per_occurrence": 15,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Most threads are a request, a few replies and a chaser, about 15 minutes in total. Scheduling polls, tracked checklists and automated reminders cover about half of it. People decisions stay manual.",
+      "opportunity": {
+        "title": "Tracked admin checklist with auto-reminders",
+        "what_to_automate": "Run review, time report and onboarding collections from a checklist that tracks who has responded and reminds only the rest. Use scheduling polls in place of reply-all threads for meetings.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P12",
+      "name": "System access, IDs and environment migration requests",
+      "description": "Staff and managers request Sitara, Enpower, TDS, CAISO ADS, trader IDs, book access, profiles and equipment through approval emails and help desks. During the NetCo/UBS transition they also collected access lists, migrated drives and certified data copies.",
+      "stall_summary": "Requests reach the wrong approver or need to be re-sent because records sit with different groups, and migrations slip, so notices go out repeatedly.",
+      "observation_refs": ["shard-011#10", "shard-013#6", "shard-019#8", "shard-022#9", "shard-024#8", "shard-025#7", "shard-026#6", "shard-029#7", "shard-031#9", "shard-032#7", "shard-035#3", "shard-036#4", "shard-037#2", "shard-037#3", "shard-038#6", "shard-038#9"],
+      "minutes_per_occurrence": 20,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Each access request involves retyping user lists, finding the approver and following up, about 20 minutes. A role-based request form with known approvers cuts that by about half, and approvals still need a person.",
+      "opportunity": {
+        "title": "Role-based access request form",
+        "what_to_automate": "Define standard access bundles per role and desk, with named approvers, so a new trader or move triggers a single request. The approver gets one link instead of forwarded emails.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P13",
+      "name": "Daily report forwarding and distribution list upkeep",
+      "description": "Staff forward the daily Credit Report, Energy Market Report, HL&P month-to-date flow, Enovate DPR, EES model sheets, Unify extracts and process notices to fixed lists by hand. They also correct misaddressed mail caused by name collisions or out-of-date lists.",
+      "stall_summary": "Forwards bunch up when the forwarder is out, and recipients miss sheets because the lists and addresses are wrong.",
+      "observation_refs": ["shard-001#7", "shard-003#6", "shard-007#8", "shard-009#9", "shard-010#4", "shard-015#4", "shard-015#6", "shard-017#8", "shard-018#0", "shard-019#0", "shard-020#0", "shard-021#0", "shard-022#8", "shard-023#7", "shard-023#9", "shard-027#3", "shard-036#6", "shard-037#7"],
+      "minutes_per_occurrence": 5,
+      "automatable_share": 0.9,
+      "estimate_rationale": "Each is a pure forward with no added content, a few minutes each but almost daily. Sending straight to a maintained distribution list or shared mailbox removes nearly all of it.",
+      "opportunity": {
+        "title": "Direct-to-list distribution for daily reports",
+        "what_to_automate": "Have the credit, market and model reports sent straight to a maintained group list or shared mailbox instead of being forwarded by one person. Keep the lists in one owned place so address fixes happen once.",
+        "artifact_type": "email"
+      }
+    },
+    {
+      "id": "P14",
+      "name": "Trading book, curve, mapping and reference data setup",
+      "description": "Desk controllers ask risk and systems staff to create books, regions, business units, curves, pipes and mappings in Tagg, Sitara, TDS and CPR, maintain book admin lists and deal-change approval rules. For NetCo they rebuilt books, curve lists, EOL product mappings, curve files and P&L workbooks.",
+      "stall_summary": "Requests go to several groups, get routed to the wrong team or wait on a prior setup, and come back asking for mapping details, so tight deadlines are missed.",
+      "observation_refs": ["shard-007#6", "shard-011#0", "shard-012#6", "shard-012#7", "shard-014#10", "shard-016#7", "shard-021#7", "shard-033#9", "shard-034#0", "shard-034#1", "shard-034#2", "shard-034#3", "shard-036#1", "shard-037#1"],
+      "minutes_per_occurrence": 30,
+      "automatable_share": 0.45,
+      "estimate_rationale": "Each setup involves a spreadsheet of names and mappings sent to several teams with follow-ups, about half an hour. One intake template that feeds all systems removes re-keying and misrouting, but the design choices stay with the desk.",
+      "opportunity": {
+        "title": "Single book and curve setup request template",
+        "what_to_automate": "Capture book name, region, traders, curves and mappings once in a standard template that goes to every system owner in a fixed order. Missing fields are caught before submission, not in follow-up emails.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P15",
+      "name": "Book flips and bankruptcy book deal moves",
+      "description": "Canadian settlements, credit and legal send lists of deals to flip into FT-US/CAND-ERMS, ENA/ECC, or (after the bankruptcy) the bankruptcy books. Desk controllers forward them to book admins or IT, who move the deals in Tagg and zero them in Sitara, and they produce counterparty value extracts for the estate.",
+      "stall_summary": "More deals keep appearing after each list, unwinds in Tagg but not Sitara cause rework, and urgent same-day deadlines need clarifying questions and reminders.",
+      "observation_refs": ["shard-012#3", "shard-014#7", "shard-015#3", "shard-017#3", "shard-018#1", "shard-019#1", "shard-020#2", "shard-033#1", "shard-034#4", "shard-035#0", "shard-035#1", "shard-035#2", "shard-036#0"],
+      "minutes_per_occurrence": 25,
+      "automatable_share": 0.55,
+      "estimate_rationale": "Each list is forwarded, clarified, moved and confirmed across two or three people, about 25 minutes. A rule-based query and a scripted move across both systems handle most of it, with review of exceptions left to a person.",
+      "opportunity": {
+        "title": "Rule-driven book move script with exception list",
+        "what_to_automate": "Select deals for a move by counterparty and entity rule, then move them in Tagg and Sitara together with one script. Only deals that fail the rule or have post-petition flow go to a person.",
+        "artifact_type": "sop"
+      }
+    },
+    {
+      "id": "P16",
+      "name": "Daily P&L, book officialization and month-end flash support",
+      "description": "Desk analysts and controllers run the nightly P&L, officialize post IDs and V@R, approve DPRs, reconcile origination recognition, explain curve shifts to risk, and supply flash, liquidation, PostId, MTM valuation and P&L correction support at month end.",
+      "stall_summary": "Misses in officialization and origination are caught only after the fact, and other groups chase for flash and liquidation support the controller has to delegate.",
+      "observation_refs": ["shard-004#5", "shard-008#2", "shard-009#6", "shard-010#3", "shard-012#1", "shard-013#5", "shard-013#8", "shard-014#8", "shard-016#6", "shard-018#5", "shard-018#6", "shard-018#8", "shard-019#2", "shard-019#3", "shard-020#7", "shard-021#6", "shard-034#5", "shard-037#0", "shard-037#8", "shard-037#9"],
+      "minutes_per_occurrence": 45,
+      "automatable_share": 0.35,
+      "estimate_rationale": "Threads cover reconciling dollar differences, chasing sign-offs and assembling support, about 45 minutes each. Automated officialization checks and standard support packs help, but explaining P&L and curve moves is analyst judgement.",
+      "opportunity": {
+        "title": "Nightly book close checklist with automated miss alerts",
+        "what_to_automate": "Check each night that every book is officialized and that origination matches the schedule, and alert the book admin before morning. Keep standard flash and liquidation support packs so requests are answered from a template.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P17",
+      "name": "Auditor information requests (Arthur Andersen)",
+      "description": "Arthur Andersen sends monthly requests for P&L top sheets, curve shift reports, deal tickets, confirmations and status matrices. The desk controller forwards each one to analysts and collects the documents by hand.",
+      "stall_summary": "Requests slip past their dates and auditors ask for status a second time.",
+      "observation_refs": ["shard-013#7", "shard-017#0", "shard-020#3"],
+      "minutes_per_occurrence": 60,
+      "automatable_share": 0.3,
+      "estimate_rationale": "Finding owners and gathering tickets, confirmations and top sheets takes about an hour per request. A tracked request log and standing document folders cut the chasing, while selecting and explaining items stays manual.",
+      "opportunity": {
+        "title": "Audit request tracker with standing evidence folders",
+        "what_to_automate": "Log each auditor request with an owner and due date, and keep monthly P&L top pages and curve reports in a standard folder. Many items can then be answered by sharing a link.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P18",
+      "name": "EOL to Sitara/Tagg bridge errors and deal linking",
+      "description": "Trade capture and risk watch the EOL bridge for errored or non-standard deals, enter them manually, and cross-link EOL, Sitara and Tagg numbers on every deal. Daily trade recaps feed ticket entry, and test deals are verified by traders.",
+      "stall_summary": "Bridge failures and missing links surface only when someone downstream can't find the deal, and fix confirmations wait on the support group.",
+      "observation_refs": ["shard-005#6", "shard-009#0", "shard-009#1", "shard-009#5", "shard-012#0", "shard-015#5", "shard-031#4", "shard-038#8"],
+      "minutes_per_occurrence": 25,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Each error or missing link means finding the deal across three systems, fixing it and confirming, about 25 minutes. An automatic link-completeness and bridge-error report removes the hunting, though manual entry of non-standard deals remains.",
+      "opportunity": {
+        "title": "Daily unlinked and errored deal report",
+        "what_to_automate": "Every morning, list deals that failed the EOL bridge or lack a matching Sitara or Tagg number, assigned to the entering analyst. Unlinked deals are fixed before settlement finds them.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P19",
+      "name": "Real-time power position notices and shift instructions",
+      "description": "The Portland real-time desk manager emails the shift each day with long and short positions by book and hub, lending deals, generation-cut and hourly checkout procedures, scheduling rules and relayed CAISO, BPA and counterparty notices.",
+      "stall_summary": "Instructions are piecemeal and repeated after mistakes, and the same rules and notices are re-sent because there is no standing reference.",
+      "observation_refs": ["shard-022#6", "shard-023#0", "shard-023#6", "shard-023#8", "shard-024#0", "shard-024#1", "shard-024#4", "shard-024#5", "shard-024#7", "shard-025#2", "shard-025#8", "shard-026#4", "shard-027#0", "shard-027#1", "shard-028#0", "shard-028#2", "shard-029#1", "shard-030#2", "shard-034#8", "shard-035#8", "shard-036#9"],
+      "minutes_per_occurrence": 15,
+      "automatable_share": 0.5,
+      "estimate_rationale": "Each notice takes about 15 minutes to write and act on, plus follow-up corrections. A structured position handoff sheet and a maintained procedures manual would remove much of the rewriting, while the trading calls stay with people.",
+      "opportunity": {
+        "title": "Real-time desk procedures manual and position handoff sheet",
+        "what_to_automate": "Collect the standing rules (deal entry, cuts, checkouts, tags, El Paso limits) in one versioned manual. Replace free-text position emails with a structured daily handoff sheet by book, hub, hours and price.",
+        "artifact_type": "sop"
+      }
+    },
+    {
+      "id": "P20",
+      "name": "Real-time Enpower/CAPS deal entry and schedule reconciliation",
+      "description": "Real-time traders build deals in Enpower and schedules in CAPS, create DA/HA finals, check out schedules nightly with counterparties, and reconcile EPE schedule sheets, SAR and position managers. Duplicates, wrong books and missing schedules are fixed by email.",
+      "stall_summary": "Entry mistakes and scrape or SQL failures are found after the fact, and schedules are repeatedly left off the EPE sheet, so reconciliations are redone by hand.",
+      "observation_refs": ["shard-022#7", "shard-023#2", "shard-023#3", "shard-024#2", "shard-025#1", "shard-026#0", "shard-028#9", "shard-030#0", "shard-031#1", "shard-031#2", "shard-031#8", "shard-032#3", "shard-032#4", "shard-033#5", "shard-033#6", "shard-035#6", "shard-036#2", "shard-036#3", "shard-037#6"],
+      "minutes_per_occurrence": 30,
+      "automatable_share": 0.4,
+      "estimate_rationale": "Each correction or reconciliation compares Enpower, CAPS and sheets and emails fixes, about 30 minutes. An automated Enpower-to-CAPS tie-out would catch most mismatches, but fixing them needs trader knowledge.",
+      "opportunity": {
+        "title": "Automated Enpower vs CAPS nightly tie-out",
+        "what_to_automate": "Compare Enpower deals, CAPS schedules and the EPE sheet each night and list mismatches by book and hour for the shift. A consolidated position view replaces running the stand-alone reports by hand.",
+        "artifact_type": "checklist"
+      }
+    },
+    {
+      "id": "P21",
+      "name": "Real-time settlement: congestion revenue, PMAs and ISO/counterparty disputes",
+      "description": "The real-time desk reports congestion relief revenue and ancillary dispatch to settlements, reviews prior month adjustments and annuity true-ups, reconciles ISO awards and transmission charges, and resolves counterparty disputes by pulling call tapes.",
+      "stall_summary": "PMA items and disputes stay open for weeks because the information sent to real time doesn't match Enpower and settlements gets partial figures.",
+      "observation_refs": ["shard-023#1", "shard-024#6", "shard-025#0", "shard-025#3", "shard-026#1", "shard-026#2", "shard-027#5", "shard-028#1", "shard-029#0", "shard-029#2", "shard-030#1", "shard-033#7"],
+      "minutes_per_occurrence": 45,
+      "automatable_share": 0.3,
+      "estimate_rationale": "Tracing a PMA charge or dispute through Enpower, the inc sheet and tapes takes about 45 minutes per thread. A standard congestion revenue report helps, but dispute resolution is negotiation and judgement.",
+      "opportunity": {
+        "title": "Standard congestion and ancillary revenue report to settlements",
+        "what_to_automate": "Generate the next-morning congestion and ancillary revenue figures from CAPS and the service sheet in a fixed format for settlements. Keep a dispute log with tape references so PMA reviews start from known items.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P22",
+      "name": "Transwestern capacity contracts, amendments and postings",
+      "description": "Transwestern marketing approves shipper capacity and contract change requests and forwards them to contract administration, tracks credit approvals and the contract status list, posts available capacity and rate matrices, and debates manual invoice adjustments and expansion cost estimates.",
+      "stall_summary": "Each approval is a manual forward with retyped details, contracts wait on CAFs or counterparty requests, and capacity postings go up late.",
+      "observation_refs": ["shard-029#5", "shard-031#6", "shard-032#0", "shard-032#1", "shard-033#2", "shard-033#4", "shard-034#7", "shard-035#4", "shard-038#3", "shard-038#4", "shard-038#5", "shard-039#0", "shard-039#1", "shard-039#4"],
+      "minutes_per_occurrence": 20,
+      "automatable_share": 0.45,
+      "estimate_rationale": "Each request is read, approved, retyped to contract admin and confirmed, about 20 minutes. An intake form feeding contract admin directly, plus templated posting reminders, removes the retyping, and commercial approval stays manual.",
+      "opportunity": {
+        "title": "Capacity request intake routed to contract administration",
+        "what_to_automate": "Capture shipper capacity and amendment requests in a form that, once approved, creates the contract admin task with all details. Send bid-deadline reminders to shippers from a template list instead of one by one.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P23",
+      "name": "Weekly California capacity and price report",
+      "description": "Every Thursday or Friday Michelle Lokay compiles Transwestern and El Paso deliveries to California, San Juan lateral throughput and Gas Daily prices into the same report and emails it to the commercial group.",
+      "stall_summary": "Figures are retyped every week, so wrong dates need correction resends and capacity system delays hold up the report.",
+      "observation_refs": ["shard-033#3", "shard-034#6", "shard-035#5", "shard-036#7", "shard-038#1", "shard-039#3"],
+      "minutes_per_occurrence": 45,
+      "automatable_share": 0.75,
+      "estimate_rationale": "Pulling deliveries and prices and writing the same narrative takes about 45 minutes a week. The inputs are system data and published prices, so a generated report leaves only a short commentary.",
+      "opportunity": {
+        "title": "Auto-generated weekly California capacity report",
+        "what_to_automate": "Pull weekly delivery volumes, utilization and Gas Daily prices into a fixed report layout automatically. The marketer adds a line of commentary and sends it.",
+        "artifact_type": "template"
+      }
+    },
+    {
+      "id": "P24",
+      "name": "Counterparty invoice, price and payment disputes",
+      "description": "Settlements, billing and credit staff take counterparty invoice disputes, unpaid volumes, price mismatches with Sitara, unconfirmed trades and unexplained payments to Daren Farmer, traders or account directors to confirm the deal, then reissue invoices or chase payment.",
+      "stall_summary": "Answers depend on one person who may be out, so questions bounce between groups while invoices stay unpaid on the AR aging and counterparties call repeatedly.",
+      "observation_refs": ["shard-004#6", "shard-005#3", "shard-007#3", "shard-009#3", "shard-011#4", "shard-014#1", "shard-015#8", "shard-016#4", "shard-018#3", "shard-018#4", "shard-019#9", "shard-020#4", "shard-021#2", "shard-022#0", "shard-022#2", "shard-023#4", "shard-025#6", "shard-029#6", "shard-032#6", "shard-036#8"],
+      "minutes_per_occurrence": 40,
+      "automatable_share": 0.25,
+      "estimate_rationale": "Disputes run several messages across settlements, logistics and traders, about 40 minutes each. A dispute log that attaches the deal and confirmation saves the lookups, but working out the right price and negotiating with the counterparty can't be automated.",
+      "opportunity": {
+        "title": "Invoice dispute log with deal and confirmation attached",
+        "what_to_automate": "Open each dispute in a log that automatically attaches the Sitara deal, confirmation and allocation, and assigns it to the deal's trader with an aging clock. Settlements checks status there instead of chasing by email.",
+        "artifact_type": "checklist"
+      }
+    }
+  ]
+}

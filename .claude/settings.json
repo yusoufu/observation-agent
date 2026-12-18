@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m obs:*)",
+      "Read(./**)",
+      "Edit(./work/**)",
+      "Write(./work/**)",
+      "Task",
+      "Glob",
+      "Grep"
+    ],
+    "deny": [
+      "Edit(./corpus/**)",
+      "Write(./corpus/**)",
+      "Edit(./obs/**)",
+      "Write(./obs/**)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 -m obs hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}

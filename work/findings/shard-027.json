@@ -1,0 +1,107 @@
+{
+  "shard": "shard-027",
+  "shard_hash": "fe42d389a37140a3",
+  "messages_read": 82,
+  "observations": [
+    {
+      "process": "Real-time desk procedure reminders to trading group (deal entry, tags, bids, schedules)",
+      "description": "Bill Williams emails the Portland real-time group standing rules for filling the inc sheet, entering Enpower/CAPS, tiering ISO adjustment bids and logging schedule changes. Each is a one-way broadcast that repeats procedure the group is expected to follow, and the repeats suggest slippage that creates settlement disputes.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "bert.meyers@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/244.", "signal": "reminder", "quote": "Please remember to put the Tag # in the inc sheet."},
+        {"msg": "williams-w3/sent_items/239.", "signal": "occurrence", "quote": "It details how we will be entering our Enpower and CAPS 99% of the time."},
+        {"msg": "williams-w3/sent_items/235.", "signal": "reminder", "quote": "When tiering adjustment bids, the CAISO system will not read more than 10 bids."},
+        {"msg": "williams-w3/sent_items/237.", "signal": "reminder", "quote": "Schedule changes need to be communicated for obvious reasons."},
+        {"msg": "williams-w3/sent_items/203.", "signal": "occurrence", "quote": "do not put losses into the purchase from BPA Transmission in Enpower"},
+        {"msg": "williams-w3/sent_items/240.", "signal": "handoff", "quote": "Please give this information to the group including Enpower information...etc."}
+      ]
+    },
+    {
+      "process": "Forwarding counterparty and ISO notices (SCID changes, logins) to the shift group",
+      "description": "Bill Williams relays external notices such as scheduling coordinator ID changes and site logins to the real-time group by hand. The Allegheny SCID notice was sent on 10/1 and sent again on 11/21, which shows the manual relay repeated.",
+      "actors": ["bill.williams@enron.com", "shift.dl-portland@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/205.", "signal": "handoff", "quote": "*****New ID is APX5******"},
+        {"msg": "williams-w3/sent_items/76.", "signal": "reminder", "quote": "Allegheny's SC is now APX 5. Contact numbers are below."},
+        {"msg": "williams-w3/sent_items/206.", "signal": "occurrence", "quote": "New login for www.friedwire.com is:"}
+      ]
+    },
+    {
+      "process": "Cell phone plan billing and usage cap administration",
+      "description": "Bill Williams asks Jill Chatterton to cap per-employee cell costs, bill overages and report usage and spend from AT&T bills. The work goes through several back-and-forth corrections on the cap ($50 vs $55) and on which breakdowns are needed.",
+      "actors": ["bill.williams@enron.com", "jill.chatterton@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/249.", "signal": "request", "quote": "I would like to cap per employee costs at $50 per month on the group calling plan."},
+        {"msg": "williams-w3/sent_items/247.", "signal": "rework", "quote": "Please send an email to the group explaining to them that they will be billed if they go over $55 a month."},
+        {"msg": "williams-w3/sent_items/246.", "signal": "request", "quote": "Could you send an email to each group member giving them their average usage"},
+        {"msg": "williams-w3/sent_items/245.", "signal": "handoff", "quote": "Please check with Ryan and he will let you know what he needs."},
+        {"msg": "williams-w3/sent_items/248.", "signal": "request", "quote": "Could you also cancel my monthly PalmNet service."},
+        {"msg": "farmer-d/logistics/57.", "signal": "occurrence", "quote": "The following expense report is ready for approval:"}
+      ]
+    },
+    {
+      "process": "Misdirected email triage (name collision and mailing-list removal)",
+      "description": "Bill Williams (Portland real time) repeatedly receives mail meant for Bill Williams in Technical Assets, or security-badge approvals he has no role in. He has to forward and correct, or ask to be removed from lists, each time, and the sender has to resend.",
+      "actors": ["bill.williams@enron.com", "michael.pearson@enron.com", "catherine.clark@enron.com", "cindy.adams@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/213.", "signal": "rework", "quote": "I think you intended to send this to Bill Williams in Technical Assets."},
+        {"msg": "williams-w3/sent_items/189.", "signal": "rework", "quote": "I believe this was meant for Bill Williams in Technical Assets."},
+        {"msg": "williams-w3/sent_items/188.", "signal": "rework", "quote": "Sorry about that."},
+        {"msg": "williams-w3/sent_items/243.", "signal": "rework", "quote": "Please remove my name from whatever list you might have."},
+        {"msg": "williams-w3/sent_items/241.", "signal": "rework", "quote": "Please...remove me from your list."}
+      ]
+    },
+    {
+      "process": "Weekend and cross-desk real-time coverage handoffs",
+      "description": "The Portland real-time desk gets coverage requests and short-position notes from other desks (Enron Canada, Sean Crandall, NW Preschedule). Bill passes the instructions to the group and Kate Symes. Late notice and missing digital certificates force workarounds like faxing submissions.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "diane.cutsforth@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/233.", "signal": "handoff", "quote": "All submissions will have to be faxed to the Power Pool as we do not have a working digital certificate."},
+        {"msg": "williams-w3/sent_items/225.", "signal": "handoff", "quote": "Here is some more inforation regarding taking care of Canada this weekend."},
+        {"msg": "williams-w3/sent_items/240.", "signal": "handoff", "quote": "You should recieve an email from Sean Crandall detailing a short position for tomorrow"},
+        {"msg": "williams-w3/sent_items/198.", "signal": "stall", "quote": "What? Is receiving an email at 1:30 too late?"},
+        {"msg": "williams-w3/sent_items/211.", "signal": "occurrence", "quote": "We would have the following hourly physical products out until 6 PM CST"}
+      ]
+    },
+    {
+      "process": "Settlement, congestion revenue and ISO dispute follow-up",
+      "description": "Real-time staff chase missing or wrong numbers with the ISO and settlements: wheels missing from the inc sheet, a dispatch price still wrong in the master file, and post-launch counterparty disputes needing approval. Each depends on someone reconciling CAPS, the inc sheet and ISO data by hand.",
+      "actors": ["bill.williams@enron.com", "darren.cavanaugh@enron.com", "kate.symes@enron.com", "keoni.almeida@caiso.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/194.", "signal": "request", "quote": "We had two wheels that were not in the inc sheet but were awarded by the CAISO and are in finals in CAPS."},
+        {"msg": "williams-w3/sent_items/234.", "signal": "stall", "quote": "It still is in the master file at 87.92."},
+        {"msg": "williams-w3/sent_items/226.", "signal": "stall", "quote": "So does no response mean I have approval?"},
+        {"msg": "williams-w3/sent_items/196.", "signal": "occurrence", "quote": "I left a message with Rich Brueger @ MPC regarding power we resupplied at Montana System on 8/1, HE 13."}
+      ]
+    },
+    {
+      "process": "Gas logistics path and contract issue resolution with customers",
+      "description": "Gas schedulers raise open path or contract issues for specific months (e.g. TXU May 01) and traders reply with what actually happened. The question goes through email each time, and it can turn out the premise was wrong.",
+      "actors": ["antoinette.beale@enron.com", "michael.olsen@enron.com", "megan.parker@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/53.", "signal": "request", "quote": "A path is needed on Delivery 17054701 for 19087mmbtus with the Receipt point 175054701."},
+        {"msg": "farmer-d/logistics/52.", "signal": "rework", "quote": "This deal was not transported on contract 1856"}
+      ]
+    },
+    {
+      "process": "Month-end close schedule distribution",
+      "description": "Richard Pinion circulates the month-end close schedule to the logistics group and asks that it be forwarded to anyone left off. The schedule is revised after discussion and redistributed by hand.",
+      "actors": ["richard.pinion@enron.com", "victor.lamadrid@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/55.", "signal": "rework", "quote": "After discussions with Bryce, Rita and myself, attached is the revised schedule."},
+        {"msg": "farmer-d/logistics/55.", "signal": "handoff", "quote": "Please forward to those I have left off the mail list."}
+      ]
+    },
+    {
+      "process": "Staffing, training enrollment and recruiting coordination",
+      "description": "Bill Williams routes HR job postings, training class seats and candidate resumes through email to his team and HR. Scheduling attendees (Energy Math) and matching people to openings are done manually.",
+      "actors": ["bill.williams@enron.com", "bert.meyers@enron.com", "julie.kearney@enron.com", "amy.fitzpatrick@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/222.", "signal": "request", "quote": "Please schedule 4 or 5 of them to go if possible."},
+        {"msg": "williams-w3/sent_items/219.", "signal": "handoff", "quote": "We currently have an opening for a Analyst or Associate in Middle Markets reporting to John Malowney."},
+        {"msg": "williams-w3/sent_items/204.", "signal": "handoff", "quote": "Paul could likely do this, it does require a ton of hard work and is a difficult job."},
+        {"msg": "williams-w3/sent_items/190.", "signal": "handoff", "quote": "I will be putting them in front of Julie Kearney in our HR department and will be getting the process started."}
+      ]
+    }
+  ]
+}

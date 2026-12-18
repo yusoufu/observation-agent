@@ -1,0 +1,117 @@
+{
+  "shard": "shard-037",
+  "shard_hash": "be91027a27f7af22",
+  "messages_read": 69,
+  "observations": [
+    {
+      "process": "Month-end close P&L correction and deal rebooking (NSS/PGL/EMW)",
+      "description": "Gas accounting and trading staff trace and fix January close P&L problems by killing, rebooking and restating deals in the book and Sitara, then confirm the result against the contract. Findings come by email in several rounds between Darron Giron, Richard Tomaski, Robin Rodrigue and Phyllis Kennedy, and restated P&L files go out afterward.",
+      "actors": ["c..giron@enron.com", "richard.tomaski@enron.com", "robin.rodrigue@enron.com", "r..kennedy@enron.com", "mark.mixon@enron.com", "lynn.pikofsky@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/31.", "signal": "handoff", "quote": "The sitara deals to book the 12 Bcf were 1194383, 1194384, 1194385, and 1194386."},
+        {"msg": "giron-d/inbox/28.", "signal": "rework", "quote": "We believe that the problem may be in the way we booked annuities to zero Nov & Dec activity for NSS year 3."},
+        {"msg": "giron-d/inbox/28.", "signal": "request", "quote": "Do you know of any reason that we couldn't restate Jan today?"},
+        {"msg": "giron-d/inbox/27.", "signal": "occurrence", "quote": "This all ties to the contract."},
+        {"msg": "giron-d/inbox/25.", "signal": "rework", "quote": "when we killed all forward PGL deals in TAGG for the inventory transfer, we killed Jan activity even though most of this gas flowed."},
+        {"msg": "giron-d/inbox/21.", "signal": "rework", "quote": "We have restated our p&l for 1/31/02."}
+      ]
+    },
+    {
+      "process": "Curve file maintenance and publishing for the new trading environment",
+      "description": "Regional curve owners must edit, republish and move curve files whenever the trading environment changes, following step lists from IT and Kam Keiser. Instructions keep changing (publish button, new directory, trader changes), so the same files get touched more than once and the team is asked to confirm each change.",
+      "actors": ["russ.severson@enron.com", "kam.keiser@enron.com", "c..giron@enron.com", "m..love@enron.com", "d..winfree@enron.com", "scott.palmer@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/32.", "signal": "request", "quote": "The curve files for Netco will need to be modified before they are used in the new environment."},
+        {"msg": "giron-d/inbox/23.", "signal": "request", "quote": "we need to have our curve files ready to load on Wednesday to give a prior day curve for portcalc."},
+        {"msg": "giron-d/inbox/23.", "signal": "request", "quote": "can you guys check with your traders and see if they need any changes made to the files, and let them change any links?"},
+        {"msg": "giron-d/inbox/12.", "signal": "reminder", "quote": "Can you move your files to this drive today?"},
+        {"msg": "giron-d/inbox/11.", "signal": "rework", "quote": "Make sure on the TDS Curve Manager not to hit the    button on the publish sheet."}
+      ]
+    },
+    {
+      "process": "System access and environment migration notices (TDS, Sitara reports, drives)",
+      "description": "IT and desk leads send out access grants, new URLs and migration steps that each user must apply by hand, with deadlines and follow-up. Delays and postponements force repeated notices, and users report breakage afterward.",
+      "actors": ["russ.severson@enron.com", "d..winfree@enron.com", "infrastructure.ubsw@enron.com", "geir.solberg@enron.com", "bill.williams@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/29.", "signal": "stall", "quote": "Looks like they did not migrate the accounts over the weekend."},
+        {"msg": "giron-d/inbox/17.", "signal": "stall", "quote": "Due to a variety of circumstances we did not migrate employees to the UBSWE environment tonight"},
+        {"msg": "giron-d/inbox/10.", "signal": "request", "quote": "I am attaching the application that you can use to grant access to the books in your regions."},
+        {"msg": "giron-d/inbox/9.", "signal": "handoff", "quote": "Russ -- Can you please let all the NETCO users know the new URL."},
+        {"msg": "williams-w3/inbox/24.", "signal": "stall", "quote": "I was also unable to get into CAPS (Trading cluster is not reconfigured)."},
+        {"msg": "giron-d/inbox/7.", "signal": "reminder", "quote": "You have to copy all documents yourself."}
+      ]
+    },
+    {
+      "process": "Data copy and compliance certification before transfer",
+      "description": "Each transferring employee must copy compliant H, O and M drive data to the new environment and return a signed certification. The request was issued, then re-sent as a cheat sheet with a 48-hour warning because it was not clear.",
+      "actors": ["julie.clyatt@enron.com", "announcements.ubsw@enron.com", "infrastructure.ubsw@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/140.", "signal": "request", "quote": "complete the attached Certification and return it, with attachments, to Linda Guinn at EB 3829a no later than February 11, 2002."},
+        {"msg": "giron-d/inbox/7.", "signal": "reminder", "quote": "It appears that the following email may not have been clear."},
+        {"msg": "giron-d/inbox/14.", "signal": "reminder", "quote": "No data or emails are to be deleted from the system"}
+      ]
+    },
+    {
+      "process": "Chasing staff for readiness responses (stack setup, drug test, HR forms)",
+      "description": "Coordinators email lists of people to confirm setup details or complete onboarding items and then re-send chasers to those who have not answered. Each person replies individually.",
+      "actors": ["daniel.diamond@enron.com", "bill.williams@enron.com", "amy.fitzpatrick@enron.com", "julie.kearney@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/56.", "signal": "reminder", "quote": "If you're receiving this email its because we're still waiting on a response from you.  Please reply to this message ASAP."},
+        {"msg": "williams-w3/sent_items/3.", "signal": "occurrence", "quote": "Through Terminal Server (1)."},
+        {"msg": "williams-w3/inbox/42.", "signal": "reminder", "quote": "Some information is missing on your UBS application.  Please swing by to complete."},
+        {"msg": "williams-w3/inbox/30.", "signal": "reminder", "quote": "Our records indicate that you have not taken your pre-employment drug test for UBS."},
+        {"msg": "williams-w3/inbox/29.", "signal": "reminder", "quote": "Our records indicate that you have not taken your pre-employment drug test for UBS."}
+      ]
+    },
+    {
+      "process": "Expense report approval in Concur/XMS",
+      "description": "Approvers get automated Concur notices to approve employee expense reports, and ahead of the transaction closing they were told to approve quickly. This is a recurring approval task that waits on one person's click.",
+      "actors": ["enron_update@concureworkplace.com", "bill.williams@enron.com", "georgeanne.hodges@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/55.", "signal": "request", "quote": "The following expense report is ready for approval:"},
+        {"msg": "williams-w3/inbox/28.", "signal": "request", "quote": "The following expense report is ready for approval:"},
+        {"msg": "giron-d/inbox/15.", "signal": "reminder", "quote": "Note to approvers - please approve these expense reports quickly."}
+      ]
+    },
+    {
+      "process": "Daily power schedule reconciliation (EPE schedule sheet checkout)",
+      "description": "The real-time desk builds a daily EPE schedule sheet and checks it with counterparties and dispatchers. Schedules are repeatedly left off the sheet, for example when counterparties do not list the right PSE, so the checkout is done by phone.",
+      "actors": ["albert.meyers@enron.com", "bill.williams@enron.com", "geir.solberg@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/52.", "signal": "rework", "quote": "For yet another day we seem to be having problems including all the schedules in our EPE schedule sheet."},
+        {"msg": "williams-w3/inbox/52.", "signal": "handoff", "quote": "I then called LADWP and WESCO to checkout with them."},
+        {"msg": "williams-w3/inbox/24.", "signal": "stall", "quote": "Due to the migration I am unable to send the EPE model to Kathy"}
+      ]
+    },
+    {
+      "process": "Daily energy market report forwarding",
+      "description": "Jill Chatterton forwards the daily Energy Market Report to the same trader list each business day, and a gas daily price file is sent by hand when it becomes available. The forward is a manual distribution.",
+      "actors": ["jill.chatterton@enron.com", "theresa.villeggiante@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/57.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 01/31/02"},
+        {"msg": "williams-w3/inbox/49.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 02/01/02"},
+        {"msg": "williams-w3/inbox/35.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 02/04/02"},
+        {"msg": "williams-w3/inbox/23.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 02/05/02"},
+        {"msg": "williams-w3/inbox/50.", "signal": "stall", "quote": "They do not have Gas daily loaded yet, I will check back periodically"}
+      ]
+    },
+    {
+      "process": "Counterparty exposure reconciliation between Risk and Credit",
+      "description": "Trading and risk groups reconcile counterparty exposure and need Risk and Credit Aggregation to pull identical Post IDs and a matched counterparty list. The scoping decision on affiliates is still open.",
+      "actors": ["elena.chilkina@enron.com", "c..giron@enron.com", "louis.dicarlo@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/35.", "signal": "request", "quote": "we will need Risk and Credit Aggregation to pull the same Post IDs in order to have counterparties $ exposure to reconcile"}
+      ]
+    },
+    {
+      "process": "Ad hoc valuation and deal summary file requests",
+      "description": "Colleagues ask Darron Giron for deal summary files and quantities, and he answers by sending prior files with tab explanations. Follow-up questions about quantities and the structure arrive after each send.",
+      "actors": ["c..giron@enron.com", "laura.luce@enron.com", "john.valdes@enron.com", "michelle.lokay@enron.com", "paul.cherry@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/19.", "signal": "request", "quote": "Do you have quantities at price or is it all calculations?"},
+        {"msg": "giron-d/inbox/26.", "signal": "handoff", "quote": "Here are the UBS Profit Centers for your regions."},
+        {"msg": "lokay-m/sent_items/80.", "signal": "handoff", "quote": "I am not sure how this info gets to you; but, attached is the sales confirm I executed this morning."}
+      ]
+    }
+  ]
+}

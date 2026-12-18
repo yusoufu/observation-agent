@@ -1,0 +1,146 @@
+{
+  "shard": "shard-002",
+  "shard_hash": "2aa6119d4625219c",
+  "messages_read": 89,
+  "observations": [
+    {
+      "process": "Sitara deal ticket creation for new wells and spot gas",
+      "description": "Producer Services (Vance Taylor) emails logistics when a well comes on line or gas flows, asking for a Sitara spot or baseload ticket with counterparty, meter, volume and price. Logistics (Tom Acton, Carlos Rodriguez) builds the ticket and replies with the number; prices get corrected after the fact.",
+      "actors": ["vance.taylor@enron.com", "tom.acton@enron.com", "carlos.rodriguez@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/686.", "signal": "request", "quote": "Please put in a ticket in sitara to reflect the aforementioned information."},
+        {"msg": "farmer-d/logistics/706.", "signal": "request", "quote": "Please create a spot ticket for gas that commence flowing on 1/14/00 at 8:30"},
+        {"msg": "farmer-d/logistics/707.", "signal": "rework", "quote": "Oooops!  How about 100% IF/HSC LESS $0.10"},
+        {"msg": "farmer-d/logistics/712.", "signal": "handoff", "quote": "Please generate spot tickets in sitara based upon the follow:"},
+        {"msg": "farmer-d/logistics/765.", "signal": "request", "quote": "Please create a one month"},
+        {"msg": "farmer-d/logistics/777.", "signal": "occurrence", "quote": "The new Sitara ticket # is 165331"}
+      ]
+    },
+    {
+      "process": "Missing contract and expired deal fixes at meters (K placement, UA4 clearing)",
+      "description": "Schedulers and settlement staff (Jackie Young, Aimee Lannou, Howard Camp) find meters with flow but no valid contract or an expired Sitara deal, and ask Daren Farmer to roll, extend or create a deal. Deadlines come from UA4 and bridgeback clearing, and answers often need a second person (Producer Services) so items drag on.",
+      "actors": ["jackie.young@enron.com", "aimee.lannou@enron.com", "daren.farmer@enron.com", "howard.camp@enron.com", "fred.boas@enron.com", "susan.trevino@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/669.", "signal": "request", "quote": "Our deadline is Tuesday, Jan. 18.  Please advise which contract this volume"},
+        {"msg": "farmer-d/logistics/693.", "signal": "request", "quote": "Daren, can you help me with placing K's @ the below listed meters?"},
+        {"msg": "farmer-d/logistics/695.", "signal": "reminder", "quote": "Just a reminder for you"},
+        {"msg": "farmer-d/logistics/739.", "signal": "stall", "quote": "What is the status on this meter?"},
+        {"msg": "farmer-d/logistics/749.", "signal": "request", "quote": "Is there a way for you to"},
+        {"msg": "farmer-d/logistics/755.", "signal": "request", "quote": "Can you please extend the deal thru 2-1-00 to cover this small volume?"},
+        {"msg": "farmer-d/logistics/679.", "signal": "request", "quote": "Daren.  I need a deal ticket for this."}
+      ]
+    },
+    {
+      "process": "Sitara ticket volume and date corrections for meter activity",
+      "description": "Gas accountants report that flow started early, moved meters or is receiving under nomination, and ask Daren to zero out or edit Sitara tickets. Jackie Young has to send follow-up reminders when only part of a list is done.",
+      "actors": ["jackie.young@enron.com", "daren.farmer@enron.com", "tom.acton@enron.com", "lee.papayoti@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/726.", "signal": "request", "quote": "Can you please notify me as to whether the deal ticket will reflect this"},
+        {"msg": "farmer-d/logistics/741.", "signal": "request", "quote": "Can you please \"0\" all activity on Sitara Deal Tickets"},
+        {"msg": "farmer-d/logistics/748.", "signal": "reminder", "quote": "If you had fogotten, this can serve as reminder."},
+        {"msg": "farmer-d/logistics/743.", "signal": "request", "quote": "Can you please seek Daren's advise on nom adjust at the aforementioned meter"},
+        {"msg": "farmer-d/logistics/746.", "signal": "handoff", "quote": "Jackie I  talked with Daren and we would like to wait for now"},
+        {"msg": "farmer-d/logistics/762.", "signal": "rework", "quote": "Please change the ticket ..."}
+      ]
+    },
+    {
+      "process": "Monthly accounting arrangement and recurring storage deal setup",
+      "description": "Volume management creates an accounting arrangement every month for storage and withdrawal volumes that have no deal. Settlement asks Daren to set up a standing deal so the monthly workaround stops, and allocation waits on it.",
+      "actors": ["aimee.lannou@enron.com", "daren.farmer@enron.com", "fred.boas@enron.com", "lisa.kinsey@enron.com", "david.baumbach@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/750.", "signal": "request", "quote": "An accounting arrangement is"},
+        {"msg": "farmer-d/logistics/751.", "signal": "request", "quote": "volume management wants a deal set up so they won't have to set up an accounting arrangement"},
+        {"msg": "farmer-d/logistics/749.", "signal": "handoff", "quote": "To fix this I will set up an accounting arrangement but what I need from you"},
+        {"msg": "farmer-d/logistics/742.", "signal": "occurrence", "quote": "Attached is the worksheet showing your withdrawals for the month of January"},
+        {"msg": "farmer-d/logistics/735.", "signal": "occurrence", "quote": "I updated the storage ticket for Feb and created an injection ticket, Sitara"}
+      ]
+    },
+    {
+      "process": "Month-end shortfall and imbalance questions on utility and pipeline meters",
+      "description": "Allocators (Kimberly Vaughn, Anita Luong, Thu Nguyen) find daily shortages or volume mismatches versus the counterparty and ask Daren or contracts staff how to bill or which numbers are good. Monthly HL&P volume files are also circulated.",
+      "actors": ["kimberly.vaughn@enron.com", "anita.luong@enron.com", "janet.wallis@enron.com", "thu.nguyen@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/682.", "signal": "request", "quote": "How do you want to handle this??"},
+        {"msg": "farmer-d/logistics/683.", "signal": "handoff", "quote": "It is the pipelines decision on how to allocate between the shippers"},
+        {"msg": "farmer-d/logistics/680.", "signal": "request", "quote": "Please let me know which"},
+        {"msg": "farmer-d/logistics/684.", "signal": "request", "quote": "This does show up on my meter"},
+        {"msg": "farmer-d/logistics/740.", "signal": "occurrence", "quote": "Attached are the January numbers."},
+        {"msg": "farmer-d/logistics/760.", "signal": "occurrence", "quote": "Attached are the month to date flow volumes."},
+        {"msg": "farmer-d/logistics/687.", "signal": "stall", "quote": "There should not be a"}
+      ]
+    },
+    {
+      "process": "Unassigned pipeline pathing and nomination follow-up",
+      "description": "Senior schedulers list pipelines with unpathed deals or no owner for the month and ask who is assigned. The manager answers with a reprimand rather than assignments, so the same items stay unresolved.",
+      "actors": ["mandy.mackinnon@enron.com", "pat.clynes@enron.com", "daren.farmer@enron.com", "carlos.rodriguez@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/673.", "signal": "stall", "quote": "Here is a followup to the memo sent on 12/31/99."},
+        {"msg": "farmer-d/logistics/673.", "signal": "request", "quote": "Who is this assigned to?"},
+        {"msg": "farmer-d/logistics/675.", "signal": "stall", "quote": "Please take the initiative to get these things done."}
+      ]
+    },
+    {
+      "process": "Industrial account scheduling changes and risk assignment follow-through",
+      "description": "Industrial customer scheduling (Mobil, Equistar, Valero, Lyondell, Beaumont Methanol) is passed to Robert Lloyd, and customer-driven volume or price changes arrive by email. Lee Papayoti or Ken Seaman change the Sitara ticket and then ask someone else to handle risk assignment, with corrections and disagreements about paths and contracts.",
+      "actors": ["lee.papayoti@enron.com", "robert.lloyd@enron.com", "kenneth.seaman@enron.com", "daren.farmer@enron.com", "pat.clynes@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/665.", "signal": "handoff", "quote": "As of January 2000, I have taken over scheduling all \"Industrial Accounts\""},
+        {"msg": "farmer-d/logistics/717.", "signal": "occurrence", "quote": "FYI - I've entered estimated vols into Sitara based on the following info"},
+        {"msg": "farmer-d/logistics/718.", "signal": "handoff", "quote": "maybe something needs to bve done to the risk assignment"},
+        {"msg": "farmer-d/logistics/723.", "signal": "handoff", "quote": "but one of you gentlemen needs to take care of risk assignment impact"},
+        {"msg": "farmer-d/logistics/731.", "signal": "rework", "quote": "FYI...ONLY !   This activity has been rescheduled and reallocated."},
+        {"msg": "farmer-d/logistics/733.", "signal": "rework", "quote": "I changed a path you created for meter #: 1040 for 90,000/d to"},
+        {"msg": "farmer-d/logistics/734.", "signal": "occurrence", "quote": "Sitara 147092 is tiered pricing."},
+        {"msg": "farmer-d/logistics/736.", "signal": "rework", "quote": "the term deal agreed to by Lyondell {via nomination} is"}
+      ]
+    },
+    {
+      "process": "Customer outage and force majeure notices passed downstream to allocation and billing",
+      "description": "Gas control and schedulers email meter shut-ins, plant turnarounds and force majeure situations so allocators and billers treat volumes correctly. The need to keep this communication flowing is restated months later, and billing staff chase for the force majeure letters.",
+      "actors": ["kenneth.seaman@enron.com", "gary.hanks@enron.com", "robert.lloyd@enron.com", "pat.clynes@enron.com", "kristen.hanson@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/702.", "signal": "request", "quote": "Please let us"},
+        {"msg": "farmer-d/logistics/671.", "signal": "occurrence", "quote": "was shut in due to a leak on a 6\" lateral off of"},
+        {"msg": "farmer-d/logistics/761.", "signal": "occurrence", "quote": "The following meters were shut-in for approximately 12 Hours beginning"},
+        {"msg": "farmer-d/logistics/681.", "signal": "request", "quote": "If you have them, would you have someone fax a copy of those letters to met"},
+        {"msg": "farmer-d/logistics/1376.", "signal": "stall", "quote": "Does it make a difference  if the information is communicated via a copy of"},
+        {"msg": "farmer-d/logistics/1378.", "signal": "handoff", "quote": "all and any industrial information to Daren, Gary Hanks, volume management,"}
+      ]
+    },
+    {
+      "process": "Monthly and daily nomination files from counterparties and producers",
+      "description": "Customers and producers send nomination spreadsheets or estimates, daily from TXU and Reliant and monthly for methanol and Josey Ranch. Logistics staff forward them and check the Sitara deals against them, and mismatches are caught by Daren.",
+      "actors": ["timpowell@txu.com", "ami.chokshi@enron.com", "michael.mitcham@enron.com", "daren.farmer@enron.com", "lee.papayoti@enron.com", "susan.trevino@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/685.", "signal": "occurrence", "quote": "Subject: HPL Nomination for January 15 thru 17, 2000"},
+        {"msg": "farmer-d/logistics/688.", "signal": "occurrence", "quote": "Subject: HPL Nomination for January 18, 2000"},
+        {"msg": "farmer-d/logistics/716.", "signal": "occurrence", "quote": "Subject: HPL Nomination for January 26, 2000"},
+        {"msg": "farmer-d/logistics/728.", "signal": "handoff", "quote": "Subject: COPANNO CHANGES"},
+        {"msg": "farmer-d/logistics/767.", "signal": "handoff", "quote": "Subject: 9TH NOMS"},
+        {"msg": "farmer-d/logistics/719.", "signal": "occurrence", "quote": "Enron Methanol nominates the following requirements for the Methanol Plant"},
+        {"msg": "farmer-d/logistics/721.", "signal": "rework", "quote": "As Sitara currently stands, 500 of the 10,000 for EGP Fuels will be at Gas"},
+        {"msg": "farmer-d/logistics/724.", "signal": "occurrence", "quote": "This is the estimated Josey Ranch nomination for the month of"}
+      ]
+    },
+    {
+      "process": "Monthly cost center plan and allocation submissions",
+      "description": "Brenda Herod collects cost-center allocation percentages from her managers each month and sends the Texas Operations allocation to finance. The spreadsheet has protected cells so she asks others to fix it and send back a clean copy.",
+      "actors": ["brenda.herod@enron.com", "brian.heinrich@enron.com", "daren.farmer@enron.com", "lisa.csikos@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/690.", "signal": "rework", "quote": "I would appreciate you correcting these things for me, and forwarding the"},
+        {"msg": "farmer-d/logistics/698.", "signal": "rework", "quote": "I've given up on the spreadsheet - I couldn't insert the column."},
+        {"msg": "farmer-d/logistics/700.", "signal": "request", "quote": "I would like you allocations back to me no later than Thursday, 1/20 @"},
+        {"msg": "farmer-d/logistics/710.", "signal": "occurrence", "quote": "Attached is the allocation for 1/00 for Texas Operations."}
+      ]
+    },
+    {
+      "process": "Mid-Texas meter and deal restructuring",
+      "description": "When Mid-Texas interconnect meters change, deal creators build new Sitara deals and gas control removes redundant SCADA from HPL meters. Each step relies on others checking for doubled volumes.",
+      "actors": ["o'neal.winfree@enron.com", "george.grant@enron.com", "gary.hanks@enron.com", "thu.nguyen@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/766.", "signal": "request", "quote": "Please take a look at the deals and let me know if I have doubled volumes, or"},
+        {"msg": "farmer-d/logistics/768.", "signal": "request", "quote": "Could you please remove  SCADA/MIPS from the following HPL meters."}
+      ]
+    }
+  ]
+}

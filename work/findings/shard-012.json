@@ -1,0 +1,120 @@
+{
+  "shard": "shard-012",
+  "shard_hash": "39c91709f90efb62",
+  "messages_read": 98,
+  "observations": [
+    {
+      "process": "Linking deal numbers across Tagg, Sitara, SCI and EOL",
+      "description": "Deal entry staff must cross-reference EOL, Sitara and Tagg numbers on every deal; the West desk controller checks and chases the deal-entry analyst when links are missing. Gaps surface only when someone downstream (park and loan question, Unify, OA analysis) asks for the other system's number.",
+      "actors": ["darron.giron@enron.com", "kevin.radous@enron.com", "dawn.kenne@enron.com", "doug.nelson@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/591.", "signal": "reminder", "quote": "Please remember to link up all deals."},
+        {"msg": "giron-d/sent/549.", "signal": "rework", "quote": "Please update the deal with the EOL and Sitara number."},
+        {"msg": "giron-d/sent/592.", "signal": "occurrence", "quote": "It should reference the EOL number."},
+        {"msg": "giron-d/sent/571.", "signal": "handoff", "quote": "The Sitara numbers for both of these deals are in the comments section of"},
+        {"msg": "giron-d/sent/561.", "signal": "request", "quote": "I think Sitara deal 286147 is not pulling the correct price in Unify."}
+      ]
+    },
+    {
+      "process": "Nightly officializing of books and post IDs",
+      "description": "Each desk's book admins must officialize post IDs every night; the risk group flags misses and controllers forward the warnings to their admins. Misses are only caught if the post ID has a net position, so a macro and query were circulated to check manually.",
+      "actors": ["darron.giron@enron.com", "michael.moscoso@enron.com", "jeffrey.gossett@enron.com", "kam.keiser@enron.com", "dutch.quigley@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/595.", "signal": "stall", "quote": "FYI - Darron Giron didn't officialize the West-NW-GDL book on Friday."},
+        {"msg": "giron-d/sent/595.", "signal": "rework", "quote": "that the postid in question did not have a net position."},
+        {"msg": "giron-d/sent/590.", "signal": "handoff", "quote": "We are currently looking into a query which will allow us to see all of our"},
+        {"msg": "giron-d/sent/586.", "signal": "reminder", "quote": "Please make sure we stay off the \"list\"."},
+        {"msg": "giron-d/sent/582.", "signal": "handoff", "quote": "Use it to make sure all your postid's that need to be, are"},
+        {"msg": "giron-d/sent/580.", "signal": "rework", "quote": "This is a modification of the old file."}
+      ]
+    },
+    {
+      "process": "Rerouting desk requests after role changes",
+      "description": "After Giron became West controller, requests from accounting, P&L and deal-entry contacts kept arriving at old addresses and had to be redirected. Giron forwards each one to the right book admin and tells the sender who to use next time.",
+      "actors": ["darron.giron@enron.com", "jeffrey.gossett@enron.com", "charles.jacobs@enron.com", "sharon.smith@enron.com", "stacey.vallejo@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/605.", "signal": "handoff", "quote": "I am now working on the West desk.  In the future you can send these"},
+        {"msg": "giron-d/sent/605.", "signal": "request", "quote": "Can you input that on that deal #157584 and let me know"},
+        {"msg": "giron-d/sent/583.", "signal": "stall", "quote": "Subject: Re: August P&L (2nd request)"},
+        {"msg": "giron-d/sent/583.", "signal": "handoff", "quote": "Darron has taken my position as west controller.  Please send him all future"},
+        {"msg": "giron-d/sent/574.", "signal": "occurrence", "quote": "I have the support you requested."},
+        {"msg": "giron-d/sent/550.", "signal": "handoff", "quote": "Darron is controller for the west region,  and he should be able to take care"},
+        {"msg": "giron-d/sent/556.", "signal": "handoff", "quote": "You can start asking me about the West desk."}
+      ]
+    },
+    {
+      "process": "Flipping deals between books for ECC and Canada invoicing",
+      "description": "Canadian settlements periodically ask desk controllers to move specific deals into the FT-US/CAND-ERMS book before month-end or before invoicing. The controller forwards the deal list to a book admin who makes the changes, and the request recurs each month. Index deals were also asked to move books by hand.",
+      "actors": ["stacey.vallejo@enron.com", "darron.giron@enron.com", "jason.wolfe@enron.com", "chris.walker@enron.com", "jeremy.wong@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/551.", "signal": "request", "quote": "moved to the FT-US/CAND-ERMS book before the end of"},
+        {"msg": "giron-d/sent/360.", "signal": "reminder", "quote": "please flip them to the FT-US/CAND-ERMS book right away."},
+        {"msg": "giron-d/sent/407.", "signal": "request", "quote": "but there are several deals"},
+        {"msg": "giron-d/sent/575.", "signal": "request", "quote": "Currently, all of our index deals are in the FT-WEST book."}
+      ]
+    },
+    {
+      "process": "Meter flow without a nomination or valid deal",
+      "description": "Logistics and volume management find flow at meters with expired or missing deals and ask the deal owner (Daren Farmer, Danny Conner) to extend, recreate or renegotiate them. The same meters are re-asked weeks later because nobody has closed the loop.",
+      "actors": ["aimee.lannou@enron.com", "daren.farmer@enron.com", "mark.mccoy@enron.com", "pat.clynes@enron.com", "julie.meyers@enron.com", "rebecca.griffin@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1448.", "signal": "request", "quote": "There is flow at meter 74 on 9/14 (499 dth)."},
+        {"msg": "farmer-d/logistics/1450.", "signal": "request", "quote": "Please verify if Duke deal #387571 should be on HPL meter #1040."},
+        {"msg": "farmer-d/logistics/1456.", "signal": "request", "quote": "Should this deal be extended?"},
+        {"msg": "farmer-d/logistics/1457.", "signal": "handoff", "quote": "no, it was a GTC Firm.  You will need to create a new deal."},
+        {"msg": "farmer-d/logistics/1458.", "signal": "stall", "quote": "It looks like deal 133196 (purchase from Duke) at meter 5892 South Katy Gas"},
+        {"msg": "farmer-d/logistics/1474.", "signal": "request", "quote": "There is flow at meters 6387 & 5192 for Oct. without a nom."},
+        {"msg": "farmer-d/logistics/1485.", "signal": "reminder", "quote": "Daren - What is the status of meter 6387?"},
+        {"msg": "farmer-d/logistics/1506.", "signal": "reminder", "quote": "Just to let you know, ther is flow for November at meter 5192."},
+        {"msg": "farmer-d/logistics/1468.", "signal": "request", "quote": "The volumes that we determined to be written off at this meter need to go"}
+      ]
+    },
+    {
+      "process": "Imbalance, allocation and manual payment follow-up",
+      "description": "Logistics circulates warnings about bad POPS estimates, pipeline imbalance paybacks and changed plant nominations so schedulers can recheck numbers. Manual checks cut for mis-entered deals are not communicated back to logistics, prompting a proposal to track them.",
+      "actors": ["pat.clynes@enron.com", "mary.poorman@enron.com", "elsa.villarreal@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1476.", "signal": "reminder", "quote": "Please watch imbalances very closely."},
+        {"msg": "farmer-d/logistics/1470.", "signal": "occurrence", "quote": "El Paso is planning on giving the 238,000mmbtus back to HPL at Moss Bluff."},
+        {"msg": "farmer-d/logistics/1472.", "signal": "request", "quote": "that Logistics be included in the communication of when checks are manually"},
+        {"msg": "farmer-d/logistics/1467.", "signal": "rework", "quote": "There has been a change for the Katy Plant."}
+      ]
+    },
+    {
+      "process": "Tagg and Sitara reference data setup (curves, pipes, mappings)",
+      "description": "Controllers ask the systems group to add curves, pipes, zones and mappings to Tagg and Sitara, and the support team asks back for mapping details. Each request waits on a person and often needs a follow-up.",
+      "actors": ["darron.giron@enron.com", "jeremy.wong@enron.com", "regina.perkins@enron.com", "patrick.ryder@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/573.", "signal": "request", "quote": "Please add them to Tagg."},
+        {"msg": "giron-d/sent/569.", "signal": "occurrence", "quote": "I have added two curves in Publ Names:  WY/WELLHEAD and WY/MKTZONE."},
+        {"msg": "giron-d/sent/553.", "signal": "request", "quote": "I need to know how you would like this mapped."},
+        {"msg": "giron-d/sent/568.", "signal": "reminder", "quote": "I need to have access to calc all books on a minibook level."}
+      ]
+    },
+    {
+      "process": "Deal-change and top-level approval controls",
+      "description": "Management issues rules that every deal change needs a before and after minibook and every top-level needs Lavorato's approval, and the controller relays them to book admins. TDS access approval was also handed to the desks to cover by naming primary contacts.",
+      "actors": ["jeffrey.gossett@enron.com", "darron.giron@enron.com", "william.kasemervisz@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/567.", "signal": "handoff", "quote": "We have some new procedures for changing deals that affect other books."},
+        {"msg": "giron-d/sent/568.", "signal": "occurrence", "quote": "Effective immediately,  if anyone changes any deal for any reason,  they need"},
+        {"msg": "giron-d/sent/565.", "signal": "handoff", "quote": "If you are asked to top level any dollar amount for any reason by anyone,"},
+        {"msg": "giron-d/sent/578.", "signal": "request", "quote": "Put me down as primary with no secondary contact."}
+      ]
+    },
+    {
+      "process": "Scheduling recurring group lunches by email",
+      "description": "Social lunches with outside contacts are arranged by long reply-all threads on day, time and place. The organiser has to chase non-responders and re-propose dates.",
+      "actors": ["darron.giron@enron.com", "sschroed@us.ca-indosuez.com", "greg_carrow@valic.com", "randy.g.kruger.jr@us.andersen.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/600.", "signal": "reminder", "quote": "Are we still on?  Where do you want to go?"},
+        {"msg": "giron-d/inbox/244.", "signal": "request", "quote": "How does Thursday the 18th sound to everybody?"},
+        {"msg": "giron-d/inbox/149.", "signal": "reminder", "quote": "OK you slackers (excluding Shaw), I'll give you another chance to respond."},
+        {"msg": "giron-d/inbox/148.", "signal": "occurrence", "quote": "Next week is better. I suggest Wednesday, Thursday or Friday."},
+        {"msg": "giron-d/inbox/130.", "signal": "rework", "quote": "It doesn't look like there is a good day for everybody next week."},
+        {"msg": "giron-d/inbox/87.", "signal": "occurrence", "quote": "It seems everyone agreed to Ninfa's.  Let's meet at 11:45"},
+        {"msg": "giron-d/sent/66.", "signal": "stall", "quote": "The NYMEX was closed on Friday so I was off."}
+      ]
+    }
+  ]
+}

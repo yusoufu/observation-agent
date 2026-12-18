@@ -1,0 +1,122 @@
+{
+  "shard": "shard-036",
+  "shard_hash": "91750bf77a89e436",
+  "messages_read": 73,
+  "observations": [
+    {
+      "process": "Moving deals and books to bankruptcy books (book moves and termination lists)",
+      "description": "Gas desk staff (Love, Giron, Cecilia Cheung, others) receive lists of physical and financial deals or counterparties and have scripts run to move them to bankruptcy or new books. Each list triggers clarifying questions, a rerun of the same script with different book ids, and a handoff of ownership as NetCo staff lose Enron system access.",
+      "actors": ["m..love@enron.com", "c..giron@enron.com", "cecilia.cheung@enron.com", "cyndie.balfour-flanagan@enron.com", "greg.couch@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/46.", "signal": "request", "quote": "Attached are some additional phy gas deals that need to be moved over to the bankruptcy books."},
+        {"msg": "giron-d/inbox/42.", "signal": "rework", "quote": "can you tell me why EH6453.2 is not on the list?"},
+        {"msg": "giron-d/inbox/44.", "signal": "request", "quote": "should be the exact same script as yesterday, just substitute FT_TERMIN-GD for the two books you were looking for yesterday."},
+        {"msg": "giron-d/inbox/44.", "signal": "occurrence", "quote": "Deal moves has been completed and retranslated."},
+        {"msg": "giron-d/inbox/39.", "signal": "request", "quote": "The list has 140 counterparties on it.  Please let me know if you are not going to be able to move these today by 3:30."},
+        {"msg": "giron-d/inbox/37.", "signal": "handoff", "quote": "Greg Couch is going to be leading the estate risk effort and Pat Ryder a"},
+        {"msg": "giron-d/inbox/53.", "signal": "occurrence", "quote": "Subject: FW: Master Termination Log"},
+        {"msg": "giron-d/inbox/43.", "signal": "handoff", "quote": "Please fill out the book and trader name."}
+      ]
+    },
+    {
+      "process": "Fixing P&L and hedgestrip spreadsheets after book and template renames",
+      "description": "Desk analysts maintain P&L workbooks, macros and hedgestrips that link to book names. After the NetCo restructuring each person had to find and fix broken sheet names, old book links and tabs, passing the findings around by reply-all.",
+      "actors": ["d..winfree@enron.com", "kam.keiser@enron.com", "m..love@enron.com", "scott.palmer@enron.com", "c..giron@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/50.", "signal": "request", "quote": "you may need to edit your Copy Physical Macro in your P&L's that are saved in the Netco/Regions folder"},
+        {"msg": "giron-d/inbox/49.", "signal": "rework", "quote": "all physical weapon-X tabs are linking to an old east book."},
+        {"msg": "giron-d/inbox/48.", "signal": "request", "quote": "Looks like we also need to modify the OA tabs - John has anyone in OA come up with a new template?"},
+        {"msg": "giron-d/inbox/47.", "signal": "rework", "quote": "You may need to hit the \"Refresh Booklist\" button on the QueryPage tab"},
+        {"msg": "giron-d/inbox/36.", "signal": "occurrence", "quote": "There is a P&L Summary for east desk in the Netco directory"}
+      ]
+    },
+    {
+      "process": "El Paso Electric (EPE) preschedule and schedule accuracy checks",
+      "description": "Real-time and preschedule staff in Portland track EPE schedules in Excel and correct tag, lending and SPS values. Errors are found after the fact by the real-time operators, and management is weighing who should own preschedules, with record-keeping reminders to the group.",
+      "actors": ["albert.meyers@enron.com", "bill.williams@enron.com", "cara.semperger@enron.com", "diane.cutsforth@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/79.", "signal": "rework", "quote": "Lending is wrong in the EPE schedules (it is 75mw from PSCO instead of 50mw)."},
+        {"msg": "williams-w3/inbox/79.", "signal": "rework", "quote": "SPS is wrong for HE 08 (it is 130mw instead of 100mw)."},
+        {"msg": "williams-w3/inbox/76.", "signal": "handoff", "quote": "Bill and I are considering having Real time do the EPE preschedules since they are the ones that live and die by them anyway."},
+        {"msg": "williams-w3/sent_items/8.", "signal": "reminder", "quote": "Please put all information from the previous day (ie printed dispatch, EPE preschedulng sheet) into the appropriate folder"}
+      ]
+    },
+    {
+      "process": "Real-time desk tool and access support (El Paso scrape, CAPS, ADS)",
+      "description": "The real-time group depends on internal data scrapes and applications that break or move. A support person (John Oh) posts new URLs and fixes, and users repeatedly report the same errors such as profile errors from an unmapped H drive.",
+      "actors": ["john.oh@enron.com", "john.anderson@enron.com", "albert.meyers@enron.com", "bill.williams@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/81.", "signal": "occurrence", "quote": "The new URL for the El Paso data scrape is:"},
+        {"msg": "williams-w3/inbox/80.", "signal": "occurrence", "quote": "the El Paso scrape may change in the future because of the transition of servers from Estate over to Netco."},
+        {"msg": "williams-w3/inbox/60.", "signal": "rework", "quote": "I had a problem with CAPS again (profile error)."},
+        {"msg": "williams-w3/inbox/60.", "signal": "occurrence", "quote": "This occurs when your H drive is not mapped."},
+        {"msg": "williams-w3/inbox/78.", "signal": "request", "quote": "I kept getting a server error.  You will probably want to let one of the IT guys know of this problem"}
+      ]
+    },
+    {
+      "process": "System access, ID and migration housekeeping during NetCo transition",
+      "description": "IT and desk managers run repeated polls and approvals about who needs which systems, IDs and data as staff move to UBS. People answer one-by-one, approve access requests, and reset credentials.",
+      "actors": ["d..winfree@enron.com", "daniel.diamond@enron.com", "c..giron@enron.com", "steve.wang@enron.com", "sap_security@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/45.", "signal": "request", "quote": "Does anyone have the need to retain a estate id for support estate application during the last week?"},
+        {"msg": "giron-d/inbox/38.", "signal": "request", "quote": "You have received this email because you are listed as a data approver."},
+        {"msg": "williams-w3/inbox/71.", "signal": "request", "quote": "Please reply to this message with either a corresponding \"1\" or a \"2\" in the subject field."},
+        {"msg": "williams-w3/inbox/70.", "signal": "occurrence", "quote": "**IMPORTANT** Stack Manager Users"},
+        {"msg": "giron-d/inbox/41.", "signal": "occurrence", "quote": "The following guidelines should be followed in determining the kind of application data and databases that should be migrated to UBS."},
+        {"msg": "williams-w3/inbox/61.", "signal": "occurrence", "quote": "Thank you for using our automated self service password reset option."}
+      ]
+    },
+    {
+      "process": "Expense report approvals in Concur",
+      "description": "A manager receives automated Concur notices for each team member's expense report and must approve each one by link. They arrive one per person.",
+      "actors": ["enron_update@concureworkplace.com", "bill.williams@enron.com", "jill.chatterton@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/66.", "signal": "request", "quote": "The following expense report is ready for approval:"},
+        {"msg": "williams-w3/inbox/63.", "signal": "request", "quote": "To approve this expense report, click on the following link for Concur Expense."}
+      ]
+    },
+    {
+      "process": "Daily report and distribution list forwarding (energy market report, gas and power dailies)",
+      "description": "Daily market reports and PDFs are forwarded to a fixed list of traders each day. When the audience changes, someone has to ask the sender to add a list or send names, and forwards are done by hand.",
+      "actors": ["jill.chatterton@enron.com", "theresa.villeggiante@enron.com", "bill.williams@enron.com", "michael.mier@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/86.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 1/28/02"},
+        {"msg": "williams-w3/inbox/75.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 01/29/02"},
+        {"msg": "williams-w3/inbox/62.", "signal": "occurrence", "quote": "Subject: FW: Energy Market Report - 01/30/02"},
+        {"msg": "williams-w3/sent_items/7.", "signal": "request", "quote": "Could you add DL-Portland Shift to this distribution."},
+        {"msg": "williams-w3/inbox/67.", "signal": "stall", "quote": "is it possible for you to give me a list of names as I am not sure who does what just yet."},
+        {"msg": "williams-w3/sent_items/6.", "signal": "handoff", "quote": "-----Original Message-----"}
+      ]
+    },
+    {
+      "process": "Transwestern weekly capacity and imbalance reporting",
+      "description": "Transwestern staff compile and send a weekly California capacity report and historical measured versus scheduled volumes for OBA imbalances, and submit time reports on request. Capacity analysis system delays are a recurring complaint.",
+      "actors": ["michelle.lokay@enron.com", "audrey.robertson@enron.com", "mansoor.abdmoulaie@enron.com", "michael.clark@elpaso.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/79.", "signal": "occurrence", "quote": "Transwestern's average deliveries to California were 1058 MMBtu/d (97%), with San Juan lateral throughput at 864 MMBtu/d."},
+        {"msg": "lokay-m/sent_items/76.", "signal": "occurrence", "quote": "Here are the historical measured versus scheduled volumes for the Mojave OBA imbalances."},
+        {"msg": "lokay-m/sent_items/75.", "signal": "reminder", "quote": "Subject: RE: Time Reports Due Today!!!"},
+        {"msg": "lokay-m/sent_items/21.", "signal": "stall", "quote": "getting the solutions to the production side has been somewhat slow."}
+      ]
+    },
+    {
+      "process": "Unexplained payment or check inquiry with counterparty",
+      "description": "A counterparty received a check it cannot explain, and the desk contact passes the details (amount, check number, date) to a colleague to resolve. It is a payment question handed between people.",
+      "actors": ["bill.williams@enron.com", "chris.stokley@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/12.", "signal": "handoff", "quote": "MPC does not know why they received this payment."}
+      ]
+    },
+    {
+      "process": "ISO market notices and settlement updates (CAISO)",
+      "description": "CAISO sends repeated notices on settlement figures, operating procedures, line de-rates and market design to participants. Staff must read them and forward to operating departments.",
+      "actors": ["crcommunications@caiso.com", "marketopshourahead@caiso.com", "dfuller@caiso.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/83.", "signal": "occurrence", "quote": "The attached document contains the CERS July Settlement figures:"},
+        {"msg": "williams-w3/inbox/82.", "signal": "occurrence", "quote": "Please assure that this Notification is forwarded to your respective"},
+        {"msg": "williams-w3/inbox/77.", "signal": "occurrence", "quote": "the Mirage branch group TTC in both"},
+        {"msg": "williams-w3/inbox/68.", "signal": "occurrence", "quote": "Effective January 1, 2002, the cost components are:"}
+      ]
+    }
+  ]
+}

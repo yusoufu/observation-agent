@@ -1,0 +1,114 @@
+{
+  "shard": "shard-013",
+  "shard_hash": "818809260de905bf",
+  "messages_read": 88,
+  "observations": [
+    {
+      "process": "Allocation exceptions: flow without a deal, ask trader to extend deal",
+      "description": "Schedulers and logistics analysts find gas that flowed at a meter on days with no deal or nomination and ask Daren Farmer to extend or create a deal so volumes can be allocated. Each case arrives as an individual email per meter and waits on Farmer or a deal-ticket owner; month-end pressure to clear errors makes it urgent.",
+      "actors": ["susan.hadix@enron.com", "mary.poorman@enron.com", "aimee.lannou@enron.com", "daren.farmer@enron.com", "julie.meyers@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1478.", "signal": "request", "quote": "Can you extend the deal throughout the month so that the volumes will have a"},
+        {"msg": "farmer-d/logistics/1479.", "signal": "request", "quote": "Can you extend the deal, or should I allocated off to strangers?"},
+        {"msg": "farmer-d/logistics/1480.", "signal": "request", "quote": "Gas flowed for the first four days without a deal.  Please input a"},
+        {"msg": "farmer-d/logistics/1482.", "signal": "handoff", "quote": "Can you extend the contrtact on deal 138605 thru 10/2/00 ?"},
+        {"msg": "farmer-d/logistics/1502.", "signal": "request", "quote": "I think that the deal needs to be extended"},
+        {"msg": "farmer-d/logistics/1508.", "signal": "request", "quote": "Meter 1601    last deal 412219 for 10/00 flowed 11/9"},
+        {"msg": "farmer-d/logistics/1512.", "signal": "request", "quote": "Will you let me know if you set a deal up for this?"},
+        {"msg": "farmer-d/logistics/1504.", "signal": "occurrence", "quote": "I now have this on the strangers contract till we get a new transport"}
+      ]
+    },
+    {
+      "process": "Deal ticket and counterparty corrections between logistics and trading",
+      "description": "Logistics staff ask the desk or deal entry people to fix wrong counterparties, prices, or duplicate deals so errors can clear. Fixes bounce between several people and sometimes need a trader to answer on pricing or deal numbers.",
+      "actors": ["mary.poorman@enron.com", "danny.conner@enron.com", "daren.farmer@enron.com", "sabrae.zajac@enron.com", "charlene.richmond@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1497.", "signal": "request", "quote": "I need some assistance getting these deals corrected in the system for the"},
+        {"msg": "farmer-d/logistics/1890.", "signal": "rework", "quote": "I have been instructed to zero out the deal for 397957 and use"},
+        {"msg": "farmer-d/logistics/1507.", "signal": "request", "quote": "There are \nno prices for these days but volume was scheduled for these days."},
+        {"msg": "farmer-d/logistics/1519.", "signal": "rework", "quote": "I rolled the last \nprice on the deal to cover those days."},
+        {"msg": "farmer-d/logistics/1488.", "signal": "stall", "quote": "Help .   Steve Mauch at Hesco is wanting an answer ASAP"},
+        {"msg": "farmer-d/logistics/1514.", "signal": "request", "quote": "I need HPL Sales and Purchases, back dated to 8/99 between HPL and TECO to"},
+        {"msg": "farmer-d/logistics/1516.", "signal": "stall", "quote": "I can continue to chase this deal down if you need."}
+      ]
+    },
+    {
+      "process": "Out-of-period volume and meter data verification with measurement group",
+      "description": "Analysts ask measurement or accounting contacts to confirm historical meter volumes before a deal is extended. Answers are often that the meter or period cannot be processed, so the request is redirected to another group.",
+      "actors": ["mary.poorman@enron.com", "peggy.cameron@enron.com", "jackie.young@enron.com", "victor.lamadrid@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1483.", "signal": "request", "quote": "could you check the volumes for gas days 28 - 31 for October, 1999."},
+        {"msg": "farmer-d/logistics/1487.", "signal": "rework", "quote": "980070 DOES NOT EXISTS IN MIPS."},
+        {"msg": "farmer-d/logistics/1486.", "signal": "request", "quote": "Can the deal be extended \nfor 6/4 (548 dec.) and 6/9 (40 dec.)"},
+        {"msg": "farmer-d/logistics/1489.", "signal": "rework", "quote": "I don't think we can even process this request."},
+        {"msg": "farmer-d/logistics/1492.", "signal": "reminder", "quote": "I'm assuming from your answer that this is free gas for HPLC at this point."},
+        {"msg": "farmer-d/logistics/1493.", "signal": "handoff", "quote": "Chances are we would have had to reverse any entry we made."}
+      ]
+    },
+    {
+      "process": "Unaccounted-for-gas writeoff approval",
+      "description": "Logistics prepares a printed approval form to write off small unallocated volumes to unaccounted-for gas loss and sends it to Daren Farmer for signature. It is a manual print, sign and return loop.",
+      "actors": ["clem.cernosek@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1499.", "signal": "request", "quote": "Logistics needs approval \nto writeoff this volume to Unaccounted for Gas Loss."},
+        {"msg": "farmer-d/logistics/1499.", "signal": "request", "quote": "Please print, approve, and return original to me."}
+      ]
+    },
+    {
+      "process": "Monthly allocation and meter ownership recap for pipeline and plant changes",
+      "description": "When a meter or plant configuration changes, the analyst writes up who allocates what and asks who owns the monthly allocation and transport tickets. The recaps ask for confirmation and the owner is unclear.",
+      "actors": ["sabrae.zajac@enron.com", "mary.poorman@enron.com", "christina.sanchez@enron.com", "clem.cernosek@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1890.", "signal": "request", "quote": "let me know who is going to be \ndoing this monthly allocation."},
+        {"msg": "farmer-d/logistics/1509.", "signal": "request", "quote": "Please let me know who is \nresponsible for the Transport Usage ticket on Koch"},
+        {"msg": "farmer-d/logistics/1518.", "signal": "occurrence", "quote": "Deal #487040 has been setup with demand charge equally to the amounts that"}
+      ]
+    },
+    {
+      "process": "Nightly book officialization, post ids and V@R checks",
+      "description": "The risk team calculates post ids and officializes books every night, and Darron Giron chases staff to do the V@R macro and keep book lists current. Access to books like FT-Northwest is missing, which blocks printing and needs authorization from another person.",
+      "actors": ["darron.giron@enron.com", "jason.wolfe@enron.com", "jeremy.wong@enron.com", "connie.sutton@enron.com", "susan.trevino@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/533.", "signal": "reminder", "quote": "Let's make sure we are doing this every night."},
+        {"msg": "giron-d/sent/532.", "signal": "request", "quote": "I don't have access to run this book."},
+        {"msg": "giron-d/sent/520.", "signal": "stall", "quote": "I can calc postids for FT-NW but cannot print.  Please help."},
+        {"msg": "giron-d/sent/500.", "signal": "rework", "quote": "I have updated the list to include \nevery book we officialize each night."},
+        {"msg": "giron-d/sent/492.", "signal": "occurrence", "quote": "I believe this is all of the Enovate/EMW books that are officialized each"}
+      ]
+    },
+    {
+      "process": "System access and reporting-line changes (PEP, net send list, book access)",
+      "description": "Giron asks HR and IT contacts to change supervisor setups, add users to lists or grant book access. Requests get sent more than once because the records sit with different groups.",
+      "actors": ["darron.giron@enron.com", "hector.mcloughlin@enron.com", "susan.wimberley@enron.com", "dutch.quigley@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/789.", "signal": "request", "quote": "I don't believe I am set up to review as a supervisor in the PEP system."},
+        {"msg": "giron-d/sent/523.", "signal": "rework", "quote": "She \nshould be moved to Jeff Gossett."},
+        {"msg": "giron-d/sent/511.", "signal": "stall", "quote": "I see Jennifer Bagwell in the system, but not Christopher Walker."},
+        {"msg": "giron-d/sent/541.", "signal": "request", "quote": "Please add Carole Frank to the list."}
+      ]
+    },
+    {
+      "process": "Auditor and finance requests for P&L top sheets and reconciliation support",
+      "description": "Arthur Andersen and finance request P&L top sheets, curve shift reports and explanations of liquidation amounts. Giron forwards them to analysts and collects the answers by hand.",
+      "actors": ["darron.giron@enron.com", "jason.wolfe@enron.com", "sharon.smith@enron.com", "doug.nelson@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/516.", "signal": "handoff", "quote": "Please get this info to me and I will pass it on to AA."},
+        {"msg": "giron-d/sent/515.", "signal": "handoff", "quote": "One more for you.  Because you're special."},
+        {"msg": "giron-d/sent/513.", "signal": "handoff", "quote": "For Oct 2000 I found a Liquidation amount in the Central region"},
+        {"msg": "giron-d/sent/521.", "signal": "reminder", "quote": "Please send it to me \nagain so I can follow up."},
+        {"msg": "giron-d/sent/517.", "signal": "occurrence", "quote": "We Schedule C'd the $50M difference."}
+      ]
+    },
+    {
+      "process": "Chasers on delayed internal follow-up requests",
+      "description": "Requesters follow up when Giron or logistics owners do not respond to a pending issue such as the Enervest issue and the YTD reconciliation. The owner then replies with an apology.",
+      "actors": ["bryce.baxter@enron.com", "tricia.truong@enron.com", "darron.giron@enron.com", "anne.bike@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/508.", "signal": "stall", "quote": "Darron - have you had a chance to take a look at this yet?"},
+        {"msg": "giron-d/sent/508.", "signal": "rework", "quote": "I appologize for this taking so long.  It won't happen again."},
+        {"msg": "giron-d/sent/528.", "signal": "stall", "quote": "Thanks.  You can tell Phillip I'll have it fixed when I return on Monday."},
+        {"msg": "giron-d/sent/502.", "signal": "stall", "quote": "I appologize for the tardiness of this list."}
+      ]
+    }
+  ]
+}

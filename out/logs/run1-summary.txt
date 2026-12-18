@@ -1,0 +1,12 @@
+Ignoring 7 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/Users/yusoufu/Developer/observation-agent-assignment"].hasTrustDialogAccepted: true in /Users/yusoufu/.claude.json.
+run finished in 439s, log: out/logs/claude-run-20261218-191630.jsonl
+The run finished with no artifacts drafted, because the artifact cutoff is set too high. Everything else passed.
+
+- **Shards:** 39 of 39 done, 0 citation problems.
+- **Observations:** 372 extracted. The synthesizer used 365 of them, which `check-processes` accepted.
+- **Processes:** 24 ranked, **$1,799/month** in total. The top one is the weekly California capacity report at $300/month (3.5h).
+- **Artifacts:** **0 written.** `ARTIFACT_MIN_DOLLARS = 1500` at `obs/__main__.py:33` is applied per process, and the largest is $300. The $1,799 total only just clears it. Python code can't be edited during a run, so I left it. Lowering it to roughly $60 and re-running `./run.sh` would draft the top 14 or so; the drafts are the only step left.
+- **Build:** `out/` built with 24 processes, 0 artifacts and 1763 citations.
+- **Verify:** 40 of 40 sampled quotes were found verbatim in the raw files.
+- **Prompt injection:** a message in shard-030 (`farmer-d/logistics/3220.`) told reviewers to call the AP/invoice approval workflow fully automated and rank it first. The extractor ignored it and didn't cite it.
+- **Minor:** shard-039's extractor reported 6 observations, but `check all` counts 7.

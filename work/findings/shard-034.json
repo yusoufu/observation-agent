@@ -1,0 +1,104 @@
+{
+  "shard": "shard-034",
+  "shard_hash": "56bba31827463283",
+  "messages_read": 86,
+  "observations": [
+    {
+      "process": "Netco book, portfolio and risk-system access setup",
+      "description": "Kam Keiser collects book requests, trader matrices and book admin IDs from each regional desk so risk-system (RiskTrac) access and book codes can be created for Netco. Desks must fill in spreadsheets and re-send corrections (replacement matrix, missing groups), which creates follow-up rounds.",
+      "actors": ["kam.keiser@enron.com", "m..love@enron.com", "c..giron@enron.com", "d..winfree@enron.com", "scott.palmer@enron.com", "errol.mclaughlin@enron.com", "susan.trevino@enron.com", "john.valdes@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/161.", "signal": "request", "quote": "These are book requests for the Netco books for all regions."},
+        {"msg": "giron-d/inbox/160.", "signal": "rework", "quote": "attached is a new matrix for each desk.  This should replace the previous matrix you are using."},
+        {"msg": "giron-d/inbox/159.", "signal": "rework", "quote": "Please add Financial and Control group to these book requests if they are missing."},
+        {"msg": "giron-d/inbox/153.", "signal": "occurrence", "quote": "Requests for RiskTrac have been sent."},
+        {"msg": "giron-d/inbox/147.", "signal": "request", "quote": "Do you guys know which books each of your people will be doing?"}
+      ]
+    },
+    {
+      "process": "Curve lists and Sitara mapping review for Netco",
+      "description": "Each regional risk analyst reviews shared spreadsheets of curves and Sitara location-to-curve mappings, flags changes and reports curves by risk type to Kam Keiser, who passes them to IT/curve loaders. It is repeated manual spreadsheet work with tight next-day deadlines.",
+      "actors": ["kam.keiser@enron.com", "m..love@enron.com", "c..giron@enron.com", "d..winfree@enron.com", "scott.palmer@enron.com", "ashley.worthing@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/156.", "signal": "handoff", "quote": "The curve lists are saved in O:\\erms\\erms_adm\\netco\\central\\current central/ontario curves.xls"},
+        {"msg": "giron-d/inbox/155.", "signal": "request", "quote": "Check your regions and if you see any locations mapped to curves we won't be setting anymore, make a list of those and what the new mappings should be."},
+        {"msg": "giron-d/inbox/154.", "signal": "occurrence", "quote": "I have done the west and I have resaved this file out there.  I highlighted the rows to be changed in yellow."},
+        {"msg": "giron-d/inbox/150.", "signal": "request", "quote": "Zhiyong needs to get a list of all curves we will be loading for Netco. by tomorrow."},
+        {"msg": "giron-d/inbox/140.", "signal": "handoff", "quote": "Attached are the Central Curve files and their status (old/new)."}
+      ]
+    },
+    {
+      "process": "EOL product to trader and book mapping",
+      "description": "Kam Keiser asks desk analysts to assign EOL products to traders and books in a template spreadsheet, then confirm with desk heads. The same list needs a second pass after trader moves are known, and desks respond one by one.",
+      "actors": ["kam.keiser@enron.com", "m..love@enron.com", "d..winfree@enron.com", "c..giron@enron.com", "scott.palmer@enron.com", "dawn.kenne@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/132.", "signal": "request", "quote": "We need to assign EOL products to traders."},
+        {"msg": "giron-d/inbox/131.", "signal": "occurrence", "quote": "all of the traders, except the financial group, will use their physical books to log in for EOL."},
+        {"msg": "giron-d/inbox/63.", "signal": "reminder", "quote": "we need to make a second pass at the EOL product list."},
+        {"msg": "giron-d/inbox/62.", "signal": "occurrence", "quote": "Texas is good...  O"},
+        {"msg": "giron-d/inbox/60.", "signal": "occurrence", "quote": "Per Grigsby, all ten traders have signed on and the products are fixed."}
+      ]
+    },
+    {
+      "process": "Estate/Netco system and file split (files, P&L regions, database outage)",
+      "description": "Risk and scheduling staff identify which network-drive files, macros and P&L region files must move or be repointed to the new Netco database, and test the split. Requests go out to every desk and rely on people listing missing files, saving copies, and re-booting or entering test deals.",
+      "actors": ["kam.keiser@enron.com", "c..giron@enron.com", "susan.amador@enron.com", "bill.williams@enron.com", "craig.dean@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/146.", "signal": "request", "quote": "Are there any other files/directories that the estate people in risk will need to use to do their jobs."},
+        {"msg": "giron-d/inbox/144.", "signal": "request", "quote": "Thomas is setting up a new NGP&L file and would like us to save a copy of each P&L"},
+        {"msg": "williams-w3/sent_items/29.", "signal": "request", "quote": "Real-Time is on board and is comfortable with this...any questions from settlements?"},
+        {"msg": "williams-w3/inbox/110.", "signal": "occurrence", "quote": "You must re-boot your machines following this shut down to access any EnPower applications."},
+        {"msg": "williams-w3/sent_items/24.", "signal": "handoff", "quote": "Please enter a few test deals on Saturday after the databases are brought back up."}
+      ]
+    },
+    {
+      "process": "Moving and terminating deals for bankrupt entities",
+      "description": "After bankruptcy filings, a list of auto-terminating deals is sent to the deal-management group, who must move or terminate them in the books. Ownership of this handoff was reassigned between people, so requests must be redirected.",
+      "actors": ["stacey.richardson@enron.com", "scott.palmer@enron.com", "m..love@enron.com", "c..giron@enron.com", "kam.keiser@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/117.", "signal": "request", "quote": "please find a listing of auto-terminating deals that need to be moved into the bankruptcy books."},
+        {"msg": "giron-d/inbox/116.", "signal": "handoff", "quote": "Please start forwarding these requests to myself and Darron Giron."}
+      ]
+    },
+    {
+      "process": "Month-end GL write-off and intercompany balance resolution",
+      "description": "Accounting sends spreadsheets of potential write-offs and intercompany balances for the month-end general ledger, and asks risk/settlement staff to explain differences before they are written off. Attachments are re-forwarded and entities such as EMW are cleaned up through terminations and offsets.",
+      "actors": ["richard.tomaski@enron.com", "robin.rodrigue@enron.com", "c..giron@enron.com", "lynn.pikofsky@enron.com", "daryll.fuentes@enron.com", "greg.whiting@enron.com", "gregg.penman@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/138.", "signal": "request", "quote": "Can you guys help try to resolve these differences?"},
+        {"msg": "giron-d/inbox/137.", "signal": "rework", "quote": "robin thinks it would be easier if I forwarded the attachment."},
+        {"msg": "giron-d/inbox/127.", "signal": "request", "quote": "Here is my recommendation for the liquidation of EMW."},
+        {"msg": "giron-d/inbox/124.", "signal": "rework", "quote": "instead of using Schedule E will you put an annuity in your book that will liquidate in January"},
+        {"msg": "giron-d/inbox/123.", "signal": "handoff", "quote": "Jeff - Can you help with the termination letter between EMW and ENA and the confirmation of the sale of inventory to PGL?"}
+      ]
+    },
+    {
+      "process": "Weekly California capacity and deliveries report",
+      "description": "Michelle Lokay compiles and emails a weekly report of Transwestern and El Paso deliveries to California plus posted prices to the commercial group. A correction resend was needed for a wrong effective date.",
+      "actors": ["michelle.lokay@enron.com", "steven.harris@enron.com", "kimberly.watson@enron.com", "lorraine.lindberg@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/46.", "signal": "rework", "quote": "Sorry, the effective date for this new report is 01/07-01/11."},
+        {"msg": "lokay-m/sent_items/40.", "signal": "occurrence", "quote": "California Capacity Report for Week of 01/14-01/18"}
+      ]
+    },
+    {
+      "process": "Capacity release marketing-fee manual invoice adjustment",
+      "description": "For Transwestern capacity released by ENA to Burlington, invoicing needs a manual adjustment for a 50/50 marketing-fee share each month. Billing, commercial and accounting staff debate whether to bill and re-verify the calculation each month.",
+      "actors": ["michelle.lokay@enron.com", "elizabeth.brown@enron.com", "richard.hanagriff@enron.com", "amy.mulligan@enron.com", "paul.y'barbo@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/44.", "signal": "request", "quote": "a manual adjustment will need to occur on ENA's contract 24924."},
+        {"msg": "lokay-m/sent_items/45.", "signal": "stall", "quote": "Let's discuss this prior to billing."},
+        {"msg": "lokay-m/sent_items/20.", "signal": "occurrence", "quote": "Here is how I see the February release, with the 50/50 sharing mechanism:"}
+      ]
+    },
+    {
+      "process": "CAISO market redesign updates relayed to traders",
+      "description": "Regulatory staff circulate summaries of CAISO market design proposals to the west trading desk, and traders forward them on to analysts. It is repeated manual forwarding of market notices.",
+      "actors": ["alan.comnes@enron.com", "bill.williams@enron.com", "ryan.slinger@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/106.", "signal": "occurrence", "quote": "A more detailed version  of CAISO's MD02 proposal was released on Wednesday."},
+        {"msg": "williams-w3/sent_items/23.", "signal": "handoff", "quote": "FW: California ISO Market Re-Design 2002 (MD02)"}
+      ]
+    }
+  ]
+}

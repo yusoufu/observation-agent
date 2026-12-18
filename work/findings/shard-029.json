@@ -1,0 +1,117 @@
+{
+  "shard": "shard-029",
+  "shard_hash": "4fd51aa959e27142",
+  "messages_read": 79,
+  "observations": [
+    {
+      "process": "Month-end prior month adjustment (PMA) review and El Paso annuity true-ups",
+      "description": "Risk/settlements (Fran Chang) sends prior month adjustments ahead of the month-end P&L, and Kate Symes reviews each charge while Bill Williams questions unexplained items. Annuities are hand-entered to reconcile El Paso records with Enpower, and each charge needs a manual explanation before it hits the books.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/135.", "signal": "request", "quote": "Just need to know why there will be a BOM charge of $5331.90?"},
+        {"msg": "williams-w3/sent_items/134.", "signal": "occurrence", "quote": "I will, as usual, review each charge and determine its validity before anything hits these books."},
+        {"msg": "williams-w3/sent_items/133.", "signal": "occurrence", "quote": "All annuities are retroactively scheduled to liquidate on the first hour of the first day of the month they are intended to reconcile"},
+        {"msg": "williams-w3/sent_items/145.", "signal": "handoff", "quote": "have been captured as upcoming prior month adjustments (i.e. pmas)."}
+      ]
+    },
+    {
+      "process": "Real-time desk deal entry and scheduling rules in Enpower",
+      "description": "Bill Williams sends reminders and standing instructions to the real-time traders on how deals must be entered, timed and scheduled (MST for El Paso Electric, Pacific time in call summaries, counterparty blocks). Rules are repeated by email because entry errors cause disputes.",
+      "actors": ["bill.williams@enron.com", "john.anderson@enron.com", "mark.guzman@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/137.", "signal": "reminder", "quote": "All El Paso Electric Deals and related deals for El Paso Electric (ie buying from SRP selling to EPE--anything with a group of EPEC in Enpower) need to be in MST."},
+        {"msg": "williams-w3/sent_items/146.", "signal": "reminder", "quote": "Please specify Pacific time zone in your summary of your deal at the end of each phone call"},
+        {"msg": "williams-w3/sent_items/148.", "signal": "request", "quote": "Please sell this energy in the off-peak (on-peak will go to fill our W-BOM short)."},
+        {"msg": "williams-w3/sent_items/124.", "signal": "request", "quote": "NO TRADES WITH SEMPRA UNTIL FURTHER."}
+      ]
+    },
+    {
+      "process": "Counterparty dispute and price discrepancy resolution",
+      "description": "Disputes with counterparties (El Paso Electric, PGE, CAISO) are traced back through Enpower entries and tape requests by Kate Symes and Bill Williams. They stall when information sent to Real Time does not match Enpower or when published prices differ from bids.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "darin.presto@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/131.", "signal": "request", "quote": "I need you to send emails regarding our disputes to myself and Kate Symes."},
+        {"msg": "williams-w3/sent_items/131.", "signal": "request", "quote": "Did Darin put in a tape request for this already?"},
+        {"msg": "williams-w3/sent_items/120.", "signal": "rework", "quote": "it is imperative that any information included in an e-mail to Real Time corroborates with data entered into Enpower."},
+        {"msg": "williams-w3/sent_items/117.", "signal": "stall", "quote": "the published prices did not match our bids."},
+        {"msg": "williams-w3/sent_items/146.", "signal": "reminder", "quote": "or disputes will be numerous and we will not be able to resolve them."}
+      ]
+    },
+    {
+      "process": "HPLC/TGLO missing or incorrect deal fixes and gas accounting reconciliation",
+      "description": "Gas accounting and logistics staff ask Daren Farmer to create, correct or explain deals (TGLO origination fee, missing May Four Square deal, March 2000 HPL deal) so invoices and settlements tie out. Each fix is a one-off email handoff, with questions about whether to use a PMA, a new deal or a manual entry.",
+      "actors": ["j..farmer@enron.com", "megan.parker@enron.com", "buddy.majorwitz@enron.com", "laynie.east@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/34.", "signal": "request", "quote": "it still looks like the volumes for gas delivered to TX GLO do not have Linda Robert's origination fee deducted."},
+        {"msg": "farmer-d/logistics/28.", "signal": "handoff", "quote": "What do you think about the orig deduct?"},
+        {"msg": "farmer-d/logistics/30.", "signal": "request", "quote": "Can you tell me where we got the supply for HPLC to sell and at what price?"},
+        {"msg": "farmer-d/logistics/29.", "signal": "request", "quote": "it doesn't look like a deal was ever entered for May."},
+        {"msg": "farmer-d/logistics/33.", "signal": "request", "quote": "Please set up a valid deal for March 2000 just like either one of these deals"},
+        {"msg": "farmer-d/logistics/31.", "signal": "rework", "quote": "it needs to be Brokered instead of Service as Tejas does not show any transport."}
+      ]
+    },
+    {
+      "process": "Cross-group data and report requests with chasers",
+      "description": "Staff request reports, survey responses and market data from other groups, then chase when they are not returned (Texas logistics slide, budget vs actual reports, contingency survey, price history for GRE, interview feedback). Responses are assembled by hand into spreadsheets and decks.",
+      "actors": ["elizabeth.webb@enron.com", "j..farmer@enron.com", "richard.pinion@enron.com", "csulzer@grenergy.com", "josie.jarnagin@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/27.", "signal": "reminder", "quote": "Have you had a chance to complete the Texas logistics information for the PowerPoint presentation?"},
+        {"msg": "farmer-d/logistics/35.", "signal": "occurrence", "quote": "Attached are the Texas Monthly Budget vs. Actual Comparison Reports for June, July, & August 2001."},
+        {"msg": "farmer-d/logistics/36.", "signal": "request", "quote": "Please e-mail all responses to Richard Pinion with an updated Excel spreadsheet attached."},
+        {"msg": "giron-d/inbox/368.", "signal": "request", "quote": "Periodically, I need some help in data gathering for analysis."},
+        {"msg": "williams-w3/sent_items/147.", "signal": "reminder", "quote": "I wanted to check in with you in regards to the Real Time Trading Interviews."}
+      ]
+    },
+    {
+      "process": "Transwestern commercial rate posting, capacity reporting and contract data pulls",
+      "description": "The Transwestern commercial group receives monthly rate matrices to post, sends weekly California capacity reports, and requests FT contract and alternate-point data from logistics. Data arrives in multiple files and formats, with follow-up files sent as the first is incomplete.",
+      "actors": ["michelle.lokay@enron.com", "rita.bianchi@enron.com", "elizabeth.brown@enron.com", "dennis.lee@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/8.", "signal": "occurrence", "quote": "Please post the attached TW rate matrix, MATRIX200111.doc, effective 11/1/2001."},
+        {"msg": "lokay-m/inbox/7.", "signal": "rework", "quote": "Here is another matrix of TW \"Current Shipper\" rates & surcharges."},
+        {"msg": "lokay-m/inbox/10.", "signal": "occurrence", "quote": "California Capacity Report for Week of 10/22-10/26"},
+        {"msg": "lokay-m/inbox/5.", "signal": "handoff", "quote": "Attached are the Burlington FT contracts that have used alternate points from October,. 2000 through September, 2001."},
+        {"msg": "lokay-m/inbox/3.", "signal": "rework", "quote": "Here's another file that includes April through September."}
+      ]
+    },
+    {
+      "process": "Past-due customer invoice follow-up (ONEOK Bushton)",
+      "description": "Credit/AR staff chase the account director for an opinion on a customer's underpaid transport invoices. The item sits on the AR aging for weeks with no answer.",
+      "actors": ["richard.hanagriff@enron.com", "michelle.lokay@enron.com", "bert.hernandez@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/42.", "signal": "stall", "quote": "I just don't want this difference to be outstanding on the AR aging much longer."},
+        {"msg": "lokay-m/inbox/42.", "signal": "reminder", "quote": "Oneok Bushton (Sherry Rogers) has not returned my calls regarding the outstanding payment"}
+      ]
+    },
+    {
+      "process": "IT profile, application install and access requests",
+      "description": "Trade floor support and desk staff email IT for profile fixes, software installs and access checks for new systems (FSP). Testing and rollout requests wait on priorities and lists of users.",
+      "actors": ["michael.tully@enron.com", "bill.williams@enron.com", "chip.cox@enron.com", "susan.amador@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/153.", "signal": "request", "quote": "Could we please rename Michael Miers Profile."},
+        {"msg": "williams-w3/sent_items/127.", "signal": "request", "quote": "Could you help me put Enpower on my local computer?"},
+        {"msg": "williams-w3/sent_items/119.", "signal": "request", "quote": "Please send me a list of the real time traders who will be using FSP."},
+        {"msg": "williams-w3/sent_items/128.", "signal": "stall", "quote": "where is this on our priority list?"}
+      ]
+    },
+    {
+      "process": "Customer meeting scheduling and logistics coordination",
+      "description": "Counterparty (Great River Energy) proposes meeting dates and travel logistics, and Enron staff reply-all with availability. Several back-and-forth emails are needed to settle date, time and attendees.",
+      "actors": ["csulzer@grenergy.com", "janet.bowers@enron.com", "c..giron@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/264.", "signal": "request", "quote": "Please let me know (and reply all in your response) if one or both dates"},
+        {"msg": "giron-d/inbox/265.", "signal": "occurrence", "quote": "Either date works fine for me right now."},
+        {"msg": "giron-d/inbox/421.", "signal": "request", "quote": "Is the closest hotel to the Enron office the Doubletree?"}
+      ]
+    },
+    {
+      "process": "Month-end staffing and time-off approval on the settlement desk",
+      "description": "Real-time support staff ask for vacation around month-end settlement, and the manager approves or restricts it based on settlement needs. The exchange takes several emails to resolve.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/152.", "signal": "request", "quote": "It is the end of the month and just like everyone else in your group you are needed to be at work at certain times."},
+        {"msg": "williams-w3/sent_items/151.", "signal": "occurrence", "quote": "If you need tomorrow and Friday off, take it."}
+      ]
+    }
+  ]
+}

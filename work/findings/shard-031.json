@@ -1,0 +1,112 @@
+{
+  "shard": "shard-031",
+  "shard_hash": "e803f56f8333c06c",
+  "messages_read": 52,
+  "observations": [
+    {
+      "process": "Daily imbalance check ownership and sign-off routing",
+      "description": "A daily imbalance check is produced and signed off by the gas group, but people disagree about who owns it. Michelle, Darron, Mary and Bill each point to someone else, so the numbers get bounced or walked over by hand.",
+      "actors": ["bill.williams@enron.com", "michelle.lokay@enron.com", "mary.poorman@enron.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/526.", "signal": "handoff", "quote": "Darron has owned the daily imbalance check since March."},
+        {"msg": "williams-w3/sent_items/526.", "signal": "handoff", "quote": "Send him the Tuesday numbers directly and it will move a lot faster."},
+        {"msg": "giron-d/inbox/483.", "signal": "handoff", "quote": "The daily imbalance check is Bill's and has been since the reorg."},
+        {"msg": "giron-d/inbox/483.", "signal": "rework", "quote": "so anything you send me I have to walk over to"}
+      ]
+    },
+    {
+      "process": "Power deal entry rules and corrections in Enpower (EpmiCalPool)",
+      "description": "The Portland real-time desk enters deals in Enpower under fixed rules, and recurring mistakes on EpmiCalPool deals break reports. Bill Williams issues reminders and changes the entry protocol, and passes along deal numbers to others.",
+      "actors": ["bill.williams@enron.com", "kate.symes@enron.com", "kysa.alport@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/88.", "signal": "rework", "quote": "We have had some issues with EpmiCalPool deals recently"},
+        {"msg": "williams-w3/sent_items/88.", "signal": "reminder", "quote": "Epmicalpool deals continue to provide problems with reports."},
+        {"msg": "williams-w3/sent_items/88.", "signal": "request", "quote": "EpmiCalPool deals have a $0 price in the buy and sell portions."},
+        {"msg": "williams-w3/sent_items/79.", "signal": "handoff", "quote": "The Enpower deal #'s for the Sunday deal is as follows:"},
+        {"msg": "williams-w3/sent_items/78.", "signal": "handoff", "quote": "Just wanted to give you a quick heads up."}
+      ]
+    },
+    {
+      "process": "Nightly schedule checkout and path confirmation with counterparties",
+      "description": "Each night the Portland shift must check out schedules with every major marketer and utility and record cuts. The work is moving from Lotus Notes to Enpower Path Confirmation, which needs new manual steps, training and a meeting.",
+      "actors": ["bill.williams@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/86.", "signal": "request", "quote": "You must check out with all major marketers and utilities each night."},
+        {"msg": "williams-w3/sent_items/86.", "signal": "occurrence", "quote": "These checkouts should be started in HE 19 and finished by HE 21."},
+        {"msg": "williams-w3/sent_items/86.", "signal": "rework", "quote": "Record cut paths in Enpower Path Confirmation, not Lotus Notes."},
+        {"msg": "williams-w3/sent_items/87.", "signal": "occurrence", "quote": "We will be discussing EOL trading, the new confirmation workspace in Enpower, business practice changes, and the Dynegy merger."}
+      ]
+    },
+    {
+      "process": "Customer fixed-forward gas price quote requests",
+      "description": "A customer (Carl Sulzer at GRE) emails for traders' price quotes on fixed forward volumes at Ventura. Darron relays to traders and calls back, but absence delays the quote and the customer ends up buying through another trader.",
+      "actors": ["csulzer@grenergy.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/389.", "signal": "request", "quote": "Would you check with the traders on the price qoutes for 1,000 per day at Ventura."},
+        {"msg": "giron-d/inbox/393.", "signal": "stall", "quote": "I was out of the office on Friday.  I'll call you later this morning with a"},
+        {"msg": "giron-d/inbox/393.", "signal": "occurrence", "quote": "I would like to purchase some more.  Let's talk."}
+      ]
+    },
+    {
+      "process": "Daily gas trading recap and deal ticket entry (Sitara) across desks",
+      "description": "Patrick Tucker writes a recap of the day's physical trades, deal ticket numbers and scheduling/nomination changes for Giron and Frihart. Deal entry on a buyback ticket stalled because the scheduler was unfamiliar with the contract provisions and the person who knew was out.",
+      "actors": ["patrick.tucker@enron.com", "bryant.frihart@enron.com", "darron.giron@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/395.", "signal": "occurrence", "quote": "Sinha @ Aquila bought 3126 of North at 1.65.  Deal ticket #1182363."},
+        {"msg": "giron-d/inbox/395.", "signal": "rework", "quote": "Later in the day Reliant told us that we had been cut at Laquiba"},
+        {"msg": "giron-d/inbox/395.", "signal": "stall", "quote": "we decided to wait until Monday to enter the Domtar side of the deal with your assistance."},
+        {"msg": "giron-d/inbox/395.", "signal": "handoff", "quote": "Souad handled the nominations; Bonnie was also involved in the gas control issues as well."}
+      ]
+    },
+    {
+      "process": "Monthly position and meter volume confirmation",
+      "description": "Daren Farmer circulates the full month position and asks each person to pull their own meters and confirm back by a deadline. The attachment bounced off the gateway, so the data was pasted inline, which is a manual workaround.",
+      "actors": ["daren.farmer@enron.com", "darron.giron@enron.com", "bill.williams@enron.com", "michelle.lokay@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/3221.", "signal": "rework", "quote": "Pasting the full month position below since the attachment keeps bouncing off the gateway."},
+        {"msg": "farmer-d/logistics/3221.", "signal": "request", "quote": "Please pull your own meters out of this and confirm back to me by close of business Thursday."}
+      ]
+    },
+    {
+      "process": "Pipeline commercial setup and customer interconnect handoffs (Transwestern)",
+      "description": "Transwestern marketing receives interconnect requests and setup tasks that must be assigned to a contact and then entered in systems. Michelle Lokay asks others to set up new points and combinations, and Kim Watson asks her to take an interconnect request so Planning has a marketing counterpart.",
+      "actors": ["michelle.lokay@enron.com", "kimberly.watson@enron.com", "kevin.meredith@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/44.", "signal": "handoff", "quote": "Would you have time to handle this I/C?  If so, please let Perry know that you are the marketing contact."},
+        {"msg": "lokay-m/inbox/44.", "signal": "request", "quote": "please let me know who my counterpart in Marketing will be."},
+        {"msg": "lokay-m/inbox/52.", "signal": "request", "quote": "Please set up the following points and combinations."},
+        {"msg": "lokay-m/inbox/51.", "signal": "occurrence", "quote": "Paul has scheduled a meeting to discuss \"Available Capacity\""}
+      ]
+    },
+    {
+      "process": "Customer and partner meeting and conference call scheduling",
+      "description": "Meetings and calls with outside parties are set up by invite and email, and attendees later ask again for the time and dial-in details. Michelle chased the PG&E call logistics weeks after the first notice.",
+      "actors": ["michelle.lokay@enron.com", "jeff.dasovich@enron.com", "ghills@br-inc.com", "steven.harris@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/52.", "signal": "reminder", "quote": "Are we still on tomorrow?  What are the calling instructions?  Thanks."},
+        {"msg": "lokay-m/sent_items/71.", "signal": "handoff", "quote": "FYI...this is the conference call that I'd mentioned during staff meeting yesterday."},
+        {"msg": "lokay-m/inbox/45.", "signal": "occurrence", "quote": "Burlington would like to meet with Transwestern about the El Paso interconnect at Window Rock."},
+        {"msg": "lokay-m/inbox/47.", "signal": "occurrence", "quote": "We are looking forward to the planned meeting between BR and TW to further discuss the Window Rock interconnect."}
+      ]
+    },
+    {
+      "process": "Report and spreadsheet requirements for average price reporting",
+      "description": "Bill Williams works with analysts on a spreadsheet of average hourly prices by region. The analyst sends an outline, and Bill must answer clarifying questions and list which deals to exclude.",
+      "actors": ["bill.williams@enron.com", "susan.amador@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/75.", "signal": "rework", "quote": "Transmission deals, EpmiCalPool deals, and sales or purchases from the counterparty California Imbalance in Enpower need to be excluded."},
+        {"msg": "williams-w3/sent_items/75.", "signal": "request", "quote": "price is per mw, not per deal."}
+      ]
+    },
+    {
+      "process": "Trader system access and ID requests",
+      "description": "Before traders start on EnronOnline, the desk manager requests Global Trader IDs from the central group by email. Bill also asks staff for duty outlines for year-end reviews, with a back-and-forth on what was wanted.",
+      "actors": ["bill.williams@enron.com", "gcp_houston@enron.com", "kate.symes@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/80.", "signal": "request", "quote": "I would like to obtain Global Trader ID's for the following traders on the Short Term West Hourly desk in Portland, Oregon."},
+        {"msg": "williams-w3/sent_items/82.", "signal": "rework", "quote": "I was looking more for a quick outline of duties."},
+        {"msg": "williams-w3/sent_items/81.", "signal": "rework", "quote": "I think that's what I gave you. I just didn't know what to call it."}
+      ]
+    }
+  ]
+}

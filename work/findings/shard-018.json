@@ -1,0 +1,136 @@
+{
+  "shard": "shard-018",
+  "shard_hash": "824c2040b5c495b8",
+  "messages_read": 94,
+  "observations": [
+    {
+      "process": "Daily credit report forwarding to desk staff",
+      "description": "Veronica Espinoza (or Russell Diamond) circulates a daily credit report and Darron Giron forwards each one to Carole Frank, often several at a time after the fact. It is a manual daily relay with no added content, and batches (e.g. five reports forwarded on 2/2) show it falls behind.",
+      "actors": ["darron.giron@enron.com", "carole.frank@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/260.", "signal": "handoff", "quote": "Subject: Credit Report--1/25/01"},
+        {"msg": "giron-d/sent/261.", "signal": "handoff", "quote": "Subject: Credit Report--1/26/01"},
+        {"msg": "giron-d/sent/262.", "signal": "handoff", "quote": "Subject: Credit Report--1/29/01"},
+        {"msg": "giron-d/sent/263.", "signal": "handoff", "quote": "Subject: Credit Report - 1/30/01"},
+        {"msg": "giron-d/sent/257.", "signal": "occurrence", "quote": "Subject: Credit Report--2/5/01"},
+        {"msg": "giron-d/sent/253.", "signal": "occurrence", "quote": "Subject: Credit Report--2/6/01"},
+        {"msg": "giron-d/sent/251.", "signal": "occurrence", "quote": "Subject: Credit Report--2/7/01"},
+        {"msg": "giron-d/sent/243.", "signal": "occurrence", "quote": "Subject: Credit Report--2/8/01"},
+        {"msg": "giron-d/sent/234.", "signal": "occurrence", "quote": "Subject: Credit Report--2/12/01"},
+        {"msg": "giron-d/sent/226.", "signal": "occurrence", "quote": "Subject: Credit Report--2/14/01"},
+        {"msg": "giron-d/sent/210.", "signal": "occurrence", "quote": "Subject: Credit Report--2/20/01"},
+        {"msg": "giron-d/sent/196.", "signal": "occurrence", "quote": "Subject: Credit Report--2/26/01"}
+      ]
+    },
+    {
+      "process": "Flipping deals to the FT-US/CAND-ERMS book for Canadian counterparties",
+      "description": "Stacey Vallejo sends lists of Dynegy Canada, Aquila Canada and Engage Canada deals that must be moved to the FT-US/CAND-ERMS book so they settle with ECC. Giron forwards each notice to his book managers, a reminder follows, and he reports back when done.",
+      "actors": ["darron.giron@enron.com", "stacey.vallejo@enron.com", "carole.frank@enron.com", "jason.wolfe@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/250.", "signal": "request", "quote": "this deal needs to be flipped to the"},
+        {"msg": "giron-d/sent/246.", "signal": "request", "quote": "Deals to be flipped to FT-US/CAND-ERMS book right away."},
+        {"msg": "giron-d/sent/195.", "signal": "reminder", "quote": "Please take care of this if you have any to be flipped.  Thanks."},
+        {"msg": "giron-d/sent/192.", "signal": "handoff", "quote": "Aquila Canada Corp. deals in your books"},
+        {"msg": "giron-d/sent/23.", "signal": "occurrence", "quote": "The WEST-PERM deals have been flipped."}
+      ]
+    },
+    {
+      "process": "Meter flow with no deal: extend or add deal in Sitara",
+      "description": "Volume management and settlement analysts find meters with flow but no deal, or deals that expired, and ask Daren Farmer whether to extend, copy or add a deal. Each case waits on one person's answer and some hit system blocks such as suspended counterparties.",
+      "actors": ["daren.farmer@enron.com", "michael.olsen@enron.com", "mary.poorman@enron.com", "aimee.lannou@enron.com", "tom.acton@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/2077.", "signal": "request", "quote": "the deal to sell to San Jac is \nexpired.  Do you want me to extend the deal to cover the volume?"},
+        {"msg": "farmer-d/logistics/2078.", "signal": "request", "quote": "there are flow volumes without a deal."},
+        {"msg": "farmer-d/logistics/2082.", "signal": "request", "quote": "Do you know if there should be a deal in place for Midcoast on this meter for"},
+        {"msg": "farmer-d/logistics/2086.", "signal": "request", "quote": "Volume management said they are looking for their \nmoney."},
+        {"msg": "farmer-d/logistics/2090.", "signal": "request", "quote": "This is giving me a meter \nallocation exception forJan."},
+        {"msg": "farmer-d/logistics/2092.", "signal": "request", "quote": "Do we need to \nput in a deal for this flow?"},
+        {"msg": "farmer-d/logistics/2093.", "signal": "request", "quote": "needed to be \nextended into 2001."},
+        {"msg": "farmer-d/logistics/2095.", "signal": "stall", "quote": "Deal with inactive or suspended counterparty may not be extended."},
+        {"msg": "farmer-d/logistics/2101.", "signal": "request", "quote": "I have a meter with flow and no nom."},
+        {"msg": "farmer-d/logistics/2102.", "signal": "request", "quote": "meter 1558 has flow and no nom for day 1 and day 6."},
+        {"msg": "farmer-d/logistics/2103.", "signal": "request", "quote": "Julie Meyers needs a price to be added to the deal."},
+        {"msg": "farmer-d/logistics/2096.", "signal": "request", "quote": "There are two \ndiscrepancies:"}
+      ]
+    },
+    {
+      "process": "Meter 5892 allocation and Alpine Resources payment dispute",
+      "description": "Settlements gets repeated calls from Alpine Resources about unpaid volume on meter 5892 while no volume is allocated. The issue passes between Charlene Richmond, Farmer, Boas, Lindley and measurement, with escalating chasers, a temporary reallocation and an unresolved chart retrieval.",
+      "actors": ["charlene.richmond@enron.com", "daren.farmer@enron.com", "fred.boas@enron.com", "karen.lindley@enron.com", "esther.garcia@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/2089.", "signal": "request", "quote": "I am getting several phone calls from Alpine Resources demanding to be paid"},
+        {"msg": "farmer-d/logistics/2091.", "signal": "handoff", "quote": "She said that \nshe passed it on to Fred Boas."},
+        {"msg": "farmer-d/logistics/2094.", "signal": "stall", "quote": "WOULD SOMEONE PLEASE HELP ME GET THIS MATTER RESOLVED."},
+        {"msg": "farmer-d/logistics/2100.", "signal": "rework", "quote": "As a temporary fix I reallocated \nthe meter and gave the total flow to Alpine Resources."},
+        {"msg": "farmer-d/logistics/2107.", "signal": "stall", "quote": "are mail outs and are not in the \noffice at this time for us to review."}
+      ]
+    },
+    {
+      "process": "Counterparty sale billing disputes and netting (Texas GLO, Teco/El Paso)",
+      "description": "Gas settlements finds billed sales disputed by counterparties or deals whose counterparty changed, and asks the deal owner for trader names, offsetting payables or replacement deals. Each needs Farmer or traders to confirm before invoices or SAP netting can be fixed.",
+      "actors": ["katherine.herrera@enron.com", "daren.farmer@enron.com", "michael.olsen@enron.com", "linda.roberts@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/2083.", "signal": "request", "quote": "Texas General Land office has called and is disputing that this sale is a \npart of the month exchange deal for transport."},
+        {"msg": "farmer-d/logistics/2087.", "signal": "request", "quote": "Do you have a Crude Oil payable to offset this sales invoice?"},
+        {"msg": "farmer-d/logistics/2099.", "signal": "request", "quote": "Do we have the buy/Sell deal for El Paso ( formerly Teco)  for January 01 \nProd?"},
+        {"msg": "farmer-d/logistics/2103.", "signal": "rework", "quote": "This is the deal we made for El Paso last Friday to replace deal 235670"}
+      ]
+    },
+    {
+      "process": "Mark-to-market valuation requests for counterparty audits",
+      "description": "Confirmations (Larry Joe Hunter, Ellen Wallumrod) ask each desk for MTM mini-book valuations for a counterparty as of a past date, several per week. Desk heads like Giron redirect to a desk contact and the work is manual because no system carries back-dated curves.",
+      "actors": ["larry.hunter@enron.com", "darron.giron@enron.com", "patrick.ryder@enron.com", "ellen.wallumrod@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/240.", "signal": "request", "quote": "Please forward to Ellen Wallumrod the MTM valuation(mini-book) for all \nCoEnergy Trading Company deals as of Dec 31, 2000."},
+        {"msg": "giron-d/sent/241.", "signal": "handoff", "quote": "Call Pat Ryder for West desk requests."},
+        {"msg": "giron-d/sent/241.", "signal": "occurrence", "quote": "we recieve several \nper week"},
+        {"msg": "giron-d/sent/214.", "signal": "request", "quote": "Can you provide MTM values as of Dec 29, 2000, for the short name of CROSS \nTIMBERS."}
+      ]
+    },
+    {
+      "process": "Month-end close: day files, PostIds, P&L variances and originations corrections",
+      "description": "At month end Giron's group confirms last day files, sends PostIds, explains P&L variances and reroutes originations credits between books. Requests come from Mausser, Klussmann, Misti Day and Barry Tycholiz, and errors like understated P&L or misgranted originations need correcting the next month.",
+      "actors": ["darron.giron@enron.com", "gregory.mausser@enron.com", "troy.klussmann@enron.com", "russell.diamond@enron.com", "robin.rodrigue@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/265.", "signal": "occurrence", "quote": "Subject: Dec-00 PostId's"},
+        {"msg": "giron-d/sent/258.", "signal": "reminder", "quote": "Please reply when your last day file is complete and don't forget to provide \nme with your Economics Detail and Summary Level Reports."},
+        {"msg": "giron-d/sent/248.", "signal": "rework", "quote": "Kevin's reported P&L was understated by the \n$188K on the OA Flash tab."},
+        {"msg": "giron-d/sent/219.", "signal": "occurrence", "quote": "We are taking a hit of $28,900,000 on tonight's P&L for Dec-00 production."},
+        {"msg": "giron-d/sent/232.", "signal": "rework", "quote": "Please make these \ncorrections in February in order to correct the NG P&L for the quarter."},
+        {"msg": "giron-d/sent/231.", "signal": "request", "quote": "All orig ( even Denver ) is coded to 107321."}
+      ]
+    },
+    {
+      "process": "Off-system nominations and meter confirmation coverage",
+      "description": "Schedulers confirm volumes with pipeline contacts and net-outs, and when one is away they hand named meters to backups. Daily changes to tickets are sent to Farmer by email.",
+      "actors": ["mark.mccoy@enron.com", "mary.poorman@enron.com", "tom.acton@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/2079.", "signal": "handoff", "quote": "Mary will handle off system nominations (Oasis, Lonestar & Cornshucker, \nMidcon)"},
+        {"msg": "farmer-d/logistics/2079.", "signal": "handoff", "quote": "Tom will handle the following meter confirmations:"},
+        {"msg": "farmer-d/logistics/2084.", "signal": "occurrence", "quote": "there is a net out of purchase \ndeal 626230 & sale to Kinder Morgan deal 626231 for a volume 29310."},
+        {"msg": "farmer-d/logistics/2085.", "signal": "rework", "quote": "So I went ahead and changed the AEC ticket to match up \nwith the Aquila deal."}
+      ]
+    },
+    {
+      "process": "Deal checks and deal-data requests between groups",
+      "description": "Colleagues ask Farmer or Giron to check specific deal numbers or approve daily reports, and others request files of deal lists. Requests are short and context-free, so answers depend on one person.",
+      "actors": ["david.baumbach@enron.com", "daren.farmer@enron.com", "darron.giron@enron.com", "richard.tomaski@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/2081.", "signal": "request", "quote": "Check these deals:"},
+        {"msg": "farmer-d/logistics/2104.", "signal": "handoff", "quote": "I've attached two files with HPL deal information."},
+        {"msg": "giron-d/sent/221.", "signal": "reminder", "quote": "Did you ever send out the DPR for Feb 13th?"},
+        {"msg": "giron-d/sent/213.", "signal": "request", "quote": "Is it okay to \nassume that these liquidations belong on the  purchase side."}
+      ]
+    },
+    {
+      "process": "Periodic admin surveys, PO and invoice verification",
+      "description": "Administrative groups chase staff for monthly hours surveys and confirmation that purchased items were received so POs and invoices can be closed. Reminders are mass mailings, and Giron answers each one-off with a short reply.",
+      "actors": ["suzanne.nicholie@enron.com", "darron.giron@enron.com", "tabitha.mohon@enron.com", "angela.collins@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/2080.", "signal": "reminder", "quote": "This is just a friendly reminder that the OPM Hours survey is due today."},
+        {"msg": "giron-d/sent/237.", "signal": "request", "quote": "Could you please check to see if you have received this item(s)"},
+        {"msg": "giron-d/sent/252.", "signal": "request", "quote": "Have you received this merchandise?"}
+      ]
+    }
+  ]
+}

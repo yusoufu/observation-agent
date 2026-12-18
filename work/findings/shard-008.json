@@ -1,0 +1,120 @@
+{
+  "shard": "shard-008",
+  "shard_hash": "8c4e5004d0bdfb87",
+  "messages_read": 86,
+  "observations": [
+    {
+      "process": "Missing or expired deal for metered flow (create/extend Sitara deal)",
+      "description": "Volume/settlement analysts find meter flow or an invoice line with no deal to allocate to and ask Daren Farmer to create or extend a Sitara deal ticket. The request goes by email, repeats month after month for the same meter, and chasers appear when the deal owner has not answered.",
+      "actors": ["daren.farmer@enron.com", "aimee.lannou@enron.com", "ricky.ellis@enron.com", "mary.poorman@enron.com", "joanie.ngo@enron.com", "megan.parker@enron.com", "jackie.young@enron.com", "robert.cotten@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1221.", "signal": "request", "quote": "Could you please create a deal for this?"},
+        {"msg": "farmer-d/logistics/1274.", "signal": "request", "quote": "I need a deal set up for meter 1459 for June '00."},
+        {"msg": "farmer-d/logistics/1279.", "signal": "rework", "quote": "Yep, you're right, except it's out there for June 1999.  Please let me know."},
+        {"msg": "farmer-d/logistics/1277.", "signal": "request", "quote": "Could you extend this deal thru the 30th so that I"},
+        {"msg": "farmer-d/logistics/1286.", "signal": "request", "quote": "During the month of June there is flow at meter 6347, but there is no deal."},
+        {"msg": "farmer-d/logistics/1308.", "signal": "reminder", "quote": "I have flow at meter 989602 for July without a deal to allocate to."},
+        {"msg": "farmer-d/logistics/1270.", "signal": "request", "quote": "The above deal is a DD deal effective 7/1/2000-7/5/2000."},
+        {"msg": "farmer-d/logistics/1246.", "signal": "stall", "quote": "I left you a message regarding this matter 2 days ago."},
+        {"msg": "farmer-d/logistics/1284.", "signal": "request", "quote": "I received an invoice from PG&E Texas Industrial Energy for 6/00 production"},
+        {"msg": "farmer-d/logistics/1265.", "signal": "occurrence", "quote": "Deal ticket # 325550 has been created and entered in Sitara."},
+        {"msg": "farmer-d/logistics/1626.", "signal": "reminder", "quote": "I need to have the purchase from (Teco) and sale to"},
+        {"msg": "farmer-d/logistics/1285.", "signal": "rework", "quote": "Since we cannot fix the deal, go ahead and put a fixed price of $2.81359 on"}
+      ]
+    },
+    {
+      "process": "Transport invoice and demand charge updates in Sitara/Unify/POPS",
+      "description": "Settlement and accounting staff ask Darron Giron, Stella Morris and others to update Sitara demand charges, usage tickets or POPS contract arrangements to match pipeline statements. Each month-end update is requested by email and the requester asks to be told when done so they can redraft Unify.",
+      "actors": ["darron.giron@enron.com", "audrey.cook@enron.com", "kevin.drachenberg@enron.com", "heidi.withers@enron.com", "fred.boas@enron.com", "stella.morris@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/762.", "signal": "request", "quote": "Can you update for transport?  Sitara #131389 (North Shore) and #131405"},
+        {"msg": "giron-d/sent/738.", "signal": "request", "quote": "Please update the Sitara demand charges on the following deals to match the"},
+        {"msg": "giron-d/sent/738.", "signal": "handoff", "quote": "Please notify me when complete so I can redraft Unify."},
+        {"msg": "giron-d/sent/750.", "signal": "request", "quote": "Are these deasl going to be settled by Unify?"},
+        {"msg": "farmer-d/logistics/1257.", "signal": "handoff", "quote": "I have input and updated transport usage tickets for July."},
+        {"msg": "farmer-d/logistics/1275.", "signal": "request", "quote": "Please put the HPLC 012-41500-02-013 transport contract in POPS at meter"}
+      ]
+    },
+    {
+      "process": "Origination recognition reconciliation and Sitara book setup",
+      "description": "Darron Giron reconciles origination dollars recognized between books with Gabriel Monroy, and maintains Sitara books and daily P&L sign-offs. Mismatches (468 dollars, 3.975 thousand) trigger back-and-forth emails and forwards to find who granted the amount, and P&L files are resent when wrong.",
+      "actors": ["darron.giron@enron.com", "gabriel.monroy@enron.com", "stephanie.sever@enron.com", "rahmaan.mwongozi@enron.com", "drew.hill@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/sent/765.", "signal": "request", "quote": "IM CENTRAL failed to recognize 468 (dollars) of the 9,488 that were granted"},
+        {"msg": "giron-d/sent/765.", "signal": "reminder", "quote": "We recognized a total of $9,488 of Orig last night."},
+        {"msg": "giron-d/sent/763.", "signal": "stall", "quote": "Darron, you recognized 3.975 (thousand) of orig, and I did not see that"},
+        {"msg": "giron-d/sent/759.", "signal": "request", "quote": "We are breaking up our Central Midcon region into two books beginning July"},
+        {"msg": "giron-d/sent/741.", "signal": "handoff", "quote": "Subject: Officialized Books"},
+        {"msg": "giron-d/sent/739.", "signal": "rework", "quote": "It seems as if I have caused some confusion."},
+        {"msg": "giron-d/sent/745.", "signal": "rework", "quote": "I also made a change to May.  I was calculating the"}
+      ]
+    },
+    {
+      "process": "Monthly volume explanations, surveys and report data requests",
+      "description": "Reporting and cost-allocation groups send recurring monthly requests (volumetric variance explanations, hours and activity surveys, unfinaled invoice spreadsheets, report format reviews) to the logistics and commercial staff. Each has a deadline and relies on people replying manually; replies and validation are done by hand.",
+      "actors": ["misti.day@enron.com", "david.baumbach@enron.com", "shari.mao@enron.com", "lisa.csikos@enron.com", "regina.perkins@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1210.", "signal": "request", "quote": "Please forward your verification and explanations via e-mail to me by 10:00am"},
+        {"msg": "farmer-d/logistics/1210.", "signal": "occurrence", "quote": "It's that time again for the monthly and quarterly volumetric explanations!"},
+        {"msg": "farmer-d/logistics/1243.", "signal": "request", "quote": "If your hours have not changed from last month, please send us an email to"},
+        {"msg": "farmer-d/logistics/1244.", "signal": "request", "quote": "Please select your RCs, and fill in the driver quantity for the"},
+        {"msg": "farmer-d/logistics/1247.", "signal": "request", "quote": "Here are the spreadsheets for the unfinaled invoices prior to May 2000."},
+        {"msg": "farmer-d/logistics/1215.", "signal": "occurrence", "quote": "Here is a breakdown by day of all of the counterparties."},
+        {"msg": "farmer-d/logistics/1226.", "signal": "request", "quote": "Please let me know if the format currently in CPR is sufficient as soon as"},
+        {"msg": "farmer-d/logistics/1278.", "signal": "handoff", "quote": "Howard will be validating the"}
+      ]
+    },
+    {
+      "process": "Meter shut-in, leak and plant outage notices",
+      "description": "Gary Hanks and plant contacts email field events (dew point shut-ins, pipeline leaks, methanol plant outages) to contracts, scheduling and accounting staff. Updates follow in several messages and each recipient checks whether contracts or nominations are affected.",
+      "actors": ["gary.hanks@enron.com", "cheryl.dudley@enron.com", "daren.farmer@enron.com", "pat.clynes@enron.com", "maritta.mullet@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1209.", "signal": "occurrence", "quote": "Meter 0986315 Shawnee Spring Common Point was shut-in on 6/13/2000 due to"},
+        {"msg": "farmer-d/logistics/1214.", "signal": "handoff", "quote": "If you are aware of any other contract that we don't reflect in the Global"},
+        {"msg": "farmer-d/logistics/1212.", "signal": "occurrence", "quote": "the following meters were shut in at approximately 12:00 PM"},
+        {"msg": "farmer-d/logistics/1268.", "signal": "occurrence", "quote": "On Friday, July 7 2000, the field detected a leak on the Wilson Creek Lateral"},
+        {"msg": "farmer-d/logistics/1272.", "signal": "occurrence", "quote": "Repairs to the Wilson Creek lateral were completed on Monday afternoon"},
+        {"msg": "farmer-d/logistics/1267.", "signal": "occurrence", "quote": "The Methanol plant has determined extensive repairs are needed, including"},
+        {"msg": "farmer-d/logistics/1297.", "signal": "occurrence", "quote": "The Methanol Plant is still on target to begin making spec methanol on"}
+      ]
+    },
+    {
+      "process": "Customer nominations, revisions, cuts and imbalance updates",
+      "description": "Customers and schedulers send daily and monthly gas nominations, revisions and pipeline cuts to Daren Farmer's team, who adjust scheduling and track Oasis contract imbalances. Each change arrives as a separate email and the receiver has to ask whether to adjust.",
+      "actors": ["daren.farmer@enron.com", "mark.mccoy@enron.com", "robert.cotten@enron.com", "stacey.neuweiler@enron.com", "rickya@calpine.com", "ami.chokshi@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1218.", "signal": "occurrence", "quote": "FYI----------Here are the latest cuts:"},
+        {"msg": "farmer-d/logistics/1222.", "signal": "request", "quote": "This is to nominate 33,450 mmbtu/d into Eastrans for GD 6/22/2000 forward."},
+        {"msg": "farmer-d/logistics/1239.", "signal": "request", "quote": "Prize Energy revised their nom eff. 6/26 through 6/29 for the following"},
+        {"msg": "farmer-d/logistics/1239.", "signal": "handoff", "quote": "Please advise if you want me to adjust."},
+        {"msg": "farmer-d/logistics/1242.", "signal": "request", "quote": "Enron Methanol nominates the following natural gas requirements for the"},
+        {"msg": "farmer-d/logistics/1245.", "signal": "request", "quote": "Subject: Calpine Daily Gas Nomination and Monthly (JULY) Nomination"},
+        {"msg": "farmer-d/logistics/1255.", "signal": "request", "quote": "Subject: nom change for increased Midcon gas..."},
+        {"msg": "farmer-d/logistics/1250.", "signal": "occurrence", "quote": "Here are our updated imbalances per contract & total:"},
+        {"msg": "williams-w3/sent_items/369.", "signal": "occurrence", "quote": "I have attached the following cut procedures that should be of benefit as we move into fire season."}
+      ]
+    },
+    {
+      "process": "HL&P monthly volume confirmation and billing agreement",
+      "description": "Aimee Lannou circulates monthly HL&P volume spreadsheets, sometimes resending a corrected one. Traders ask whether volumes on special deal days are confirmed with HL&P so that they can be billed correctly.",
+      "actors": ["aimee.lannou@enron.com", "edward.gottlob@enron.com", "gary.hanks@enron.com", "daren.farmer@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1217.", "signal": "rework", "quote": "Disregard the prior e-mail.  This is the correct spreadsheet for HL&P."},
+        {"msg": "farmer-d/logistics/1219.", "signal": "request", "quote": "Are you confirming these volumes with HL&P?"}
+      ]
+    },
+    {
+      "process": "Fuel retainage, parking and flexible deal handling in Sitara/Unify",
+      "description": "Desks ask whether systems can handle fuel in price, parking/loan and flexible EOL products, and the question is passed between commercial, logistics and Sitara support with no owner. Actuals vs flash fuel numbers are also questioned, requiring manual explanation of the CPR fuels number.",
+      "actors": ["edward.gottlob@enron.com", "brenda.herod@enron.com", "michael.eiben@enron.com", "david.baumbach@enron.com", "thomas.engel@enron.com", "victor.lamadrid@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/1231.", "signal": "reminder", "quote": "What is the answer?  Can the systems and processes handle this?  Please let"},
+        {"msg": "farmer-d/logistics/1232.", "signal": "stall", "quote": "We need to discuss further."},
+        {"msg": "farmer-d/logistics/1234.", "signal": "handoff", "quote": "Per Mary, Sitara can not handle it either."},
+        {"msg": "farmer-d/logistics/1313.", "signal": "request", "quote": "Pat, could you shed a little light on how we get the CPR Fuels number?"},
+        {"msg": "farmer-d/logistics/1289.", "signal": "occurrence", "quote": "Create a Storage deal in SITARA - Service Type: Parking"},
+        {"msg": "farmer-d/logistics/1248.", "signal": "handoff", "quote": "I stressed to the Sitara/EOL folks the importance of adding comments"}
+      ]
+    }
+  ]
+}

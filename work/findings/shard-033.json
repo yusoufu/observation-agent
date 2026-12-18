@@ -1,0 +1,112 @@
+{
+  "shard": "shard-033",
+  "shard_hash": "4605733d050b16d4",
+  "messages_read": 81,
+  "observations": [
+    {
+      "process": "Bulk deal kills/zero-outs in Sitara and impact review with scheduling and volume management",
+      "description": "Sitara deal changes (killing about 2000 ENA to ENA deals) were announced to logistics and Unify schedulers, who must push back because killed deals with paths break Unify and ask for zeroing instead. Volume Management asked repeated impact questions and the deal list came back a day later.",
+      "actors": ["tammy.jaquet@enron.com", "jayant.krishnaswamy@enron.com", "mark.mcclure@enron.com", "victor.lamadrid@enron.com", "matt.pena@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/5.", "signal": "request", "quote": "If a deal is killed it poses a problem for us in Unify if there are any paths associated with the deal; therefore, we request the deals be zeroed out."},
+        {"msg": "farmer-d/logistics/6.", "signal": "handoff", "quote": "I talked to Matt, we'll zero these deals out as opposed to killing them."},
+        {"msg": "farmer-d/logistics/4.", "signal": "stall", "quote": "Let's not assume what impact this will have."},
+        {"msg": "farmer-d/logistics/1.", "signal": "occurrence", "quote": "Here is a list of the 66 physical deals that were zeroed out from December 15 onwards"},
+        {"msg": "farmer-d/logistics/7.", "signal": "handoff", "quote": "You may want to let the schedulers know, although they may already."}
+      ]
+    },
+    {
+      "process": "Moving auto-terminated deals to bankruptcy book and zeroing in Sitara",
+      "description": "Contracts sends batches of auto-terminated deal listings, which risk gets forwarded to logistics to move into the bankruptcy book in TAGG and zero out in Sitara. Logistics must call contracts if volumes flowed after 11/30; the lists arrive in multiple parts through forwards.",
+      "actors": ["scott.palmer@enron.com", "victor.lamadrid@enron.com", "lisa.kinsey@enron.com"],
+      "evidence": [
+        {"msg": "farmer-d/logistics/3.", "signal": "handoff", "quote": "More deals that will be moved to the Bankruptcy book in TAGG and zeroed out 12/01 forward in Sitara."},
+        {"msg": "farmer-d/logistics/3.", "signal": "request", "quote": "call Stacey Richardson in contracts if any volumes have flowed after 11/30 on these deals."},
+        {"msg": "farmer-d/logistics/2.", "signal": "handoff", "quote": "more auto-terminate deals"}
+      ]
+    },
+    {
+      "process": "Transportation contract extensions and amendments approved and passed to contract admin",
+      "description": "Shippers email requests to extend or increase transport contract volumes for short periods; Michelle Lokay approves and forwards to Dennis Lee and others to amend the contracts. Each is a manual forward with details retyped.",
+      "actors": ["michelle.lokay@enron.com", "dennis.lee@enron.com", "tk.lohman@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/73.", "signal": "handoff", "quote": "Per conversation, same contract, volume, and rate for 1 additional day."},
+        {"msg": "lokay-m/sent_items/61.", "signal": "handoff", "quote": "This is the San Juan to San Juan contract, with alternates out of the path.  Same as December."},
+        {"msg": "lokay-m/sent_items/60.", "signal": "handoff", "quote": "Approved.  Amendment to increase TQ by 10,000 for 2 days."},
+        {"msg": "lokay-m/sent_items/59.", "signal": "handoff", "quote": "Approved.  Amendment to increase TQ by 10,000 for 2 days."},
+        {"msg": "lokay-m/sent_items/57.", "signal": "handoff", "quote": "Please increase, on Amendment #4, the West Texas receipts from 14,265 to 18,000 effective Nov 2002-Feb 2003."}
+      ]
+    },
+    {
+      "process": "Weekly California capacity report",
+      "description": "Michelle Lokay compiles and emails a weekly report of Transwestern and El Paso deliveries to California, with Gas Daily prices and basis, to the commercial group every Friday. The figures are assembled by hand each week and one report was resent.",
+      "actors": ["michelle.lokay@enron.com", "kimberly.watson@enron.com", "lorraine.lindberg@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/18.", "signal": "occurrence", "quote": "Subject: California Capacity Report for Week of 12/10-12/14"},
+        {"msg": "lokay-m/sent_items/67.", "signal": "occurrence", "quote": "Subject: California Capacity Report for Week of 12/17-12/21"},
+        {"msg": "lokay-m/sent_items/63.", "signal": "occurrence", "quote": "Subject: California Capacity Report for Week of 12/26-12/28"},
+        {"msg": "lokay-m/sent_items/55.", "signal": "occurrence", "quote": "Subject: California Capacity Report for Week of 12/31-01/04"},
+        {"msg": "lokay-m/sent_items/47.", "signal": "rework", "quote": "Subject: FW: California Capacity Report for Week of 12/31-01/04"}
+      ]
+    },
+    {
+      "process": "Credit approval requests and imbalance cash receipt tracking for pipeline capacity",
+      "description": "Credit approval requests for capacity deals are circulated and forwarded to contract staff, and cash receipts for imbalance payments are confirmed and chased by the account director. The wire transfer had been looked for for a week before being forwarded.",
+      "actors": ["michelle.lokay@enron.com", "zuela.carter@enron.com", "laura.giambrone@enron.com", "steve.kleb@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/19.", "signal": "handoff", "quote": "Request submitted to CAS for Capacity approval"},
+        {"msg": "lokay-m/sent_items/69.", "signal": "occurrence", "quote": "Yes.  Kim Richards with Williams confirmed this morning."},
+        {"msg": "lokay-m/sent_items/68.", "signal": "reminder", "quote": "This is the wire transfer that I have been looking for since last week."}
+      ]
+    },
+    {
+      "process": "Real-time power desk schedule corrections and day-ahead/hour-ahead finals",
+      "description": "Portland real-time traders correct import schedules and load zones in position manager, and create DA and HA finals in CAPS to run reports. Errors such as SQL failures and missing published hours force manual re-pulls and reminders to the group.",
+      "actors": ["bill.williams@enron.com", "albert.meyers@enron.com", "craig.dean@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/sent_items/37.", "signal": "rework", "quote": "We have had some problems recently with the creation of HA finals, with SQL errors, and as a result we have not been able to run reports."},
+        {"msg": "williams-w3/inbox/126.", "signal": "request", "quote": "Import ID ENRJ_CISO_8000 is wrong.  The On-peak needs to be a 35mw and the off-peak needs to be a 45mw."},
+        {"msg": "williams-w3/inbox/125.", "signal": "rework", "quote": "ENRJ_CISO_8000 has been corrected for the whole day."},
+        {"msg": "williams-w3/inbox/127.", "signal": "request", "quote": "Please be sure to reempliment the original schedule."}
+      ]
+    },
+    {
+      "process": "Real-time desk shift coverage, deal sheet and counterparty cut tracking",
+      "description": "The Portland desk manager asks the group to track schedule swaps, counterparty cuts and EPE hourly deal sheets in binders and files for settlements and reconciliation. Sheets go missing and have to be reconstructed.",
+      "actors": ["bill.williams@enron.com", "john.anderson@enron.com", "craig.dean@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/124.", "signal": "request", "quote": "we need to start tracking these \"off-schedule sheet\" changes."},
+        {"msg": "williams-w3/inbox/123.", "signal": "request", "quote": "please put all cuts and scheduling sheets in the accordion file on the RT overflow desk"},
+        {"msg": "williams-w3/inbox/122.", "signal": "stall", "quote": "We are currently missing the deal sheet for 12/30/01 to 01/01/02."},
+        {"msg": "williams-w3/sent_items/36.", "signal": "occurrence", "quote": "Per Tony at EPE, the following is new for 2002."}
+      ]
+    },
+    {
+      "process": "Trade dispute resolution by pulling recorded call tapes",
+      "description": "When a counterparty disputes what was bought, the desk pulls tapes of the traders' calls for the relevant time window. Mark Guzman reports the LADWP dispute and the time range to pull.",
+      "actors": ["mark.guzman@enron.com", "bill.williams@enron.com"],
+      "evidence": [
+        {"msg": "williams-w3/inbox/131.", "signal": "request", "quote": "Anyway we will probably need to pull tapes for Giers conversations with"},
+        {"msg": "williams-w3/inbox/130.", "signal": "request", "quote": "you will need to still pull the tapes for Geirs conversation which occured somewhere between 16:00 and 17:30."}
+      ]
+    },
+    {
+      "process": "Expense, phone bill and time report submission under bankruptcy rules",
+      "description": "Employees submit expense reports, cell phone bills and time reports, with changes in handling after the Chapter 11 filing. Administrators chase for time reports and explain which bills are pre-petition.",
+      "actors": ["irena.hogan@enron.com", "audrey.robertson@enron.com", "michelle.lokay@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/165.", "signal": "occurrence", "quote": "If your cellular phone bill was submitted for payment prior to December 17th, it was covered under pre-petition."},
+        {"msg": "lokay-m/sent_items/56.", "signal": "reminder", "quote": "Send me your time reports today."},
+        {"msg": "giron-d/inbox/172.", "signal": "occurrence", "quote": "Employees with pre-petition business expenses in excess of $5,000 can assist us with this manual review process"}
+      ]
+    },
+    {
+      "process": "Trading book access requests and risk matrix for Netco",
+      "description": "Staff compile a desk risk matrix file used to submit book access requests to Susan Trevino for the new Netco entity. The file is maintained by hand and others must add the control group.",
+      "actors": ["m..love@enron.com", "kam.keiser@enron.com", "laura.luce@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/164.", "signal": "request", "quote": "So make sure you add that group to your book requests."}
+      ]
+    }
+  ]
+}

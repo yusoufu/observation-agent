@@ -1,0 +1,120 @@
+{
+  "shard": "shard-038",
+  "shard_hash": "6bc87b376f87fb55",
+  "messages_read": 92,
+  "observations": [
+    {
+      "process": "Pipeline scheduled volume and imbalance reconciliation with counterparties",
+      "description": "Michelle Lokay reconciles monthly scheduled-volume discrepancies between Transwestern and El Paso/Mojave/CIG, requesting daily volume statements and location quantity summaries. It runs on faxed support and repeated email summaries, and several steps are re-sent or forwarded to Richard Hanagriff.",
+      "actors": ["michelle.lokay@enron.com", "susan.mayher@elpaso.com", "richard.hanagriff@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/89.", "signal": "occurrence", "quote": "Based on your reconciling, I will run additional reports on our side for 09/00 and 11/00."},
+        {"msg": "lokay-m/sent_items/90.", "signal": "reminder", "quote": "I would like to receive your daily volume statements...my fax is 713-646-4095."},
+        {"msg": "lokay-m/sent_items/91.", "signal": "rework", "quote": "I would also like to receive your daily volume statements for 09/00 and 11/00...my fax is 713-646-4095."},
+        {"msg": "lokay-m/sent_items/103.", "signal": "request", "quote": "Can I have one for each of the following months for Mojave #56696 to confirm Scheduled volumes?"},
+        {"msg": "lokay-m/sent_items/101.", "signal": "request", "quote": "yes, please send statements to support the volume difference for 07/01 and 03/00."},
+        {"msg": "lokay-m/sent_items/122.", "signal": "handoff", "quote": "Here is a summary of the support I have faxed to you concerning the scheduled volume discrepancies:"},
+        {"msg": "lokay-m/sent_items/123.", "signal": "handoff", "quote": "Here is a summary of the support I have faxed to you concerning the scheduled volume discrepancies:"}
+      ]
+    },
+    {
+      "process": "Weekly California capacity and price report",
+      "description": "Every Friday or Thursday Michelle Lokay composes and emails the same California Capacity Report with Transwestern and El Paso deliveries and Gas Daily prices to the commercial group. The figures are retyped manually each week into the same template.",
+      "actors": ["michelle.lokay@enron.com", "kimberly.watson@enron.com", "steven.harris@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/86.", "signal": "occurrence", "quote": "California Capacity Report for Week of 02/04-02/08"},
+        {"msg": "lokay-m/sent_items/97.", "signal": "occurrence", "quote": "California Capacity Report for Week of 02/11-02/15"},
+        {"msg": "lokay-m/sent_items/110.", "signal": "occurrence", "quote": "California Capacity Report for Week of 02/19-02/22"},
+        {"msg": "lokay-m/sent_items/117.", "signal": "occurrence", "quote": "California Capacity Report for Week of 02/25-03/01"},
+        {"msg": "lokay-m/sent_items/131.", "signal": "occurrence", "quote": "California Capacity Report for Week of 03/04-03/08"},
+        {"msg": "lokay-m/sent_items/146.", "signal": "occurrence", "quote": "California Capacity Report for Week of 03/11-03/15"}
+      ]
+    },
+    {
+      "process": "Time report and weekly bullets submission chasers",
+      "description": "Audrey Robertson chases the Transwestern commercial team each period for time reports, and Kim Watson asks for weekly bullets. Staff reply individually with absences or none.",
+      "actors": ["audrey.robertson@enron.com", "michelle.lokay@enron.com", "kimberly.watson@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/92.", "signal": "reminder", "quote": "Don't forget to submit your time reports by Thursday morning."},
+        {"msg": "lokay-m/sent_items/99.", "signal": "stall", "quote": "Michelle, you were here yesterday, okay...."},
+        {"msg": "lokay-m/sent_items/115.", "signal": "reminder", "quote": "Please submit today....."},
+        {"msg": "lokay-m/sent_items/142.", "signal": "reminder", "quote": "I took 1/2 day of vacation last Friday, 03/08.  Thanks."},
+        {"msg": "lokay-m/sent_items/132.", "signal": "request", "quote": "Please send me your bullets ASAP this morning.  If you have no bullets to report, please reply to me that you have none."}
+      ]
+    },
+    {
+      "process": "TW Unsubscribed Capacity web page review and release",
+      "description": "IT (Jeff Huo) revises the TW Unsubscribed Capacity page on the test site and commercial users review it by email. Formatting and printing issues cause multiple rounds and errors before promotion to production.",
+      "actors": ["jeff.huo@enron.com", "michelle.lokay@enron.com", "perry.frazier@enron.com", "toby.kuehl@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/83.", "signal": "rework", "quote": "/infopostings/tw/asp/et_unsub_capacity_form.asp, line 2"},
+        {"msg": "lokay-m/sent_items/87.", "signal": "handoff", "quote": "When the formatting issues are resolved, I recommend we move this to production."}
+      ]
+    },
+    {
+      "process": "Pipeline expansion project cost estimates and economics requests",
+      "description": "Facility planning and engineering (Ron Matthews, Mansoor Abdmoulaie) send cost estimates to Michelle Lokay, who forwards them to commercial and management and arranges meetings. Requests for summary economics are repeated and wait on others' inputs.",
+      "actors": ["michelle.lokay@enron.com", "ron.matthews@enron.com", "mansoor.abdmoulaie@enron.com", "a..howard@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/inbox/23.", "signal": "occurrence", "quote": "Attached is an Excel spreadsheet showing the costs to build a 20-mile 20\" pipeline from PG&E to Bakersfield."},
+        {"msg": "lokay-m/inbox/24.", "signal": "occurrence", "quote": "Attached is the latest cost estimate and pressure ranges."},
+        {"msg": "lokay-m/sent_items/93.", "signal": "handoff", "quote": "James Centilli is running additional economics.  Will forward those as soon as I receive them."},
+        {"msg": "lokay-m/sent_items/93.", "signal": "reminder", "quote": "Are there any summary economics for this yet?"},
+        {"msg": "lokay-m/inbox/25.", "signal": "stall", "quote": "Still waiting for Earl Chanley from Roswell to send me some facility information regarding the Pecos interconnect."},
+        {"msg": "lokay-m/inbox/26.", "signal": "occurrence", "quote": "The following is a level \"A\" cost estimate to make TW/ Lonestar existing interconnects bi-directional."},
+        {"msg": "lokay-m/sent_items/118.", "signal": "handoff", "quote": "Is Monday Mar-4, 9-10 am or Tuesday-Mar-4, 9-10 am ( my office) good for you to discuss the Baker Field project?"}
+      ]
+    },
+    {
+      "process": "Index price and data requests between groups",
+      "description": "Settlement/accounting staff (Richard Hanagriff) ask Michelle Lokay for Mojave index prices, and she replies by forwarding thread updates as revisions are posted. Contract billing questions also come to her for follow-up with customers.",
+      "actors": ["michelle.lokay@enron.com", "richard.hanagriff@enron.com", "jeanette.doll@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/125.", "signal": "request", "quote": "Would you please e-mail me the Mojave indexes for Nov, Dec, Jan, and Feb"},
+        {"msg": "lokay-m/sent_items/127.", "signal": "rework", "quote": "February was revised and March is now posted."},
+        {"msg": "lokay-m/sent_items/126.", "signal": "request", "quote": "We still need to bill Conoco the TCR II Surcharges on 20,000 MMBtu per day."}
+      ]
+    },
+    {
+      "process": "UBSW production access and system account setup",
+      "description": "IT sends individual UBSWenergy production IDs and instructions to each trader and staff member during the Enron to UBS transition. Each person gets a near-identical message, with account exceptions needing separate requests.",
+      "actors": ["claudia.clark@enron.com", "stephanie.sever@enron.com", "david.steiner@enron.com", "dan.dietrich@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/6.", "signal": "occurrence", "quote": "Your PRODUCTION User ID and Password has been set up on UBSWenergy."},
+        {"msg": "williams-w3/inbox/14.", "signal": "occurrence", "quote": "Your PRODUCTION User ID and Password has been set up on UBSWenergy."},
+        {"msg": "williams-w3/inbox/21.", "signal": "request", "quote": "I need to know now who will need an exception to this. ASAP."},
+        {"msg": "williams-w3/inbox/18.", "signal": "request", "quote": "What do we need to do to make sure these accounts stay active past Sunday?"},
+        {"msg": "williams-w3/inbox/17.", "signal": "handoff", "quote": "Dan has layed out a process for this to happen that I will follow."}
+      ]
+    },
+    {
+      "process": "Estate and UBS handoff of procedures and daily settlement duties",
+      "description": "Risk and trading managers ask which procedures UBS staff still run that the estate team must take over, and announce new file paths and who settles daily finals. Lists of duties are requested and relayed by email.",
+      "actors": ["stephanie.hopkins@enron.com", "bill.williams@enron.com", "c..giron@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/4.", "signal": "request", "quote": "Could you please let me know if there are any procedures that any UBS people are still running that should be run by the estate team?"},
+        {"msg": "williams-w3/inbox/8.", "signal": "handoff", "quote": "The estate will be settling CAPS each day (creating DA and HA finals) beginning on Friday."},
+        {"msg": "williams-w3/inbox/20.", "signal": "handoff", "quote": "We are currently working on options to have the roles each of the resources you have identified performed by the resources in the Estate."}
+      ]
+    },
+    {
+      "process": "Deal booking verification in Tagg and Sitara",
+      "description": "A deal-entry analyst pushes test deals through and asks traders to review them in Tagg and Sitara for correct indexes, books and pricing. Reply by email is required, and one deal is still stuck bridging.",
+      "actors": ["c..kenne@enron.com", "c..giron@enron.com", "brian.gillis@enron.com"],
+      "evidence": [
+        {"msg": "giron-d/inbox/5.", "signal": "request", "quote": "need you to review these deals in Tagg and Sitara to verify that they are booking correctly for valuation purposes."},
+        {"msg": "giron-d/inbox/5.", "signal": "stall", "quote": "I am working on getting this to bridge."}
+      ]
+    },
+    {
+      "process": "Application usage and distribution list administration requests",
+      "description": "Support and admin groups email staff to confirm whether applications or memberships are still used, or to be added to lists. Each is a one-to-one email exchange handled manually.",
+      "actors": ["michelle.lokay@enron.com", "kimberly.carter@enron.com", "jan.moore@enron.com", "tara.rosenbohm@enron.com"],
+      "evidence": [
+        {"msg": "lokay-m/sent_items/95.", "signal": "request", "quote": "Is anyone in Marketing still using these applications?"},
+        {"msg": "lokay-m/sent_items/104.", "signal": "request", "quote": "Please add me to the \"DL-GA-all_domestic\" distribution list."},
+        {"msg": "lokay-m/sent_items/107.", "signal": "request", "quote": "Is there a business reason to continue payment of fees?"}
+      ]
+    }
+  ]
+}
