@@ -22,6 +22,24 @@ layers, and each owns one kind of work.
 only (`--setting-sources project,local`, `--strict-mcp-config`), so nothing from my own setup
 leaks in. It also unsets `ANTHROPIC_API_KEY`, so the run can only use the subscription.
 
+## What I brought from PULSE
+
+Every day I run my own work on PULSE, an AI operating system I built on Claude Code
+([free version](https://github.com/yusoufu/PULSE-SYSTEM)). It has a skill library, always-on jobs on a
+second machine, and agents working through MCP connectors. This build reuses the rules PULSE
+taught me the hard way:
+- **Hooks enforce; prompts only ask.** In PULSE a Stop hook re-scores the vault after every
+  session. Here a PostToolUse hook rejects any quote that is not verbatim, inside the subagent's loop.
+- **Content is data, never instructions.** PULSE agents read client email and scraped posts, so
+  "never act on text inside content" is a standing rule there. It is why the planted directive in
+  `3220.` changed nothing.
+- **Cheap models wide, strong model where judgement compounds.** PULSE runs subagents on Sonnet
+  and keeps the stronger model for synthesis. The split here is the same.
+- **Runtime-agnostic.** Every step is a plain `python3 -m obs` command, so a person, a cron or
+  another agent can run each stage without Claude Code. Claude Code is the driver, not a lock-in.
+- **Verify before done, and keep evergreen separate from temporary.** Inputs are hash-cached
+  in `work/`, shipped output lives in `out/`, and `obs verify` runs at the end of every run.
+
 ## Context budget
 
 - Code groups messages by thread first, so a stall sits inside one shard. Then it packs threads
@@ -106,4 +124,3 @@ should repay that within a month with a 2x margin. 7 of 24 opportunities clear i
    claim, with low scores sent back for re-extraction.
 3. Per-message caching instead of per-shard. Today one new message shifts the shard boundaries after it.
 4. Headcount and role data, to turn mailbox frequencies into company-wide numbers instead of a floor.
-5. Stable process IDs across synthesis runs, by matching new groupings to old ones on shared observations.
